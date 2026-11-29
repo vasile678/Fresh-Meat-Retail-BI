@@ -1,12 +1,12 @@
 {
-  "execution_date": "28.11.2026",
-  "start_time_bucharest": "2026-11-28 15:49:30",
-  "end_time_bucharest": "2026-11-28 15:49:51",
-  "start_time_iso": "2026-11-28T15:49:30.181546+02:00",
-  "end_time_iso": "2026-11-28T15:49:51.938631+02:00",
-  "duration_seconds": 21.76,
+  "execution_date": "29.11.2026",
+  "start_time_bucharest": "2026-11-29 15:55:43",
+  "end_time_bucharest": "2026-11-29 15:56:01",
+  "start_time_iso": "2026-11-29T15:55:43.078386+02:00",
+  "end_time_iso": "2026-11-29T15:56:01.126591+02:00",
+  "duration_seconds": 18.05,
   "total_publications": 14,
-  "total_new_articles_accepted": 3,
+  "total_new_articles_accepted": 1,
   "total_verified_articles": 42,
   "publications_audit": [
     {
@@ -175,7 +175,7 @@
       "new_accepted": [
         {
           "title": "Anafric asiste en Bruselas a la presentación del acuerdo sanitario UE-Reino Unido que eliminará los controles fronterizos",
-          "published_at": "28.11.2026",
+          "published_at": "29.11.2026",
           "url": "https://eurocarne.com/noticias/codigo/72896/kw/Anafric+asiste+en+Bruselas+a+la+presentaci%C3%B3n+del+acuerdo+sanitario+UE-Reino+Unido+que+eliminar%C3%A1+los+controles+fronterizos"
         }
       ],
@@ -190,19 +190,8 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 2,
-      "new_accepted": [
-        {
-          "title": "Grupo Mas presenta tres nuevas marcas propias con sabor familiar: El Zurdo, La Abuela Faustina y Mercadillo",
-          "published_at": "27.11.2026",
-          "url": "https://www.foodretail.es/retailers/grupo-mas-presenta-tres-nuevas-marcas-propias-con-sabor-familiar-el-zurdo-la-abuela-faustina-y-mercadillo.html"
-        },
-        {
-          "title": "Mercadona acelera la implantación de su Tienda 9 con tres aperturas en Sevilla, Madrid y Lanzarote",
-          "published_at": "27.11.2026",
-          "url": "https://www.foodretail.es/retailers/mercadona-acelera-la-implantacion-de-su-tienda-9-con-tres-aperturas-en-sevilla-madrid-y-lanzarote.html"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 3,
