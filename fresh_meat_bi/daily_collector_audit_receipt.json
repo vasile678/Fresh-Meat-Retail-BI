@@ -1,12 +1,12 @@
 {
-  "execution_date": "29.11.2026",
-  "start_time_bucharest": "2026-11-29 15:55:43",
-  "end_time_bucharest": "2026-11-29 15:56:01",
-  "start_time_iso": "2026-11-29T15:55:43.078386+02:00",
-  "end_time_iso": "2026-11-29T15:56:01.126591+02:00",
-  "duration_seconds": 18.05,
+  "execution_date": "30.11.2026",
+  "start_time_bucharest": "2026-11-30 18:30:27",
+  "end_time_bucharest": "2026-11-30 18:30:52",
+  "start_time_iso": "2026-11-30T18:30:27.253273+02:00",
+  "end_time_iso": "2026-11-30T18:30:52.550737+02:00",
+  "duration_seconds": 25.3,
   "total_publications": 14,
-  "total_new_articles_accepted": 1,
+  "total_new_articles_accepted": 13,
   "total_verified_articles": 42,
   "publications_audit": [
     {
@@ -39,10 +39,26 @@
       "pub_id": "trendshrb",
       "name": "Trends HRB",
       "website": "https://www.trendshrb.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 6,
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "Produsele VIVA din peste 90 de stații OMV, listate în exclusivitate pe Wolt",
+          "published_at": "27.11.2026",
+          "url": "https://www.trendshrb.ro/stiri/produsele-viva-din-peste-90-de-statii-omv-listate-in-exclusivitate-pe-wolt/"
+        },
+        {
+          "title": "Parteneriat Dristor Kebap și Kaufland România, pentru introducerea unui meniu la Kaufland Grill",
+          "published_at": "27.11.2026",
+          "url": "https://www.trendshrb.ro/stiri/parteneriat-dristor-kebap-si-kaufland-romania-pentru-introducerea-unui-meniu-la-kaufland-grill/"
+        },
+        {
+          "title": "Spirits România: Peste 40% din piața băuturilor spirtoase din România provine din surse nefiscalizate",
+          "published_at": "26.11.2026",
+          "url": "https://www.trendshrb.ro/stiri/spirits-romania-peste-40-din-piata-bauturilor-spirtoase-din-romania-provine-din-surse-nefiscalizate/"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 3,
@@ -52,10 +68,21 @@
       "pub_id": "modernbuyer",
       "name": "Modern Buyer",
       "website": "https://modernbuyer.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 5,
+      "new_articles_count": 2,
+      "new_accepted": [
+        {
+          "title": "Peste 250 de participanți la evenimentul “RO Fruits & Vegetables Show” 2026",
+          "published_at": "27.11.2026",
+          "url": "https://modernbuyer.ro/peste-250-de-participanti-la-evenimentul-ro-fruits-vegetables-show-2026/"
+        },
+        {
+          "title": "Gala RO Fruits & Vegetables Show 2026 și-a desemnat câștigătorii pe 26 noiembrie, la Zooma Events",
+          "published_at": "27.11.2026",
+          "url": "https://modernbuyer.ro/gala-ro-fruits-vegetables-show-2026-si-a-desemnat-castigatorii-pe-26-noiembrie-la-zooma-events/"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 3,
@@ -65,14 +92,30 @@
       "pub_id": "retailfmcg",
       "name": "Retail-FMCG",
       "website": "https://www.retail-fmcg.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 6,
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "Alimentation Couche-Tard a obținut toate aprobările pentru preluarea Żabka Group, proprietarul Froo. Oferta evaluează grupul la 7,3 miliarde de euro",
+          "published_at": "28.11.2026",
+          "url": "https://www.retail-fmcg.ro/retail/alimentation-couche-tard-a-obtinut-toate-aprobarile-pentru-preluarea-zabka-group-proprietarul-froo.html"
+        },
+        {
+          "title": "Carrefour sărbătorește Ziua Națională a României alături de peste 350 de producători români, prin târguri dedicate gusturilor locale",
+          "published_at": "27.11.2026",
+          "url": "https://www.retail-fmcg.ro/retail/carrefour-350-producatori-romani-targuri.html"
+        },
+        {
+          "title": "Redis Pet mizează pe diversitatea brandurilor și extinderea distribuției pe piața de pet food din România",
+          "published_at": "26.11.2026",
+          "url": "https://www.retail-fmcg.ro/fmcg/redis-pet-diversitatea-brandurilor-si-extinderea-distributiei.html"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 3,
-      "latest_published_at": "26.11.2026"
+      "latest_published_at": "28.11.2026"
     },
     {
       "pub_id": "meatmilk",
@@ -171,12 +214,22 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 1,
+      "new_articles_count": 3,
       "new_accepted": [
         {
-          "title": "Anafric asiste en Bruselas a la presentación del acuerdo sanitario UE-Reino Unido que eliminará los controles fronterizos",
-          "published_at": "29.11.2026",
-          "url": "https://eurocarne.com/noticias/codigo/72896/kw/Anafric+asiste+en+Bruselas+a+la+presentaci%C3%B3n+del+acuerdo+sanitario+UE-Reino+Unido+que+eliminar%C3%A1+los+controles+fronterizos"
+          "title": "La FEMP y el Foro Ganadero Cárnico avanzaron en sus líneas de colaboración El secretario general de la FEMP, Luis Martínez-Sicluna, abrió la semana pasada la reunión de seguimiento del convenio suscrito... Más información",
+          "published_at": "30.11.2026",
+          "url": "https://eurocarne.com/noticias/codigo/72901/kw/La+FEMP+y+el+Foro+Ganadero+C%C3%A1rnico+avanzaron+en+sus+l%C3%ADneas+de+colaboraci%C3%B3n"
+        },
+        {
+          "title": "El Grupo AN eleva su facturación un 13,62 % hasta los 1.568 millones de euros",
+          "published_at": "30.11.2026",
+          "url": "https://eurocarne.com/noticias/codigo/72919/kw/El+Grupo+AN+eleva+su+facturaci%C3%B3n+un+13%2C62+%25+hasta+los+1.568+millones+de+euros"
+        },
+        {
+          "title": "Legado Ibérico estrena su campaña navideña 'Un tesoro para los sentidos' con José Coronado",
+          "published_at": "30.11.2026",
+          "url": "https://eurocarne.com/noticias/codigo/72915/kw/Legado+Ib%C3%A9rico+estrena+su+campa%C3%B1a+navide%C3%B1a+%26%2339%3BUn+tesoro+para+los+sentidos%26%2339%3B+con+Jos%C3%A9+Coronado"
         }
       ],
       "rejected_count": 0,
@@ -190,12 +243,23 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 2,
+      "new_accepted": [
+        {
+          "title": "María del Carmen Zamudio, nueva directora general de Costco España",
+          "published_at": "30.11.2026",
+          "url": "https://www.foodretail.es/retailers/maria-del-carmen-zamudio-nueva-directora-general-de-costco-espana.html"
+        },
+        {
+          "title": "Gadisa abre una tienda Claudio en Baños de Molgas (Ourense) y alcanza las 268 franquicias",
+          "published_at": "30.11.2026",
+          "url": "https://www.foodretail.es/retailers/gadisa-abre-una-tienda-claudio-en-banos-de-molgas-ourense-y-alcanza-las-268-franquicias.html"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 3,
-      "latest_published_at": "27.11.2026"
+      "latest_published_at": "30.11.2026"
     }
   ]
 }

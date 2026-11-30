@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0-market-intelligence-manifest",
   "platform_policy": "ALWAYS_SHOW_LATEST_VERIFIED_MARKET_INTELLIGENCE",
-  "generated_at_utc": "2026-11-29T15:56:03.780361+02:00",
+  "generated_at_utc": "2026-11-30T18:31:05.879791+02:00",
   "execution_timezone": "Europe/Bucharest",
   "modules": {
     "promo_weekly": {
@@ -55,24 +55,24 @@
       "module_id": "retail_media_monitor",
       "title": "Retail Media Monitor (Presă Specializată)",
       "schedule": "Zilnic, 09:00 Europe/Bucharest",
-      "last_verified_update": "29.11.2026 15:56:03",
-      "last_check_bucharest": "29.11.2026 15:56:03",
-      "last_data_update_bucharest": "29.11.2026 15:56:03",
+      "last_verified_update": "30.11.2026 18:31:05",
+      "last_check_bucharest": "30.11.2026 18:31:05",
+      "last_data_update_bucharest": "30.11.2026 18:31:05",
       "refresh_status": "ACTUALIZAT",
       "refresh_status_label": "Noutăți Confirmate",
       "updated_date": "22.11.2026",
       "updated_time": "10:26:57",
-      "period": "22.11.2026 – 29.11.2026 (Ultimele 7 zile)",
+      "period": "23.11.2026 – 30.11.2026 (Ultimele 7 zile)",
       "status": "ACTIVE_MONITORED",
       "data_file": "/data/retail_media_export.json",
-      "dataset_sha256": "e9cb6aafe21210c7eb07af4dd4e377605ab5ced1b0716ae1cfd572f6bd838405",
+      "dataset_sha256": "35adcb5a2dc602356bafcf80ca2853715e5cd21733cfa6acd0274d3112f6de62",
       "verified_publications_count": 14,
       "verified_articles_count": 42,
       "classification_counts": {
         "confirmat_primar": 7,
-        "confirmat_secundar": 48,
+        "confirmat_secundar": 85,
         "neconfirmat": 0,
-        "indisponibil": 36
+        "indisponibil": 17
       },
       "is_fallback_engaged": true
     },
