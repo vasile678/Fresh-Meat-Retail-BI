@@ -202,7 +202,7 @@ function initAutonomousScheduler() {
 
     // Check if 08:00 Europe/Bucharest has arrived and hasn't been run today yet
     const shouldRunToday = timeInfo.hour === 8 && state.last_scheduled_run_date !== timeInfo.dateDmy;
-    
+
     // Also support recovery if current time is after 08:00 and today's run was completely missed
     const isMissedRecovery = timeInfo.hour > 8 && state.last_scheduled_run_date !== timeInfo.dateDmy && !isCollecting;
 
@@ -392,15 +392,15 @@ let isCollectingPromo = false;
 let lastCollectPromoTimestamp = 0;
 let lastCollectPromoResult: any = null;
 
-export type PromoJobStage = 
-  | 'REQUESTED' 
-  | 'QUEUED' 
-  | 'RUNNING' 
-  | 'RESEARCH_COMPLETE' 
-  | 'VALIDATING' 
-  | 'RELEASE_PASS' 
-  | 'RELEASE_BLOCKED' 
-  | 'DEPLOYING' 
+export type PromoJobStage =
+  | 'REQUESTED'
+  | 'QUEUED'
+  | 'RUNNING'
+  | 'RESEARCH_COMPLETE'
+  | 'VALIDATING'
+  | 'RELEASE_PASS'
+  | 'RELEASE_BLOCKED'
+  | 'DEPLOYING'
   | 'PUBLISHED'
   | 'FAILED';
 
@@ -428,8 +428,8 @@ const promoJobsMap = new Map<string, PromoJob>();
 let activePromoJob: PromoJob | null = null;
 
 function executePromoCollectorWithJob(
-  jobId: string, 
-  correlationId: string = jobId, 
+  jobId: string,
+  correlationId: string = jobId,
   flags: string[] = ['--run-autonomous', '--force']
 ): Promise<{ success: boolean; code: number | null; durationSec: number }> {
   return new Promise((resolve) => {
@@ -461,7 +461,7 @@ function executePromoCollectorWithJob(
     pyProcess.stdout.on('data', (chunk) => {
       const line = chunk.toString();
       job.logs.push(line.trim());
-      
+
       // Update stage strictly based on actual stdout execution evidence
       if (line.includes('[1/5] Executing Lidl')) {
         job.status = 'RUNNING';
@@ -534,7 +534,7 @@ function executePromoCollectorWithJob(
         job.stage_label = 'PUBLISHED';
         job.current_step = 'Cercetare, validare și publicare finalizate cu succes (RELEASE_PASS).';
         console.log(`[PROMO COLLECTOR JOB ${jobId}] Finalizat cu succes în ${durationSec}s: PUBLISHED`);
-        
+
         // Update manifest automatically
         try {
           const updateScript = path.resolve(__dirname, 'fresh_meat_bi', 'update_market_intelligence_manifest.py');
@@ -1095,25 +1095,6 @@ app.get('/api/refresh/state', (_req, res) => {
   return res.status(404).json({ error: 'Smart refresh state not found' });
 });
 
-// Explicit 404 JSON handler for API, data, releases, and .json requests
-// Prevents SPA wildcard from returning index.html (<!doctype html>) when JSON is expected
-app.use((req, res, next) => {
-  const url = req.path || req.url;
-  const isDataOrApi = url.startsWith('/api/') || 
-                      url.startsWith('/data/') || 
-                      url.startsWith('/releases/') || 
-                      url.endsWith('.json');
-  if (isDataOrApi) {
-    return res.status(404).json({
-      error: 'NOT_FOUND',
-      status: 'FAIL_CLOSED',
-      message: `Resursa JSON solicitată nu a fost găsită: ${req.originalUrl || req.url}`,
-      path: req.originalUrl || req.url,
-      timestamp: new Date().toISOString()
-    });
-  }
-  next();
-});
 
 async function startServer() {
   if (!isProd) {
@@ -1129,6 +1110,26 @@ async function startServer() {
     const publicPath = path.resolve(__dirname, 'public');
     app.use(express.static(distPath));
     app.use(express.static(publicPath));
+    // Explicit 404 JSON handler for API, data, releases, and .json requests
+    // Prevents SPA wildcard from returning index.html (<!doctype html>) when JSON is expected
+    app.use((req, res, next) => {
+      const url = req.path || req.url;
+      const isDataOrApi = url.startsWith('/api/') ||
+                          url.startsWith('/data/') ||
+                          url.startsWith('/releases/') ||
+                          url.endsWith('.json');
+      if (isDataOrApi) {
+        return res.status(404).json({
+          error: 'NOT_FOUND',
+          status: 'FAIL_CLOSED',
+          message: `Resursa JSON solicitată nu a fost găsită: ${req.originalUrl || req.url}`,
+          path: req.originalUrl || req.url,
+          timestamp: new Date().toISOString()
+        });
+      }
+      next();
+    });
+
     app.get('*', (_req, res) => {
       res.sendFile(path.resolve(distPath, 'index.html'));
     });
@@ -1136,7 +1137,9 @@ async function startServer() {
 
   app.listen(PORT, '0.0.0.0', () => {
     console.log(`Fresh Meat Retail BI server running on http://0.0.0.0:${PORT} (env: ${isProd ? 'production' : 'development'})`);
-    initAutonomousScheduler();
+    if (process.env.ENABLE_IN_PROCESS_SCHEDULER === 'true') {
+      initAutonomousScheduler();
+    }
   });
 }
 

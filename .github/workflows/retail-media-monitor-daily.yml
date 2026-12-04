@@ -28,6 +28,7 @@ concurrency:
 jobs:
   daily-retail-media-monitor:
     name: Execute Daily Retail Media Competitive Intelligence Pipeline
+    timeout-minutes: 30
     runs-on: ubuntu-24.04
     outputs:
       has_changes: ${{ steps.commit_push.outputs.has_changes }}
@@ -102,7 +103,7 @@ jobs:
             echo "has_changes=false" >> $GITHUB_OUTPUT
           else
             git commit -m "chore(retail-media): Daily 08:00 Europe/Bucharest competitive intelligence update [skip ci]"
-            git pull --rebase origin main || true
+            git pull --rebase origin main
             git push origin main
             echo "Modificările au fost publicate în main."
             echo "has_changes=true" >> $GITHUB_OUTPUT
@@ -112,6 +113,7 @@ jobs:
     name: Build and Deploy to GitHub Pages
     needs: [daily-retail-media-monitor]
     if: needs.daily-retail-media-monitor.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch' || github.event_name == 'repository_dispatch'
+    timeout-minutes: 30
     runs-on: ubuntu-24.04
     environment:
       name: github-pages

@@ -8,10 +8,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 export default defineConfig(({ command }) => {
-  // In development (dev server), use '/' so preview in AI Studio loads directly at root.
-  // In production build (vite build), default to '/Fresh-Meat-Retail-BI/' for GitHub Pages deployment.
-  const isBuild = command === 'build';
-  const base = process.env.VITE_BASE_PATH || (isBuild ? '/Fresh-Meat-Retail-BI/' : '/');
+  const base = process.env.VITE_BASE_PATH || '/';
   return {
     base,
     plugins: [react(), tailwindcss()],

@@ -29,6 +29,7 @@ concurrency:
 jobs:
   rolling-update-check:
     name: Check & Apply Mid-Week Rolling Updates
+    timeout-minutes: 30
     runs-on: ubuntu-24.04
     outputs:
       has_changes: ${{ steps.commit_push.outputs.has_changes }}
@@ -80,48 +81,22 @@ jobs:
               f.write(f'SHOULD_RUN={\"true\" if should_run else \"false\"}\n')
           "
 
-      - name: Check for Mid-Week Catalogs & Rolling Updates
-        id: check_step
+      - name: Collect current mid-week catalogs and publish through release gates
         if: env.SHOULD_RUN == 'true'
         run: |
-          TARGET_WEEK="${{ inputs.week }}"
-          if [ -z "$TARGET_WEEK" ]; then
-            TARGET_WEEK=$(python3 fresh_meat_bi/promo_weekly_scheduler.py --get-target-week)
-          fi
-          echo "Target week for rolling update check: $TARGET_WEEK"
-          echo "target_week=$TARGET_WEEK" >> $GITHUB_OUTPUT
-          
-          IS_FORCED="${{ github.event.inputs.force_run || 'false' }}"
-          CHECK_JSON=$(python3 fresh_meat_bi/promo_weekly_rolling_updater.py --week "$TARGET_WEEK" --check)
-          echo "Check result: $CHECK_JSON"
-          
-          NEEDED=$(python3 -c "import json; print('true' if json.loads('''$CHECK_JSON''').get('needed', False) else 'false')")
-          if [ "$IS_FORCED" = "true" ]; then
-            echo "Forced rolling update requested."
-            NEEDED="true"
-          fi
-          
-          echo "rolling_needed=$NEEDED" >> $GITHUB_OUTPUT
-          echo "ROLLING_NEEDED=$NEEDED" >> $GITHUB_ENV
-
-      - name: Apply Rolling Update & Deterministic Pipeline
-        if: env.ROLLING_NEEDED == 'true'
-        run: |
-          TARGET_WEEK="${{ steps.check_step.outputs.target_week }}"
-          echo "Executing rolling update for week: $TARGET_WEEK..."
-          python3 fresh_meat_bi/promo_weekly_rolling_updater.py --week "$TARGET_WEEK" --apply
+          # Reuse live collection, never the WK45 historical migration helper.
+          python3 fresh_meat_bi/promo_weekly_scheduler.py --run-autonomous --force
 
       - name: Validate Pipeline Control & Commercial Conclusions Suite
-        if: env.ROLLING_NEEDED == 'true'
+        if: env.SHOULD_RUN == 'true'
         run: |
           python3 fresh_meat_bi/test_weekly_pipeline.py
           python3 fresh_meat_bi/test_commercial_conclusions.py
-          python3 fresh_meat_bi/promo_weekly_rolling_updater.py --test
           python3 fresh_meat_bi/test_strategic_category_intelligence.py
 
       - name: Commit and Push Rolling Update Artifacts
         id: commit_push
-        if: env.ROLLING_NEEDED == 'true'
+        if: env.SHOULD_RUN == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -136,14 +111,15 @@ jobs:
           git add fresh_meat_bi/PROMO_WEEKLY_CANONICAL_LOCK_*.json
           git add fresh_meat_bi/RESEARCH_RECEIPT_*.json
           git add fresh_meat_bi/RECONCILIATION_RECEIPT_*.json
-          git add fresh_meat_bi/ROLLING_UPDATE_RECEIPT_*.json
+          git add public/data/schedule_status.json public/data/smart_refresh_state.json
+          git add public/data/refresh_receipts/
           
           if git diff --staged --quiet; then
             echo "Nicio modificare nouă detectată în dataset. Raportul este la zi."
             echo "has_changes=false" >> $GITHUB_OUTPUT
           else
             git commit -m "chore(promo-weekly): rolling update mid-week catalog reconciliation [skip ci]"
-            git pull --rebase origin main || true
+            git pull --rebase origin main
             git push origin main
             echo "Modificările au fost publicate în main."
             echo "has_changes=true" >> $GITHUB_OUTPUT
@@ -153,6 +129,7 @@ jobs:
     name: Build & Deploy Updated Release to GitHub Pages
     needs: [rolling-update-check]
     if: needs.rolling-update-check.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch'
+    timeout-minutes: 30
     runs-on: ubuntu-24.04
     environment:
       name: github-pages
