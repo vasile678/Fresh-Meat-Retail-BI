@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
+import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { 
   RefreshCw, 
   CheckCircle2, 
@@ -117,7 +117,7 @@ export default function SmartRefreshButton({
     };
   }, [module]);
 
-  const config = getModuleConfig();
+  const config = useMemo(() => getModuleConfig(), [getModuleConfig]);
 
   const [isRefreshing, setIsRefreshing] = useState<boolean>(false);
   const [lastCheck, setLastCheck] = useState<string>(initialLastVerified || config.defaultLastCheck);
@@ -283,13 +283,16 @@ export default function SmartRefreshButton({
         const urlWithTs = `${pollUrl}${pollUrl.includes('?') ? '&' : '?'}t=${Date.now()}`;
         const res = await fetch(urlWithTs, { cache: 'no-store' });
         const contentType = (res.headers.get('content-type') || '').toLowerCase();
+        if (!res.ok || !contentType.includes('application/json')) {
+          throw new Error('Job status unavailable');
+        }
         if (res.ok && contentType.includes('application/json')) {
           const json = await res.json();
 
           // A. If tracking a specific job execution
           if (jobId && (json.id || json.job_id)) {
             const stage = json.stage || json.status || 'RUNNING';
-            const isFinished = stage === 'COMPLETED' || stage === 'PUBLISHED' || stage === 'RELEASE_PASS' || stage === 'RELEASE_BLOCKED' || stage === 'FAILED' || stage === 'BLOCKED';
+            const isFinished = stage === 'COMPLETED' || stage === 'PUBLISHED' || stage === 'RELEASE_BLOCKED' || stage === 'FAILED' || stage === 'BLOCKED';
 
             if (!isFinished && pollCountRef.current <= 50) {
               const step = json.current_step || 'Cercetare în curs...';
@@ -304,11 +307,15 @@ export default function SmartRefreshButton({
             if (isMountedRef.current) {
               setIsRefreshing(false);
 
-              if (stage === 'PUBLISHED' || (stage === 'COMPLETED' && json.release_status === 'RELEASE_PASS')) {
+              if (stage === 'PUBLISHED') {
                 setCurrentStatus('NOUTATI_CONFIRMATE');
                 setCurrentStatusLabel('Noutăți Confirmate');
                 setFeedbackMessage('Actualizare completă: date validate 100% (RELEASE_PASS).');
                 await fetchPersistedState();
+              } else if (stage === 'COMPLETED' && json.release_status === 'RELEASE_PASS') {
+                setCurrentStatus('FARA_MODIFICARI');
+                setCurrentStatusLabel('Fara modificari confirmate');
+                setFeedbackMessage(json.current_step);
               } else if (stage === 'RELEASE_BLOCKED' || json.status === 'BLOCKED' || json.release_status === 'FAIL_CLOSED') {
                 setCurrentStatus('VALIDARE_BLOCATA');
                 setCurrentStatusLabel('Validare Blocată');
@@ -404,6 +411,9 @@ export default function SmartRefreshButton({
           pollingTimerRef.current = null;
           if (isMountedRef.current) {
             setIsRefreshing(false);
+            setCurrentStatus('EROARE');
+            setCurrentStatusLabel('Rezultat neconfirmat');
+            setFeedbackMessage('Nu am putut confirma rezultatul colectarii. Raportul anterior a fost pastrat.');
             if (onRefreshCompleted) onRefreshCompleted();
           }
         }

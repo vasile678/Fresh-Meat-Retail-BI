@@ -44,7 +44,9 @@ jobs:
           VITE_BASE_PATH: '/Fresh-Meat-Retail-BI/'
 
       - name: Smoke test production server
-        run: npm run test:server
+        run: |
+          npm run test:server
+          node --import tsx --test tests/promo-outcome.mjs
 
       - name: Verify build output & dashboard export
         run: |
