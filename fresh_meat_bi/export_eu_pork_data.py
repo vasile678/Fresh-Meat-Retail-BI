@@ -164,7 +164,7 @@ def export_eu_pork_data(dataset_path: Path, output_json_path: Path, release_rece
         except Exception as e:
             errors.append(f"RELEASE_RECEIPT_ERROR: {e}")
 
-    is_baseline = dataset.get("week") in ("WK38", "WK44")
+    is_baseline = dataset.get("is_baseline_golden_reference", False)
     status = "RELEASE_PASS" if (not errors and (is_baseline or release_receipt_path)) else "FAIL_CLOSED"
 
     if rendered_png_path:
@@ -191,7 +191,7 @@ def export_eu_pork_data(dataset_path: Path, output_json_path: Path, release_rece
         "fail_closed_mode": "ACTIVE",
         "fail_closed_notice": (
             f"Raportul afișează release-ul autoritativ validat ({current_week}/{current_year}). "
-            "Toate cele 8 cotații europene sunt verificate conform standardului oficial."
+            "N/V indică o cotație neconfirmată pentru această săptămână."
         ),
         "classification_counts": dataset.get("classification_counts", {
             "confirmat_primar": sum(1 for r in enriched_rows if r.get("confirmation_level") == "CONFIRMAT PRIMAR"),

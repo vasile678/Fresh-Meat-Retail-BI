@@ -65,10 +65,6 @@ let lastCollectResult: any = null;
 
 // Helper to determine data file path
 function getExportFilePath(): string {
-  const distPath = path.resolve(__dirname, 'dist', 'data', 'retail_media_export.json');
-  if (isProd && fs.existsSync(distPath)) {
-    return distPath;
-  }
   return path.resolve(__dirname, 'public', 'data', 'retail_media_export.json');
 }
 
