@@ -485,6 +485,7 @@ def main():
     parser.add_argument("--simulate-primary-down", action="store_true", help="Simulate primary sources down and test secondary fallback")
     parser.add_argument("--get-target-week", action="store_true", help="Prints current target week string (e.g. WK45)")
     parser.add_argument("--is-due", action="store_true", help="Prints true if target week update is due, false otherwise")
+    parser.add_argument("--result-file", type=Path, help="Write the structured result for a job-specific caller")
     parser.add_argument("--test", action="store_true", help="Run scheduler unit tests")
     args = parser.parse_args()
     
@@ -504,6 +505,8 @@ def main():
         
     if args.run_autonomous:
         result = run_autonomous_cycle(force=args.force, simulate_primary_down=args.simulate_primary_down)
+        if args.result_file:
+            args.result_file.write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
         print(json.dumps(result, indent=2, ensure_ascii=False))
         sys.exit(0)
         

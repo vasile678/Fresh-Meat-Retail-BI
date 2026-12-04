@@ -1,4 +1,5 @@
 import express from 'express';
+import { classifyPromoOutcome } from './server-utils/promoOutcome';
 import path from 'path';
 import fs from 'fs';
 import { fileURLToPath } from 'url';
@@ -402,7 +403,8 @@ export type PromoJobStage =
   | 'RELEASE_BLOCKED'
   | 'DEPLOYING'
   | 'PUBLISHED'
-  | 'FAILED';
+  | 'FAILED'
+  | 'COMPLETED';
 
 export interface PromoJob {
   id: string;
@@ -452,9 +454,10 @@ function executePromoCollectorWithJob(
     promoJobsMap.set(jobId, job);
 
     const scriptPath = path.resolve(__dirname, 'fresh_meat_bi', 'promo_weekly_scheduler.py');
-    const pyProcess = spawn('python3', [scriptPath, ...flags], {
+    const resultPath = path.resolve(__dirname, 'fresh_meat_bi', `tmp_result_${jobId}.json`);
+    const pyProcess = spawn('python3', [scriptPath, ...flags, '--result-file', resultPath], {
       cwd: __dirname,
-      env: { ...process.env, PYTHONUNBUFFERED: '1', PYTHONPATH: `/usr/lib/python3/dist-packages:${process.env.PYTHONPATH || ''}` }
+      env: { ...process.env, PYTHONUNBUFFERED: '1' }
     });
 
     let stderrData = '';
@@ -526,32 +529,22 @@ function executePromoCollectorWithJob(
         } catch {}
       }
 
-      job.release_id = activeRelease?.release_id || null;
-      job.release_status = activeRelease?.release_status || (code === 0 ? 'RELEASE_PASS' : 'FAIL_CLOSED');
-
-      if (code === 0 && job.release_status === 'RELEASE_PASS') {
-        job.status = 'PUBLISHED';
-        job.stage_label = 'PUBLISHED';
-        job.current_step = 'Cercetare, validare și publicare finalizate cu succes (RELEASE_PASS).';
-        console.log(`[PROMO COLLECTOR JOB ${jobId}] Finalizat cu succes în ${durationSec}s: PUBLISHED`);
-
-        // Update manifest automatically
-        try {
-          const updateScript = path.resolve(__dirname, 'fresh_meat_bi', 'update_market_intelligence_manifest.py');
-          const manProc = spawn('python3', [updateScript], { cwd: __dirname });
-          manProc.on('close', () => {
-            console.log('[PROMO COLLECTOR] Manifest actualizat cu succes.');
-          });
-        } catch (e) {
-          console.warn('[PROMO COLLECTOR] Eroare actualizare manifest:', e);
-        }
-      } else {
-        job.status = 'RELEASE_BLOCKED';
-        job.stage_label = 'RELEASE_BLOCKED';
-        job.current_step = 'Validare Blocată: Regula FAIL_CLOSED activată (raportul anterior valid a fost conservat).';
-        job.error = stderrData.slice(0, 300) || 'Validare eșuată sau eroare la execuție';
-        console.error(`[PROMO COLLECTOR JOB ${jobId}] Blocat (FAIL_CLOSED) în ${durationSec}s`);
+      let result: any = null;
+      try {
+        result = JSON.parse(fs.readFileSync(resultPath, 'utf-8'));
+      } catch {} finally {
+        fs.rmSync(resultPath, { force: true });
       }
+      const outcome = classifyPromoOutcome(code, result, activeRelease);
+      job.release_id = outcome.success ? activeRelease?.release_id : null;
+      job.release_status = outcome.release_status;
+      job.status = outcome.status;
+      job.stage_label = outcome.status;
+      job.current_step = outcome.message;
+      if (!outcome.success) {
+        job.error = result?.action_result?.message || result?.action_result?.error || stderrData.slice(0, 300) || outcome.message;
+      }
+      console.log(`[PROMO COLLECTOR JOB ${jobId}] Finalizat in ${durationSec}s: ${outcome.status}`);
 
       lastCollectPromoResult = {
         job_id: jobId,
@@ -561,11 +554,14 @@ function executePromoCollectorWithJob(
         completed_at: job.completed_at_iso,
         status: job.status,
         release_status: job.release_status,
-        success: code === 0 && job.release_status === 'RELEASE_PASS'
+        success: outcome.success
       };
 
       activePromoJob = null;
-      resolve({ success: code === 0, code, durationSec });
+      resolve({ success: outcome.success, code, durationSec });
+    });
+    pyProcess.on('error', (error) => {
+      stderrData += error.message;
     });
   });
 }
