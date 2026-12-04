@@ -49,6 +49,7 @@ permissions:
 jobs:
   weekly-pipeline:
     name: Execute Weekly Controlled Pipeline
+    timeout-minutes: 30
     runs-on: ubuntu-24.04
     outputs:
       has_changes: ${{ steps.commit_push.outputs.has_changes }}
@@ -192,6 +193,8 @@ jobs:
             COMMIT_MSG="chore(bi): update promo weekly schedule audit diagnosis [skip ci]"
           fi
 
+          git add public/data/smart_refresh_state.json public/data/refresh_receipts/
+
           # 3. Check for staged changes
           if git diff --staged --quiet; then
             echo "No changes staged. Preserved existing production release unchanged."
@@ -204,7 +207,7 @@ jobs:
           git commit -m "$COMMIT_MSG"
           
           # Pull any remote updates without force pushing
-          git pull --rebase origin main || true
+          git pull --rebase origin main
           git push origin main
           echo "Successfully persisted updates to origin main."
           echo "has_changes=true" >> $GITHUB_OUTPUT
@@ -213,6 +216,7 @@ jobs:
     name: Build & Deploy Updated Release to GitHub Pages
     needs: [weekly-pipeline]
     if: needs.weekly-pipeline.outputs.has_changes == 'true' || (github.event_name == 'workflow_dispatch' && inputs.publish)
+    timeout-minutes: 30
     runs-on: ubuntu-24.04
     environment:
       name: github-pages

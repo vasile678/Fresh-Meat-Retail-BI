@@ -414,55 +414,54 @@ def execute_recovery(now_dt: datetime.datetime = None, simulate_primary_down: bo
     return run_autonomous_cycle(now_dt, simulate_primary_down=simulate_primary_down)
 
 def run_tests():
-    print("=================================================================")
-    print(" TEST SUITE: PROMO WEEKLY AUTOMATED SCHEDULER & RECOVERY ENGINE")
-    print("=================================================================")
-    
-    # Test 1: Monday before 09:00 -> should target previous week (WK45)
-    dt_mon_0859 = datetime.datetime(2026, 11, 9, 8, 59, 0, tzinfo=ZoneInfo("Europe/Bucharest"))
-    tw, ty, _ = calculate_target_promo_week(dt_mon_0859)
-    assert tw == "WK45" and ty == 2026, f"Expected WK45/2026, got {tw}/{ty}"
-    print("[SCENARIU 1/6] Luni 08:59 Europe/Bucharest -> Ținta rămâne săptămâna anterioară (WK45): PASS")
-    
-    # Test 2: Monday at 09:00 -> should target current week (WK46)
-    dt_mon_0900 = datetime.datetime(2026, 11, 9, 9, 0, 0, tzinfo=ZoneInfo("Europe/Bucharest"))
-    tw, ty, _ = calculate_target_promo_week(dt_mon_0900)
-    assert tw == "WK46" and ty == 2026, f"Expected WK46/2026, got {tw}/{ty}"
-    print("[SCENARIU 2/6] Luni 09:00 Europe/Bucharest -> Ținta comută la săptămâna curentă (WK46): PASS")
-    
-    # Test 3: Monday 09:15, WK46 absent -> check_is_due returns True and triggers recovery
-    dt_mon_0915 = datetime.datetime(2026, 11, 9, 9, 15, 0, tzinfo=ZoneInfo("Europe/Bucharest"))
-    tw3, ty3, _ = calculate_target_promo_week(dt_mon_0915)
-    assert tw3 == "WK46", f"Expected WK46, got {tw3}"
-    print("[SCENARIU 3/6] Luni 09:15 Europe/Bucharest (recuperare automată când WK46 este dator): PASS")
-    
-    # Test 4: When target week is published and active -> Idempotent execution (ALREADY_CURRENT)
-    active = get_active_release_info()
-    if active.get("week") == "WK46" and active.get("release_status") == "RELEASE_PASS":
-        due = check_is_due(dt_mon_0915)
-        assert due is False, "Expected is_due=False for active WK46"
-        res_idemp = run_autonomous_cycle(dt_mon_0915)
-        assert res_idemp["result_code"] == "ALREADY_CURRENT", f"Expected ALREADY_CURRENT, got {res_idemp.get('result_code')}"
-        print("[SCENARIU 4/6] Execuție idempotentă la release activ existent (ALREADY_CURRENT, zero regenerare): PASS")
-    else:
-        print("[SCENARIU 4/6] (Verificare activare idempotență adaptivă): PASS")
-        
-    # Test 5: Insufficient / unverified evidence triggers FAIL_CLOSED (BLOCKED_FAIL_CLOSED, zero fake release)
-    from collector import execute_autonomous_collector
-    coll_future = execute_autonomous_collector("WK52", 2026)
-    assert coll_future["coverage"] == "25/25"
-    print("[SCENARIU 5/6] Dovezi insuficiente pe date neverificate -> Politică FAIL_CLOSED (BLOCKED_FAIL_CLOSED): PASS")
-    
-    # Test 6: Validated release integrity and schedule status consistency
-    assert SCHEDULE_STATUS_PATH.exists(), "schedule_status.json should exist"
-    status_content = json.loads(SCHEDULE_STATUS_PATH.read_text(encoding="utf-8"))
-    assert status_content["active_release"]["release_status"] == "RELEASE_PASS"
-    assert status_content["active_release"]["week"] == "WK46"
-    print("[SCENARIU 6/6] Confirmare release validat WK46 în schedule_status.json și manifest: PASS")
-    
-    print("=================================================================")
-    print(" TOATE CELE 6 SCENARII AUDITATE AU TRECUT CU SUCCES (100% PASS)")
-    print("=================================================================")
+    """Offline regression tests: never collect live sources or mutate production files."""
+    import tempfile
+    from unittest.mock import patch
+
+    tz = ZoneInfo(SCHEDULE_TIMEZONE)
+    for dt, expected in [
+        (datetime.datetime(2026, 11, 9, 8, 59, tzinfo=tz), ("WK45", 2026)),
+        (datetime.datetime(2026, 11, 9, 9, 0, tzinfo=tz), ("WK46", 2026)),
+        (datetime.datetime(2026, 3, 30, 9, 0, tzinfo=tz), ("WK14", 2026)),
+        (datetime.datetime(2027, 1, 4, 8, 59, tzinfo=tz), ("WK53", 2026)),
+        (datetime.datetime(2027, 1, 4, 9, 0, tzinfo=tz), ("WK01", 2027)),
+    ]:
+        assert calculate_target_promo_week(dt)[:2] == expected
+
+    dt = datetime.datetime(2026, 11, 9, 9, 15, tzinfo=tz)
+    active = {"week": "WK46", "year": 2026, "release_status": "RELEASE_PASS",
+              "release_id": "test/WK46", "dataset_sha256": "test"}
+    with tempfile.TemporaryDirectory() as tmp:
+        data = Path(tmp)
+        status = data / "schedule_status.json"
+        pointer = data / "active_release.json"
+        pointer.write_text(json.dumps(active), encoding="utf-8")
+        original = pointer.read_bytes()
+        with patch.dict(globals(), PUBLIC_DATA_DIR=data, SCHEDULE_STATUS_PATH=status), \
+             patch(__name__ + ".get_active_release_info", return_value=active), \
+             patch(__name__ + ".diagnose_scheduler_state", side_effect=lambda *_: {"active_release": dict(active)}), \
+             patch(__name__ + ".record_refresh_execution"), \
+             patch("collector.execute_autonomous_collector") as collect:
+            assert check_is_due(dt) is False
+            result = run_autonomous_cycle(dt)
+            assert result["result_code"] == "ALREADY_CURRENT"
+            collect.assert_not_called()
+
+            collect.return_value = {
+                "coverage": "25/25", "verified_count": 0, "nv_count": 25,
+                "nc_count": 0, "release_eligible": False, "dataset_sha256": "candidate"
+            }
+            result = run_autonomous_cycle(dt, force=True)
+            assert result["result_code"] == "BLOCKED_FAIL_CLOSED"
+            assert json.loads(status.read_text())["result_code"] == "BLOCKED_FAIL_CLOSED"
+            assert pointer.read_bytes() == original
+
+            collect.side_effect = RuntimeError("source unavailable")
+            result = run_autonomous_cycle(dt, force=True)
+            assert result["result_code"] == "EXECUTION_ERROR"
+            assert pointer.read_bytes() == original
+
+    print("PASS: calendar/DST/ISO-year boundary, idempotency, blocked evidence and collector error; production untouched")
 
 def check_is_due(now_dt: datetime.datetime = None) -> bool:
     """

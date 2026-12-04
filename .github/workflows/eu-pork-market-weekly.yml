@@ -48,6 +48,7 @@ concurrency:
 jobs:
   eu-pork-weekly:
     name: Execute EU Pork Market Weekly Controlled Pipeline
+    timeout-minutes: 30
     runs-on: ubuntu-24.04
     outputs:
       has_changes: ${{ steps.commit_push.outputs.has_changes }}
@@ -312,7 +313,7 @@ jobs:
             echo "has_changes=false" >> $GITHUB_OUTPUT
           else
             git commit -m "chore(eu-pork): Weekly 09:00 Europe/Bucharest release publication ($TARGET_WEEK) [skip ci]"
-            git pull --rebase origin main || true
+            git pull --rebase origin main
             git push origin main
             echo "Modificările au fost publicate în main."
             echo "has_changes=true" >> $GITHUB_OUTPUT
@@ -322,6 +323,7 @@ jobs:
     name: Build & Deploy Updated Release to GitHub Pages
     needs: [eu-pork-weekly]
     if: needs.eu-pork-weekly.outputs.has_changes == 'true' || (github.event_name == 'workflow_dispatch' && inputs.publish)
+    timeout-minutes: 30
     runs-on: ubuntu-24.04
     environment:
       name: github-pages

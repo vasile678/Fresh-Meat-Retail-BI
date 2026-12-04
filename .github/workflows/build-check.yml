@@ -19,6 +19,7 @@ concurrency:
 jobs:
   build-frontend:
     name: Verify Application Build (React / Node.js)
+    timeout-minutes: 30
     runs-on: ubuntu-24.04
 
     steps:
@@ -33,11 +34,17 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Check TypeScript
+        run: npm run lint
+
       - name: Build application
         run: npm run build
         env:
           GITHUB_PAGES: 'true'
           VITE_BASE_PATH: '/Fresh-Meat-Retail-BI/'
+
+      - name: Smoke test production server
+        run: npm run test:server
 
       - name: Verify build output & dashboard export
         run: |
@@ -54,6 +61,7 @@ jobs:
 
   verify-bi-engine:
     name: Verify Fresh Meat BI Python Engine
+    timeout-minutes: 30
     runs-on: ubuntu-24.04
 
     steps:
@@ -80,11 +88,14 @@ jobs:
           python3 fresh_meat_bi/test_engine.py
           python3 fresh_meat_bi/test_weekly_pipeline.py
           python3 fresh_meat_bi/test_daily_retail_media.py
+          python3 fresh_meat_bi/promo_weekly_scheduler.py --test
+          python3 fresh_meat_bi/test_strategic_category_intelligence.py
 
   deploy-pages:
     name: Deploy to GitHub Pages
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: [build-frontend, verify-bi-engine]
+    timeout-minutes: 30
     runs-on: ubuntu-24.04
     environment:
       name: github-pages

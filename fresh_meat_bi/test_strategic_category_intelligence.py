@@ -36,8 +36,19 @@ class TestStrategicCategoryIntelligence(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        # Ensure fresh calculation
+        # Restore generated files after testing; CI tests must not publish their own state.
+        cls._original_files = {p: p.read_bytes() if p.exists() else None for p in
+                               (RETAIL_MEDIA_FILE, PUBLIC_DATA_DIR / "market_intelligence_manifest.json")}
+        cls.addClassCleanup(cls._restore_files)
         assert update_strategic_category_intelligence() is True
+
+    @classmethod
+    def _restore_files(cls):
+        for path, content in cls._original_files.items():
+            if content is None:
+                path.unlink(missing_ok=True)
+            else:
+                path.write_bytes(content)
 
     def test_01_release_id_synchronization(self):
         """1. Strategic Category Intelligence citește exact release_id activ din active_release.json."""
@@ -53,83 +64,61 @@ class TestStrategicCategoryIntelligence(unittest.TestCase):
         """2. Excluderea ofertelor expirate (Kaufland spată 14.90 lei/kg expirată la 03.11)."""
         comp_intel = recalculate_competitive_intelligence()
         
-        # In executive summary
-        summary = comp_intel["executive_summary"]
-        self.assertIn("ACTIVE OFFERS ONLY", summary)
-        self.assertIn("14,90", summary)
-        self.assertIn("expirat", summary.lower())
-
-        # In Retailer Dashboard (Kaufland row)
-        kaufland_row = next((r for r in comp_intel["retailer_dashboard"] if r["retailer"] == "Kaufland"), None)
-        self.assertIsNotNone(kaufland_row, "Kaufland must exist in retailer dashboard")
-        self.assertIn("Spată porc f.o. N/V", kaufland_row["lead_kvi_price"])
-        self.assertIn("expirată la 03.11", kaufland_row["lead_kvi_price"])
-        self.assertNotIn("14,90 lei/kg (activ)", kaufland_row["lead_kvi_price"])
-
-        # Check Top Signals: Kaufland must NOT be listed as active price leader on spată
-        for sig in comp_intel["top_signals"]:
-            if "spat" in sig["signal"].lower() and "kaufland" in sig["signal"].lower():
-                self.assertIn("expirat", sig["signal"].lower())
+        # Derive expectations from the active dataset, never a historical week/price.
+        _, promo = get_active_promo_data()
+        spata = next(c for c in promo["cells"]
+                     if c["retailer"] == "Kaufland" and c["kvi"] == "Spată porc fără os")
+        row = next(r for r in comp_intel["retailer_dashboard"] if r["retailer"] == "Kaufland")
+        self.assertTrue(comp_intel["active_offers_only"])
+        if spata["status"] == "VERIFIED":
+            price = f'{spata["price_lei_kg"]:.2f}'.replace(".", ",")
+            self.assertIn(f"Spată porc f.o. {price} lei/kg", row["lead_kvi_price"])
+        else:
+            self.assertIn("Spată porc f.o. N/V", row["lead_kvi_price"])
+        # A stale numeric value on an unverified cell must never become an offer.
+        from copy import deepcopy
+        from unittest.mock import patch
+        fixture = deepcopy(promo)
+        cell = next(c for c in fixture["cells"]
+                    if c["retailer"] == "Kaufland" and c["kvi"] == "Spată porc fără os")
+        cell.update(status="N/V", price_lei_kg=987.65)
+        pointer, _ = get_active_promo_data()
+        with patch("strategic_category_intelligence.get_active_promo_data", return_value=(pointer, fixture)):
+            result = recalculate_competitive_intelligence()
+        row = next(r for r in result["retailer_dashboard"] if r["retailer"] == "Kaufland")
+        self.assertIn("Spată porc f.o. N/V", row["lead_kvi_price"])
+        self.assertNotIn("987,65", row["lead_kvi_price"])
 
     def test_03_separate_standard_card_cupon_prices(self):
-        """3. Separarea prețurilor standard, cu card și cupon."""
-        active_pointer, promo_data = get_active_promo_data()
-        comp_intel = recalculate_competitive_intelligence()
+        """Display available price tiers without importing prices from another week."""
+        _, promo = get_active_promo_data()
+        intel = recalculate_competitive_intelligence()
+        rows = {r["retailer"].upper(): r for r in intel["retailer_dashboard"]}
+        for cell in promo["cells"]:
+            if cell["status"] != "VERIFIED" or cell["retailer"] != "Lidl":
+                continue
+            if cell["kvi"] not in ("Ceafă porc fără os", "Cotlet porc fără os", "Piept pui dezosat"):
+                continue
+            standard = cell.get("price_standard_lei_kg")
+            coupon = cell.get("price_cupon_lei_kg")
+            if standard and coupon and standard != coupon:
+                text = rows["LIDL"]["lead_kvi_price"]
+                for price, label in ((standard, "std"), (coupon, "cupon")):
+                    formatted = f"{price:.2f}".replace(".", ",")
+                    self.assertIn(f"{formatted} lei/kg ({label})", text)
 
-        # Lidl separation
-        lidl_row = next((r for r in comp_intel["retailer_dashboard"] if r["retailer"] == "Lidl"), None)
-        self.assertIsNotNone(lidl_row)
-        if active_pointer.get("week") == "WK45":
-            self.assertIn("16,90 lei/kg (cupon)", lidl_row["lead_kvi_price"])
-            self.assertIn("19,90 lei/kg (std)", lidl_row["lead_kvi_price"])
-            penny_row = next((r for r in comp_intel["retailer_dashboard"] if r["retailer"] == "Penny"), None)
-            self.assertIsNotNone(penny_row)
-            self.assertIn("15,99 lei/kg (card)", penny_row["lead_kvi_price"])
-            self.assertIn("17,99 lei/kg (card)", penny_row["lead_kvi_price"])
-        elif active_pointer.get("week") == "WK47":
-            self.assertIn("18,90 lei/kg", lidl_row["lead_kvi_price"])
-            self.assertIn("19,90 lei/kg", lidl_row["lead_kvi_price"])
-            penny_row = next((r for r in comp_intel["retailer_dashboard"] if r["retailer"] == "Penny"), None)
-            self.assertIsNotNone(penny_row)
-            self.assertIn("15,99 lei/kg (card)", penny_row["lead_kvi_price"])
-            self.assertIn("24,60 lei/kg (card)", penny_row["lead_kvi_price"])
-        else:
-            self.assertIn("17,90 lei/kg (cupon)", lidl_row["lead_kvi_price"])
-            self.assertIn("23,90 lei/kg (std)", lidl_row["lead_kvi_price"])
-            penny_row = next((r for r in comp_intel["retailer_dashboard"] if r["retailer"] == "Penny"), None)
-            self.assertIsNotNone(penny_row)
-            self.assertIn("26,90 lei/kg", penny_row["lead_kvi_price"])
-
-    def test_04_market_leaders_recalculated_wk45(self):
-        """4. Recalcularea corectă a liderilor conform săptămânii active."""
-        active_pointer, promo_data = get_active_promo_data()
-        comp_intel = recalculate_competitive_intelligence()
-
-        kaufland_row = next(r for r in comp_intel["retailer_dashboard"] if r["retailer"] == "Kaufland")
-        lidl_row = next(r for r in comp_intel["retailer_dashboard"] if r["retailer"] == "Lidl")
-
-        if active_pointer.get("week") == "WK45":
-            self.assertIn("Cotlet porc f.o. 15,90 lei/kg", kaufland_row["lead_kvi_price"])
-            self.assertIn("Pulpă porc f.o. 15,99 lei/kg", kaufland_row["lead_kvi_price"])
-            penny_row = next(r for r in comp_intel["retailer_dashboard"] if r["retailer"] == "Penny")
-            self.assertIn("Pulpă porc f.o. 15,99 lei/kg (card)", penny_row["lead_kvi_price"])
-            self.assertIn("Spată porc f.o. 18,90 lei/kg", lidl_row["lead_kvi_price"])
-            self.assertIn("Ceafă porc f.o. 23,90 lei/kg", lidl_row["lead_kvi_price"])
-        elif active_pointer.get("week") == "WK47":
-            self.assertIn("Pulpă porc f.o. 15,99 lei/kg", kaufland_row["lead_kvi_price"])
-            self.assertIn("Ceafă porc f.o. 20,99 lei/kg", kaufland_row["lead_kvi_price"])
-            penny_row = next(r for r in comp_intel["retailer_dashboard"] if r["retailer"] == "Penny")
-            self.assertIn("Spată porc f.o. 15,99 lei/kg (card)", penny_row["lead_kvi_price"])
-            self.assertIn("Piept pui dezosat 24,60 lei/kg (card)", penny_row["lead_kvi_price"])
-            self.assertIn("Spată porc f.o. 18,90 lei/kg", lidl_row["lead_kvi_price"])
-            self.assertIn("Cotlet porc f.o. 19,90 lei/kg", lidl_row["lead_kvi_price"])
-        else:
-            # WK46 leaders
-            self.assertIn("Cotlet porc f.o. 15,90 lei/kg", kaufland_row["lead_kvi_price"])
-            self.assertIn("Pulpă porc f.o. 15,99 lei/kg", kaufland_row["lead_kvi_price"])
-            self.assertIn("Ceafă porc f.o. 17,90 lei/kg (cupon)", lidl_row["lead_kvi_price"])
-            penny_row = next(r for r in comp_intel["retailer_dashboard"] if r["retailer"] == "Penny")
-            self.assertIn("Piept pui dezosat 26,90 lei/kg", penny_row["lead_kvi_price"])
+    def test_04_recalculate_market_leaders(self):
+        """Verified displayed prices come from the active release's cells."""
+        _, promo = get_active_promo_data()
+        intel = recalculate_competitive_intelligence()
+        rows = {r["retailer"].upper(): r for r in intel["retailer_dashboard"]}
+        for cell in promo["cells"]:
+            if cell["status"] != "VERIFIED":
+                continue
+            text = rows[cell["retailer"].upper()]["lead_kvi_price"]
+            prices = [cell.get(k) for k in ("price_lei_kg", "price_standard_lei_kg", "price_card_lei_kg", "price_cupon_lei_kg")]
+            self.assertTrue(any(f"{price:.2f}".replace(".", ",") + " lei/kg" in text
+                                for price in prices if isinstance(price, (int, float))), cell)
 
     def test_05_no_unsupported_prices_for_mega_and_profi(self):
         """5. Fără prețuri inventate pentru Mega Image și Profi (neincluse în matricea 5x5)."""
