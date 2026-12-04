@@ -625,6 +625,8 @@ def collect_retailer_live_intelligence(retailer: dict, all_available_articles: l
     now_audit = now_dt.strftime("%d.%m.%Y %H:%M")
 
     for it in deduped:
+        if not is_published_within_days(it["published_at"], now_dt):
+            continue
         pillar_key = classify_article_to_pillar(it["title"], it["summary"])
         # Maximum 2 items per pillar to keep concise executive focus
         if len(pillars_data[pillar_key]["items"]) >= 2:
@@ -655,7 +657,7 @@ def collect_retailer_live_intelligence(retailer: dict, all_available_articles: l
     return pillars_data
 
 def get_verified_publications(today_str: str, now_dt: datetime.datetime):
-    now_audit = now_dt.strftime("%d.%m.%Y, 08:00")
+    now_audit = now_dt.strftime("%d.%m.%Y, %H:%M")
     start_dt = now_dt
     start_time_iso = start_dt.isoformat()
 
@@ -672,13 +674,24 @@ def get_verified_publications(today_str: str, now_dt: datetime.datetime):
     audit_summary = []
     all_pool_articles = []
 
+    from concurrent.futures import ThreadPoolExecutor
+    def scan(pid):
+        try:
+            return scrape_publication_live(pid)
+        except Exception as exc:
+            print(pid, str(exc))
+            return []
+    with ThreadPoolExecutor(14) as pool:
+        hits = dict(zip((p["id"] for p in existing_pubs), pool.map(scan, [p["id"] for p in existing_pubs])))
+    if not any(hits.values()):
+        raise RuntimeError("No live publication returned articles")
     for p in existing_pubs:
         pid = p["id"]
         pname = p["name"]
         purl = p["website"]
         print(f"[*] Colectare {pname:<24} [{pid}] ... ", end="", flush=True)
 
-        live_articles = scrape_publication_live(pid)
+        live_articles = hits[pid]
         candidates_count = len(live_articles)
         current_articles = p.get("articles", [])
 
@@ -698,7 +711,7 @@ def get_verified_publications(today_str: str, now_dt: datetime.datetime):
             if not t or len(t) < 15:
                 rejected.append({"url": u, "reason": "SHORT_OR_PLACEHOLDER_TITLE"})
                 continue
-            if not d:
+            if not is_published_within_days(d, now_dt):
                 rejected.append({"url": u, "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"})
                 continue
 
@@ -743,7 +756,7 @@ def get_verified_publications(today_str: str, now_dt: datetime.datetime):
             u = ea.get("url", "").strip()
             t = ea.get("title", "").strip()
             d = ea.get("published_at") or ea.get("date")
-            if not u or not t or not d or not u.startswith("http"):
+            if not u or not t or not is_published_within_days(d, now_dt) or not u.startswith("http"):
                 continue
             norm_title = re.sub(r'\W+', '', t.lower())
             if u in seen_urls or norm_title in seen_titles:
@@ -767,7 +780,7 @@ def get_verified_publications(today_str: str, now_dt: datetime.datetime):
             all_pool_articles.append(clean_ea)
 
         combined.sort(key=date_sort_key, reverse=True)
-        final_articles = combined[:3]
+        final_articles = combined[:12]
 
         clean_p = dict(p)
         clean_p["articles"] = final_articles
@@ -809,6 +822,8 @@ def get_verified_publications(today_str: str, now_dt: datetime.datetime):
         "publications_audit": audit_summary
     }
 
+    if not any(hits.values()) or not any(is_published_within_days(a.get("published_at"), now_dt) for group in hits.values() for a in group):
+        raise RuntimeError("No current dated articles, preserving last report")
     VERIFIED_FILE.write_text(json.dumps(updated_pubs, indent=2, ensure_ascii=False), encoding="utf-8")
     RECEIPT_FILE.write_text(json.dumps(receipt, indent=2, ensure_ascii=False), encoding="utf-8")
 
@@ -896,8 +911,10 @@ def generate_retail_media_data(
     total_retailer_new_items = 0
     fallback_events = []
 
-    for r_meta in RETAILERS_META:
-        p_stream = collect_retailer_live_intelligence(r_meta, all_pool, now_ro)
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(7) as pool:
+        streams = list(pool.map(lambda r: collect_retailer_live_intelligence(r, all_pool, now_ro), RETAILERS_META))
+    for r_meta, p_stream in zip(RETAILERS_META, streams):
         r_entry = dict(r_meta)
         # Remove internal search keys before output
         r_entry.pop("search_slug", None)
@@ -930,7 +947,11 @@ def generate_retail_media_data(
         print(f"    • {r_meta['name']:<12}: {active_pillars}/6 piloni cu informații verificate (+{r_new_count} noutăți)")
         retailers_data.append(r_entry)
 
-    total_new_accepted = receipt["total_new_articles_accepted"] + total_retailer_new_items
+    def urls(publications, retailers):
+        return {a["url"] for pub in publications for a in pub["articles"]} | {
+            a["url"] for r in retailers for pillar in r["intelligence_stream"].values() for a in pillar["items"]}
+    old = existing_data or {}
+    total_new_accepted = len(urls(pubs, retailers_data) - urls(old.get("publications", []), old.get("retailers", [])))
 
     # Classification counts
     is_fallback_engaged = simulate_primary_down or len(fallback_events) > 0
@@ -939,17 +960,17 @@ def generate_retail_media_data(
     unavail_count = sum(1 for r in retailers_data for pil in r["intelligence_stream"].values() if not pil["has_news"])
 
     classification_counts = {
-        "confirmat_primar": 0 if simulate_primary_down else 7, # 7 verified baseline official retailer tracks
-        "confirmat_secundar": sec_art_count + sec_ret_items,
+        "confirmat_primar": 0, # 7 verified baseline official retailer tracks
+        "confirmat_secundar": sec_art_count,
         "neconfirmat": 0,
         "indisponibil": unavail_count
     }
 
-    primary_sources = [f"{r['name']} România (Portal Oficial)" for r in RETAILERS_META]
+    primary_sources = []
     secondary_sources = [p["name"] for p in pubs]
 
     # CASE B: SIMULATE NO NEWS / ZERO NEW DATA FOUND
-    if simulate_no_news or (total_new_accepted == 0 and not force):
+    if simulate_no_news or total_new_accepted == 0:
         print("\n[i] Niciun item nou validat în acest ciclu de scanare. Se menține ediția anterioară cu statut 'Fără noutăți verificate'.")
         update_state = "NO_NEW_DATA"
         update_state_label = "Fără noutăți verificate"
@@ -959,7 +980,7 @@ def generate_retail_media_data(
         update_state = "VERIFIED_FRESH_UPDATE"
         update_state_label = f"Actualizare Verificată (+{total_new_accepted} noutăți)"
         edition_date = today_str
-        edition_time = "08:00"
+        edition_time = now_ro.strftime("%H:%M")
 
     last_successful_check = now_ro.strftime("%d.%m.%Y %H:%M")
 
@@ -1023,7 +1044,7 @@ def generate_retail_media_data(
     print(f"  Fallback angajat: {is_fallback_engaged} ({len(fallback_events)} evenimente)")
 
     # Archive historical snapshot
-    archive_report_snapshot(payload, edition_date, edition_time)
+    archive_report_snapshot(payload, today_str, now_ro.strftime("%H:%M:%S"))
 
     # Update unified manifest
     try:

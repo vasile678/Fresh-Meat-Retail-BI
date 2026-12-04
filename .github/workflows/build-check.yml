@@ -25,6 +25,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event_name == 'push' && 'main' || github.sha }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v5
@@ -69,6 +71,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event_name == 'push' && 'main' || github.sha }}
 
       - name: Setup Python
         uses: actions/setup-python@v6

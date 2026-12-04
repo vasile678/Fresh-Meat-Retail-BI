@@ -1,6 +1,9 @@
 name: Retail Media Monitor - Daily Competitive Intelligence
 
 on:
+  push:
+    branches: [main]
+    paths: [fresh_meat_bi/refresh_markets.py]
   schedule:
     # Rulează la 05:00 UTC și 06:00 UTC în fiecare zi (inclusiv sâmbătă și duminică).
     # Gestionează automat ora de vară (EEST = UTC+3, 05:00 UTC) și ora de iarnă (EET = UTC+2, 06:00 UTC)
@@ -53,7 +56,7 @@ jobs:
           now = datetime.datetime.now(tz)
           today_str = now.strftime('%d.%m.%Y')
           hour = now.hour
-          is_forced = '${{ github.event_name }}' in ['workflow_dispatch', 'repository_dispatch'] or '${{ github.event.inputs.force_run }}' == 'true'
+          is_forced = '${{ github.event_name }}' in ['workflow_dispatch', 'repository_dispatch', 'push'] or '${{ github.event.inputs.force_run }}' == 'true'
           print(f'Ora locală în Europe/Bucharest: {now.strftime(\"%Y-%m-%d %H:%M:%S\")} (ora: {hour})')
 
           export_file = 'public/data/retail_media_export.json'
@@ -61,7 +64,7 @@ jobs:
           if os.path.exists(export_file):
               try:
                   data = json.load(open(export_file))
-                  if data.get('updated_date') == today_str and data.get('status') == 'ACTIVE_MONITORED':
+                  if data.get('last_successful_check', '').startswith(today_str) and data.get('status') == 'ACTIVE_MONITORED':
                       already_updated_today = True
               except Exception:
                   pass
@@ -70,7 +73,7 @@ jobs:
           if is_forced:
               print('Execuție forțată solicitată (workflow_dispatch).')
               should_run = True
-          elif hour == 8:
+          elif hour == 8 and not already_updated_today:
               print('Fereastra exactă de rulare 08:00 Europe/Bucharest confirmată.')
               should_run = True
           elif hour > 8 and not already_updated_today:
@@ -88,7 +91,14 @@ jobs:
       - name: Execute Autonomous Daily Retail Media Monitor Pipeline
         if: env.SHOULD_RUN == 'true'
         run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            sudo apt-get update
+            sudo apt-get install -y fonts-dejavu-core
+            pip install -r fresh_meat_bi/requirements.txt
+            python3 fresh_meat_bi/refresh_markets.py
+          fi
           python3 fresh_meat_bi/daily_retail_media_monitor.py
+          python3 fresh_meat_bi/update_market_intelligence_manifest.py
           python3 fresh_meat_bi/test_daily_retail_media.py
 
       - name: Commit and Push Updated Export
@@ -97,6 +107,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data/smart_refresh_state.json public/data/retail_media_history public/data/refresh_receipts
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            git add public/releases public/EU_PORK_MARKET_*.png public/data/eu_pork_market_export.json fresh_meat_bi/EU_*WK*.json
+          fi
           git add public/data/retail_media_export.json fresh_meat_bi/verified_publications.json public/data/market_intelligence_manifest.json fresh_meat_bi/daily_collector_audit_receipt.json
           if git diff --staged --quiet; then
             echo "Nicio modificare nouă detectată în dataset. Datele sunt la zi."

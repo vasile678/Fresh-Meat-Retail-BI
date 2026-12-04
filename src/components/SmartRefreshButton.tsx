@@ -350,7 +350,17 @@ export default function SmartRefreshButton({
           // B. Tracking standard module status endpoint
           const isStillRunning = json.is_collecting === true || json.status === 'COLLECTING';
 
-          if (!isStillRunning || pollCountRef.current > 35) {
+          if (isStillRunning && pollCountRef.current <= 180) return;
+          if (isStillRunning || json.last_result?.success !== true) {
+            if (pollingTimerRef.current) clearInterval(pollingTimerRef.current);
+            pollingTimerRef.current = null;
+            setIsRefreshing(false);
+            setCurrentStatus('EROARE');
+            setCurrentStatusLabel('Actualizare neconfirmată');
+            setFeedbackMessage('Ultima rulare nu a confirmat actualizarea. Raportul anterior este păstrat.');
+            return;
+          }
+          if (!isStillRunning) {
             if (pollingTimerRef.current) clearInterval(pollingTimerRef.current);
             pollingTimerRef.current = null;
 
