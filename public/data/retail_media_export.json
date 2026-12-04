@@ -1986,153 +1986,98 @@
     }
   ],
   "competitive_intelligence": {
-    "release_id": "2026/WK47_071bb1ea",
-    "promo_week": "WK47",
+    "release_id": "2026/WK49_0ca148ed",
+    "promo_week": "WK49",
     "promo_year": 2026,
-    "promo_period": "16–22 NOI 2026",
+    "promo_period": "30 NOI – 06 DEC 2026",
     "active_offers_only": true,
-    "synchronized_at_utc": "2026-11-30T16:31:05.870236+00:00",
-    "executive_summary": "Sinteza comercială WK47 (16–22 NOI 2026) relevă o reconfigurare semnificativă a peisajului promoțional. Kaufland devine noul lider absolut de piață pe spată de porc fără os la 13,99 lei/kg (-39%, redus de la 22,99 lei în catalogul regional Muntenia, pag. 1/64), devansând PENNY (15,99 lei/kg) cu 2,00 lei/kg și Lidl (18,90 lei/kg) cu 4,91 lei/kg. Totodată, Kaufland domină pulpa de porc fără os la 15,99 lei/kg (-33%, redus de la 23,99 lei) și ceafa de porc fără os la 20,99 lei/kg (-27%, redus de la 28,99 lei) fără condiționare de card. PENNY conduce segmentul de carne de pasăre pe piept de pui dezosat la 24,60 lei/kg (caserolă 650g la 15,99 lei, -25% prin PENNY Card). Lidl menține spata de porc f.o. la 18,90 lei/kg în catalog și cotletul la preț permanent de raft 19,90 lei/kg. Carrefour și Auchan nu înregistrează oferte promoționale confirmate pe cele 5 KVI monitorizate în săptămâna 16–22.11.",
+    "synchronized_at_utc": "2026-12-04T06:58:27.393970+00:00",
+    "executive_summary": "WK49 2026 (30 NOI – 06 DEC 2026): 3 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Cotlet porc f.o. 16,99 lei/kg; Lidl: Piept pui dezosat 24,50 lei/kg",
     "top_signals": [
       {
-        "source": "Kaufland / Ediția Muntenia & Rolling Update WK47",
-        "date": "18.11.2026",
+        "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+        "date": "2026-12-04",
         "type": "PRICE_LEADERSHIP",
-        "signal": "Kaufland devine noul lider absolut de piață la spată de porc f.o. cu 13,99 lei/kg (catalog regional Muntenia, -39% de la 22,99 lei, pag. 1/64), depășind ofertele PENNY (15,99 lei/kg) și Lidl (18,90 lei/kg). De asemenea, Kaufland domină pulpa de porc f.o. la 15,99 lei/kg (-33%) și ceafa de porc f.o. la 20,99 lei/kg (-27%) fără condiționare de card.",
-        "impact": "Stabilește noul preț minim de referință la 13,99 lei/kg pentru spata de porc f.o. și consolidează leadership-ul de preț Kaufland pe carnea proaspătă de porc."
+        "signal": "Kaufland: Cotlet porc f.o. 16,99 lei/kg",
+        "impact": "Minim intre ofertele verificate pentru acest KVI; reducere catalog"
       },
       {
-        "source": "PENNY / Promoții Active WK47",
-        "date": "16.11.2026",
-        "type": "PRICE_MOVE",
-        "signal": "PENNY oferă al doilea cel mai bun preț la spată de porc f.o. cu 15,99 lei/kg (cu PENNY Card, -26% de la 21,90 lei/kg) și preia conducerea pe piept de pui dezosat la 24,60 lei/kg (caserolă 650g la 15,99 lei, -25%).",
-        "impact": "Reconfigurează ierarhia competitivă a discounterilor pe pasăre, punând presiune pe volumele Lidl."
-      },
-      {
-        "source": "EU Pork Market (WK47 · 19.11.2026)",
-        "date": "19.11.2026",
-        "type": "EU_MARKET",
-        "signal": "Bursa germană VEZG se stabilizează la 1.320 €/kg SG (±0), în timp ce bursa franceză MPB coboară la 1.394 €/kg carcasă, iar cotațiile poloneze Clasa E se retrag la 5.66 PLN/kg sub afluxul de carne germană.",
-        "impact": "Oportunitate de achiziție la cost avantajos pentru volumele de spată și pulpă importate de procesatori."
-      },
-      {
-        "source": "Meat.Milk & Revista Piața",
-        "date": "16.11.2026",
-        "type": "REGULATORY_COMPLIANCE",
-        "signal": "Sprijinul strategic pentru sectorul suin autohton intră în faza verificărilor finale, consolidând aprovizionarea cu origine România.",
-        "impact": "Securizează contractele anuale cu fermierii locali și crește ponderea cărnii românești la raft."
+        "source": "https://www.lidl.ro/p/piept-de-pui-dezosat/p11602152",
+        "date": "2026-12-04",
+        "type": "PRICE_LEADERSHIP",
+        "signal": "Lidl: Piept pui dezosat 24,50 lei/kg",
+        "impact": "Minim intre ofertele verificate pentru acest KVI; pret catalog standard"
       }
     ],
     "retailer_dashboard": [
       {
         "retailer": "Lidl",
-        "aggressiveness": "MEDIE-RIDICATĂ",
-        "primary_mechanic": "Promoție catalog spată (1,89 lei/100g) + Preț permanent raft cotlet (19,90 lei/kg)",
-        "lead_kvi_price": "Spată porc f.o. 18,90 lei/kg | Cotlet porc f.o. 19,90 lei/kg",
-        "private_brand_share": "Peste 85% volum carne din mărcile proprii Cămara Noastră & Pikok",
-        "positioning_note": "Spată f.o. la 18,90 lei/kg în catalogul săptămânal 16–22.11; cotlet f.o. la preț standard de raft 19,90 lei/kg; cupoanele Lidl Plus anterioare pe ceafă și piept au expirat la 15.11."
+        "aggressiveness": "N/V",
+        "primary_mechanic": "pret catalog standard; pret cu card Lidl Plus",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. 21,50 lei/kg (card) / 31,90 lei/kg (std) | Ceafă porc f.o. N/V | Piept pui dezosat 24,50 lei/kg",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "2 oferte verificate in WK49; diferentele de card si valabilitate raman distincte."
       },
       {
         "retailer": "Kaufland",
-        "aggressiveness": "RIDICATĂ",
-        "primary_mechanic": "Reduceri directe catalog (-27% la -39%) 11–17.11 și 18–24.11 (inclusiv ediția Muntenia)",
-        "lead_kvi_price": "Spată porc f.o. 13,99 lei/kg (Muntenia) | Pulpă porc f.o. 15,99 lei/kg | Ceafă porc f.o. 20,99 lei/kg | Piept pui dezosat 32,79 lei/kg",
-        "private_brand_share": "Peste 75% din carne sub mărcile K-Purland și Vreau din România",
-        "positioning_note": "Lider absolut pe spată f.o. (13,99 lei/kg, -39% de la 22,99 lei, catalog Muntenia), pulpă f.o. (15,99 lei/kg, -33%) și ceafă f.o. (20,99 lei/kg, -27%) fără condiționare de card. Cotletul este N/V."
+        "aggressiveness": "N/V",
+        "primary_mechanic": "reducere catalog",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. 16,99 lei/kg | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "1 oferte verificate in WK49; diferentele de card si valabilitate raman distincte."
       },
       {
         "retailer": "Penny",
-        "aggressiveness": "RIDICATĂ",
-        "primary_mechanic": "Preț redus cu scanare PENNY Card (-25% la -26%)",
-        "lead_kvi_price": "Spată porc f.o. 15,99 lei/kg (card) | Piept pui dezosat 24,60 lei/kg (card)",
-        "private_brand_share": "Peste 80% din carnea proaspătă sub marca proprie Hanul Boieresc (100% România)",
-        "positioning_note": "Al doilea cel mai bun preț pe spată f.o. (15,99 lei/kg, depășit de Kaufland Muntenia 13,99 lei/kg) și lider pe piept de pui dezosat (24,60 lei/kg, caserolă 650g la 15,99 lei) prin scanare PENNY Card; ofertele anterioare pe cotlet și pulpă au expirat."
+        "aggressiveness": "N/V",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "0 oferte verificate in WK49; diferentele de card si valabilitate raman distincte."
       },
       {
         "retailer": "Carrefour",
-        "aggressiveness": "MEDIE",
-        "primary_mechanic": "Promoții oficiale zilnice (promotiile-zilei) + ActForFood",
-        "lead_kvi_price": "N/V pe cele 5 produse KVI monitorizate (fără promoție activă în catalogul curent)",
-        "private_brand_share": "55-60% din volum acoperit de Filiera Calității Carrefour și Drag de România",
-        "positioning_note": "Diferențiere prin trasabilitate și calitatea superioară a Filiera Calității; absență promoții agresive pe KVI proaspete de bază în săptămâna curentă."
+        "aggressiveness": "N/V",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "0 oferte verificate in WK49; diferentele de card si valabilitate raman distincte."
       },
       {
         "retailer": "Profi",
-        "aggressiveness": "MEDIE-RIDICATĂ",
-        "primary_mechanic": "Cuponiada din aplicație + Promoții locale de proximitate",
-        "lead_kvi_price": "Neinclus în matricea promoțională 5×5 (promoții locale de proximitate și Cuponiada)",
-        "private_brand_share": "Circa 65% sub brandul Ferma din Deal și mărci partenere",
-        "positioning_note": "Accesibilitate geografică maximă în cartiere și mediul rural; promoții rapide de weekend."
+        "aggressiveness": "N/V",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Neinclus în matricea promoțională 5×5",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "0 oferte verificate in WK49; diferentele de card si valabilitate raman distincte."
       },
       {
         "retailer": "Auchan",
-        "aggressiveness": "MEDIE",
-        "primary_mechanic": "Reduceri directe magazin online / catalog + Cashback MyClub",
-        "lead_kvi_price": "N/V pe cele 5 produse KVI monitorizate (fără promoție activă în catalogul curent)",
-        "private_brand_share": "Aproximativ 50% din volum reprezentat de Filiera Auchan și Pouce",
-        "positioning_note": "Atragerea familiilor mari prin caserole de volum economic; fără ofertă promoțională confirmată pe cele 5 KVI în săptămâna curentă."
+        "aggressiveness": "N/V",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "0 oferte verificate in WK49; diferentele de card si valabilitate raman distincte."
       },
       {
         "retailer": "Mega Image",
-        "aggressiveness": "MODERATĂ",
-        "primary_mechanic": "Prețuri speciale Card Connect + Pachete proaspete ready-to-cook",
-        "lead_kvi_price": "Neinclus în matricea promoțională 5×5 (orientare premium pe piese feliate porționate)",
-        "private_brand_share": "Peste 60% prin Gusturi Românești și Mega Apetit",
-        "positioning_note": "Poziționare premium bazată pe proximitate urbană rapidă, comoditate (ready-to-cook) și carne porționată fin."
+        "aggressiveness": "N/V",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Neinclus în matricea promoțională 5×5",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "0 oferte verificate in WK49; diferentele de card si valabilitate raman distincte."
       }
     ],
-    "viral_alerts": [
-      {
-        "category": "Prețuri la Raft vs. Aplicație",
-        "status": "SENSIBILITATE RIDICATĂ",
-        "detail": "Consumatorii semnalează pe rețelele sociale discrepanțe la casă când cupoanele din aplicație nu sunt activate înainte de scanare (Lidl Plus, PENNY Card)."
-      },
-      {
-        "category": "Origine România 100%",
-        "status": "ATENȚIE SPORITĂ",
-        "detail": "Cumpărătorii verifică atent eticheta ovală de sănătate pentru a confirma proveniența cărnii din abatoare românești autorizate."
-      },
-      {
-        "category": "Prospețime & Aspect",
-        "status": "SATISFĂCĂTOR",
-        "detail": "Caserolele MAP cu vizibilitate clară pe ambele părți sunt preferate categoric în fața tăvițelor cu absorbant opac."
-      },
-      {
-        "category": "Disponibilitate la Raft",
-        "status": "SENSIBIL DUPĂ-AMIAZA",
-        "detail": "Produsele KVI aflate pe prima pagină de catalog se epuizează rapid după ora 17:00 în magazinele mici de proximitate."
-      }
-    ],
+    "viral_alerts": [],
     "strategic_insights": [
       {
-        "id": "price-positioning",
-        "title": "PRICE & COMPETITIVE POSITIONING",
-        "domain": "Arhitectură de Preț & Promoții",
-        "insight": "În WK47, Kaufland stabilește cel mai agresiv preț al pieței pe spată de porc fără os la 13,99 lei/kg (-39% în ediția regională Muntenia), urmat de PENNY Card la 15,99 lei/kg și Lidl la 18,90 lei/kg. Kaufland conduce de asemenea pe pulpă (15,99 lei/kg) și ceafă (20,99 lei/kg), în timp ce PENNY oferă cel mai accesibil piept de pui dezosat la 24,60 lei/kg prin card.",
-        "business_implication": "Pragul de acces la carne de porc fără os se reconfigurează în jurul valorii de 15,90–15,99 lei/kg. Condiționarea prin card/cupon devine mecanism de diferențiere față de reducerile directe de catalog.",
-        "tactical_opportunity": "Segmentarea ofertei prin caserole calibrate (600g–800g), promovarea cefei la preț competitiv și utilizarea cupoanelor personalizate pentru fidelizarea cumpărătorilor recurenți.",
-        "recommended_action": "Segmentarea ofertei prin caserole calibrate (600g–800g), promovarea cefei la preț competitiv și utilizarea cupoanelor personalizate pentru fidelizarea cumpărătorilor recurenți.",
-        "source_and_date": "Cataloage promoționale oficiale, aplicații mobile & PROMO WEEKLY | WK47 2026 (2026/WK47_071bb1ea)"
-      },
-      {
-        "id": "category-growth",
-        "title": "CATEGORY GROWTH & SHOPPER INSIGHTS",
-        "domain": "Sortimentație & Comportament Shopper",
-        "insight": "Peste 70% din volumele de carne de porc vândute în retailul modern provin din mărcile proprii cu origine 100% România ambalate MAP, cumpărătorii prioritizând trasabilitatea garantată și prospețimea vizibilă.",
-        "business_implication": "Mărcile proprii locale securizează loialitatea și reduc sensibilitatea la preț, în timp ce tehnologia MAP cu absorbant transparent reduce pierderile operaționale (shrinkage) cu până la 18%.",
-        "tactical_opportunity": "Consolidarea parteneriatelor directe cu abatoarele locale pentru calibrare uniformă la raft, garantarea disponibilității optime la orele de vârf (17:00–20:00) și semnalizarea vizuală a originii autohtone.",
-        "recommended_action": "Consolidarea parteneriatelor directe cu abatoarele locale pentru calibrare uniformă la raft, garantarea disponibilității optime la orele de vârf (17:00–20:00) și semnalizarea vizuală a originii autohtone.",
-        "source_and_date": "Revista Progresiv, Modern Buyer & Retail.ro | Noiembrie 2026"
-      },
-      {
-        "id": "market-signals",
-        "title": "MARKET OPPORTUNITIES & EARLY SIGNALS",
-        "domain": "Aprovizionare & Piață Europeană",
-        "insight": "Cotațiile europene de referință (VEZG Germania 1.320 €/kg SG, Spania Mercolleida 1,550 €/kg viu, Franța MPB 1.394 €/kg carcasă) indică stabilizarea ofertei pe piața internă UE după corecțiile de toamnă.",
-        "business_implication": "Contextul european predictibil oferă cumpărătorilor și procesatorilor o oportunitate comercială pentru contractarea volumelor din trimestrul IV la costuri de materie primă avantajoase.",
-        "tactical_opportunity": "Negocierea unor contracte trimestriale flexibile ancorate în cotațiile de referință UE și securizarea din timp a stocurilor pentru campaniile de iarnă pe piesele cu cerere sezonieră ridicată.",
-        "recommended_action": "Negocierea unor contracte trimestriale flexibile ancorate în cotațiile de referință UE și securizarea din timp a stocurilor pentru campaniile de iarnă pe piesele cu cerere sezonieră ridicată.",
-        "source_and_date": "EU PORK MARKET (WK47 · 19.11.2026), Eurocarne, RaboResearch & Pig Progress"
+        "id": "price-intelligence",
+        "title": "PRICE INTELLIGENCE",
+        "domain": "Preturi verificate",
+        "insight": "WK49 2026 (30 NOI – 06 DEC 2026): 3 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Cotlet porc f.o. 16,99 lei/kg; Lidl: Piept pui dezosat 24,50 lei/kg",
+        "business_implication": "Comparati preturile numai pentru produse si conditii echivalente.",
+        "tactical_opportunity": "Verificati disponibilitatea si marja inainte de o reactie de pret.",
+        "recommended_action": "Folositi ofertele verificate; pastrati N/V pentru restul.",
+        "source_and_date": "Promo Weekly WK49/2026 · 2026/WK49_0ca148ed"
       }
     ]
   },

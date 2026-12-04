@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0-export",
   "release_status": "RELEASE_PASS",
-  "week": "WK47",
+  "week": "WK49",
   "year": 2026,
-  "calendar_period": "16–22 NOI 2026",
-  "research_window": "16–22 NOI 2026 (WK47 ±3 zile)",
+  "calendar_period": "30 NOI – 06 DEC 2026",
+  "research_window": "30 NOI – 06 DEC 2026 (WK49 ±3 zile)",
   "coverage_checked": "25/25",
   "retailers": [
     "Kaufland",
@@ -24,108 +24,217 @@
     {
       "retailer": "Kaufland",
       "kvi": "Spată porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "Kaufland România – catalog oficial WK47 (Muntenia)",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 13.99,
-      "validity": "18.11–24.11.2026",
-      "exact_product": "Spată de porc fără os, bucată întreagă",
-      "discount": "-39%",
-      "mechanic": "reducere catalog (redus de la 22.99 lei)",
-      "price_standard_lei_kg": 22.99,
-      "region": "Muntenia",
-      "catalog_page": "1/64",
-      "catalog_id": "RO_ro_KD_MUNTENIA_18_11_2026_24_11_2026",
-      "isBest": true
-    },
-    {
-      "retailer": "Kaufland",
-      "kvi": "Pulpă porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "Kaufland România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 15.99,
-      "validity": "18.11–24.11.2026",
-      "exact_product": "K-Purland Pulpă de porc fără os",
-      "discount": "-33%",
-      "mechanic": "promoție catalog (redus de la 23.99 lei)",
-      "price_standard_lei_kg": 23.99,
-      "region": "Național & Regional",
-      "catalog_page": "4/64",
-      "catalog_id": "RO_ro_KD_18_11_2026_24_11_2026",
-      "isBest": true
-    },
-    {
-      "retailer": "Kaufland",
-      "kvi": "Cotlet porc fără os",
       "status": "N/V",
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Kaufland România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "Oferta promoțională de cotlet proaspăt f.o. (15.90 lei/kg) din catalogul 11–17.11 a expirat la 17.11.2026. Noul catalog Kaufland 18–24.11.2026 (edițiile Național și Muntenia) conține doar cotlet semiafumat la 3.19 lei/100g, fără reducere pe cotlet proaspăt de bază.",
+      "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "status": 200,
+            "payload_sha256": "bf092592fde6d0bf1f6ed1c84d4474cb232a90a72b3e51020b7665b75de60a7c",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
+            "status": 200,
+            "payload_sha256": "95d836446fa0b9e9e684dcdb3eaecf9b23e38ed32684ae8c971b74f28ca9d4ab",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
       "retailer": "Kaufland",
-      "kvi": "Ceafă porc fără os",
+      "kvi": "Pulpă porc fără os",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "status": 200,
+            "payload_sha256": "bf092592fde6d0bf1f6ed1c84d4474cb232a90a72b3e51020b7665b75de60a7c",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
+            "status": 200,
+            "payload_sha256": "95d836446fa0b9e9e684dcdb3eaecf9b23e38ed32684ae8c971b74f28ca9d4ab",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
+      "isBest": false
+    },
+    {
+      "retailer": "Kaufland",
+      "kvi": "Cotlet porc fără os",
       "status": "VERIFIED",
       "confirmation_level": "CONFIRMAT PRIMAR",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Kaufland România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 20.99,
-      "validity": "11.11–17.11.2026",
-      "exact_product": "Ceafă de porc fără os bucată",
-      "discount": "-27%",
-      "mechanic": "reducere catalog (redus de la 28.99 lei)",
-      "price_standard_lei_kg": 28.99,
-      "region": "Național",
-      "catalog_page": "N/A",
-      "catalog_id": "RO_ro_KD_11_11_2026_17_11_2026",
+      "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "offer": {
+          "name": "Cotlet de porc fără os  Cotlet de porc fără os bucată ideală pentru gătit",
+          "price": 16.99,
+          "unit": "kg",
+          "start": "2026-12-02",
+          "end": "2026-12-08",
+          "currency": "RON",
+          "offer_id": "20261202000000.00069311.RO.3400.0000061284",
+          "discount": 39,
+          "mechanic": "reducere catalog",
+          "conditions": "Kaufland România; verifica magazinul si stocul local"
+        },
+        "source_url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+        "payload_sha256": "bf092592fde6d0bf1f6ed1c84d4474cb232a90a72b3e51020b7665b75de60a7c",
+        "checked_at": "2026-12-04T06:56:13.224751+00:00"
+      },
+      "conditions": "Kaufland România; verifica magazinul si stocul local",
+      "price_lei_kg": 16.99,
+      "validity": "02.12.2026–08.12.2026",
+      "exact_product": "Cotlet de porc fără os  Cotlet de porc fără os bucată ideală pentru gătit",
+      "discount": 39,
+      "mechanic": "reducere catalog",
+      "price_standard_lei_kg": 16.99,
       "isBest": true
     },
     {
       "retailer": "Kaufland",
-      "kvi": "Piept pui dezosat",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
+      "kvi": "Ceafă porc fără os",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Kaufland România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 32.79,
-      "validity": "18.11–24.11.2026",
-      "exact_product": "Gustavi piept de pui dezosat fără piele hrănit cu porumb",
-      "discount": "0%",
-      "mechanic": "preț catalog",
-      "region": "Național",
-      "catalog_page": "N/A",
-      "catalog_id": "RO_ro_KD_18_11_2026_24_11_2026",
+      "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "status": 200,
+            "payload_sha256": "bf092592fde6d0bf1f6ed1c84d4474cb232a90a72b3e51020b7665b75de60a7c",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
+            "status": 200,
+            "payload_sha256": "95d836446fa0b9e9e684dcdb3eaecf9b23e38ed32684ae8c971b74f28ca9d4ab",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
+      "isBest": false
+    },
+    {
+      "retailer": "Kaufland",
+      "kvi": "Piept pui dezosat",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "status": 200,
+            "payload_sha256": "bf092592fde6d0bf1f6ed1c84d4474cb232a90a72b3e51020b7665b75de60a7c",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
+            "status": 200,
+            "payload_sha256": "95d836446fa0b9e9e684dcdb3eaecf9b23e38ed32684ae8c971b74f28ca9d4ab",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224751+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
       "retailer": "Lidl",
       "kvi": "Spată porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Lidl România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 18.9,
-      "validity": "16.11–22.11.2026",
-      "exact_product": "Spată de porc fără os",
-      "discount": "promoție catalog",
-      "mechanic": "promoție catalog (1.89 lei/100g)",
+      "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "status": 200,
+            "payload_sha256": "fa793ec564d0513373638725ad81dff6aaed2cf14f32854b06aa9109794832e2",
+            "checked_at": "2026-12-04T06:56:13.224680+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/lidl/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "2a7520b65183301ed4c56068bcdfd9fef64f78b3f3a399dfd5bdf9e117b4a38f",
+            "checked_at": "2026-12-04T06:56:13.224680+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224680+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "product": "Piept de pui dezosat, fără piele <ul><li>hrănit cu porumb</li></ul>",
+            "reason": "Offer validity does not overlap target ISO week"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -135,9 +244,38 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Lidl România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "Nicio ofertă promoțională confirmată în catalogul oficial Lidl 16.11–22.11.2026 (preț permanent de raft 1.99 lei/100g = 19.90 lei/kg).",
+      "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "status": 200,
+            "payload_sha256": "fa793ec564d0513373638725ad81dff6aaed2cf14f32854b06aa9109794832e2",
+            "checked_at": "2026-12-04T06:56:13.224680+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/lidl/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "2a7520b65183301ed4c56068bcdfd9fef64f78b3f3a399dfd5bdf9e117b4a38f",
+            "checked_at": "2026-12-04T06:56:13.224680+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224680+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "product": "Piept de pui dezosat, fără piele <ul><li>hrănit cu porumb</li></ul>",
+            "reason": "Offer validity does not overlap target ISO week"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -147,54 +285,163 @@
       "confirmation_level": "CONFIRMAT PRIMAR",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Lidl România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 19.9,
-      "validity": "16.11–22.11.2026",
-      "exact_product": "Cotlet de porc fără os",
-      "discount": "0%",
-      "mechanic": "preț permanent de raft (nu este promoție de catalog)",
-      "price_standard_lei_kg": 19.9,
+      "source": "https://www.lidl.ro/p/cotlet-porc-fara-os-feliat/p11344800",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "offer": {
+          "name": "- Cotlet porc fără os, feliat <ul><li>feliat</li></ul>",
+          "price": 2.15,
+          "unit": "per 100 g",
+          "start": "2026-11-30",
+          "end": "2026-12-06",
+          "currency": "RON",
+          "offer_id": "11344800",
+          "path": "/p/cotlet-porc-fara-os-feliat/p11344800",
+          "mechanic": "pret cu card Lidl Plus",
+          "card": true,
+          "region": "1",
+          "conditions": "pret cu card Lidl Plus; regiune sursa 1",
+          "discount": "-32%",
+          "standard_price": [
+            "3,19"
+          ]
+        },
+        "source_url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+        "payload_sha256": "fa793ec564d0513373638725ad81dff6aaed2cf14f32854b06aa9109794832e2",
+        "checked_at": "2026-12-04T06:56:13.224680+00:00"
+      },
+      "conditions": "pret cu card Lidl Plus; regiune sursa 1",
+      "price_lei_kg": 21.5,
+      "validity": "30.11.2026–06.12.2026",
+      "exact_product": "- Cotlet porc fără os, feliat   feliat",
+      "discount": "-32%",
+      "mechanic": "pret cu card Lidl Plus",
+      "price_card_lei_kg": 21.5,
+      "price_standard_lei_kg": 31.9,
+      "mechanic_type": "LIDL_PLUS_CARD",
+      "region": "1",
+      "isBest": false
+    },
+    {
+      "retailer": "Lidl",
+      "kvi": "Ceafă porc fără os",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "status": 200,
+            "payload_sha256": "fa793ec564d0513373638725ad81dff6aaed2cf14f32854b06aa9109794832e2",
+            "checked_at": "2026-12-04T06:56:13.224680+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/lidl/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "2a7520b65183301ed4c56068bcdfd9fef64f78b3f3a399dfd5bdf9e117b4a38f",
+            "checked_at": "2026-12-04T06:56:13.224680+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224680+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "product": "Piept de pui dezosat, fără piele <ul><li>hrănit cu porumb</li></ul>",
+            "reason": "Offer validity does not overlap target ISO week"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
+      "isBest": false
+    },
+    {
+      "retailer": "Lidl",
+      "kvi": "Piept pui dezosat",
+      "status": "VERIFIED",
+      "confirmation_level": "CONFIRMAT PRIMAR",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.lidl.ro/p/piept-de-pui-dezosat/p11602152",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "offer": {
+          "name": "Piept de pui dezosat ",
+          "price": 2.45,
+          "unit": "per 100 g",
+          "start": "2026-12-03",
+          "end": "2026-12-06",
+          "currency": "RON",
+          "offer_id": "11602152",
+          "path": "/p/piept-de-pui-dezosat/p11602152",
+          "mechanic": "pret catalog standard",
+          "card": false,
+          "region": "1",
+          "conditions": "pret catalog standard; regiune sursa 1",
+          "discount": null,
+          "standard_price": []
+        },
+        "source_url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+        "payload_sha256": "fa793ec564d0513373638725ad81dff6aaed2cf14f32854b06aa9109794832e2",
+        "checked_at": "2026-12-04T06:56:13.224680+00:00"
+      },
+      "conditions": "pret catalog standard; regiune sursa 1",
+      "price_lei_kg": 24.5,
+      "validity": "03.12.2026–06.12.2026",
+      "exact_product": "Piept de pui dezosat",
+      "discount": "—",
+      "mechanic": "pret catalog standard",
+      "price_standard_lei_kg": 24.5,
+      "region": "1",
       "isBest": true
     },
     {
-      "retailer": "Lidl",
-      "kvi": "Ceafă porc fără os",
-      "status": "N/V",
-      "confirmation_level": "INDISPONIBIL",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "Lidl România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "Cuponul Lidl Plus anterior (17.90 lei/kg) a expirat la 15.11.2026; în noul catalog 16.11–22.11.2026 nu există reducere de catalog pentru ceafă (doar preț de raft 2.39 lei/100g = 23.90 lei/kg).",
-      "isBest": false
-    },
-    {
-      "retailer": "Lidl",
-      "kvi": "Piept pui dezosat",
-      "status": "N/V",
-      "confirmation_level": "INDISPONIBIL",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "Lidl România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "Cuponul Lidl Plus anterior (24.60 lei/kg) a expirat la 15.11.2026; în noul catalog 16.11–22.11.2026 nu există reducere de catalog pentru piept de pui dezosat (doar preț de raft 2.99 lei/100g = 29.90 lei/kg).",
-      "isBest": false
-    },
-    {
       "retailer": "PENNY",
       "kvi": "Spată porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "PENNY România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 15.99,
-      "validity": "11.11–17.11.2026",
-      "exact_product": "Hanul Boieresc Spată de porc fără os",
-      "discount": "-26%",
-      "mechanic": "reducere cu PENNY card (preț standard 21.90 lei/kg)",
+      "source": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+            "status": 200,
+            "payload_sha256": "14d8b98ccaae4ae681c322d6eadc53a9f960380edf4e25d38f7dfa136237293e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
+            "status": 200,
+            "payload_sha256": "41b0e600e6d27546be0a6116d1fea58c9f7a93b0b21a6162e66b1b3aba804b1e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/penny/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "175673cc924850ee2c904c0e0420c0ee052d37582610c3596eb89926d99f0b2e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -204,9 +451,38 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "PENNY România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "Oferta promoțională anterioară (15.99 lei/kg) a expirat; în cataloagele PENNY 11–17.11 și 18–24.11.2026 nu există ofertă activă.",
+      "source": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+            "status": 200,
+            "payload_sha256": "14d8b98ccaae4ae681c322d6eadc53a9f960380edf4e25d38f7dfa136237293e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
+            "status": 200,
+            "payload_sha256": "41b0e600e6d27546be0a6116d1fea58c9f7a93b0b21a6162e66b1b3aba804b1e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/penny/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "175673cc924850ee2c904c0e0420c0ee052d37582610c3596eb89926d99f0b2e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -216,9 +492,38 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "PENNY România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "Oferta promoțională anterioară (17.99 lei/kg) a expirat; în cataloagele PENNY 11–17.11 și 18–24.11.2026 nu există ofertă activă.",
+      "source": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+            "status": 200,
+            "payload_sha256": "14d8b98ccaae4ae681c322d6eadc53a9f960380edf4e25d38f7dfa136237293e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
+            "status": 200,
+            "payload_sha256": "41b0e600e6d27546be0a6116d1fea58c9f7a93b0b21a6162e66b1b3aba804b1e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/penny/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "175673cc924850ee2c904c0e0420c0ee052d37582610c3596eb89926d99f0b2e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -228,26 +533,80 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "PENNY România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în cataloagele 11–17.11 și 18–24.11.2026",
+      "source": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+            "status": 200,
+            "payload_sha256": "14d8b98ccaae4ae681c322d6eadc53a9f960380edf4e25d38f7dfa136237293e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
+            "status": 200,
+            "payload_sha256": "41b0e600e6d27546be0a6116d1fea58c9f7a93b0b21a6162e66b1b3aba804b1e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/penny/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "175673cc924850ee2c904c0e0420c0ee052d37582610c3596eb89926d99f0b2e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
       "retailer": "PENNY",
       "kvi": "Piept pui dezosat",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "PENNY România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 24.6,
-      "validity": "18.11–24.11.2026",
-      "exact_product": "Hanul Boieresc Piept de pui dezosat",
-      "discount": "-25%",
-      "mechanic": "reducere cu PENNY card (caserolă 650g la 15.99 lei; standard: 21.49 lei)",
-      "isBest": true
+      "source": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+            "status": 200,
+            "payload_sha256": "14d8b98ccaae4ae681c322d6eadc53a9f960380edf4e25d38f7dfa136237293e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
+            "status": 200,
+            "payload_sha256": "41b0e600e6d27546be0a6116d1fea58c9f7a93b0b21a6162e66b1b3aba804b1e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/penny/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "175673cc924850ee2c904c0e0420c0ee052d37582610c3596eb89926d99f0b2e",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.224985+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
+      "isBest": false
     },
     {
       "retailer": "Carrefour",
@@ -256,9 +615,32 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Carrefour România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog",
+      "source": "https://carrefour.ro/campanii/oferte-saptamanale",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://carrefour.ro/campanii/oferte-saptamanale",
+            "status": 200,
+            "payload_sha256": "2af4705ea62674aaa3a8ac11b53609611ca7c1f0a79078b7fdbdf12b0be84bfc",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "aa073207a49e96dd20519a70a25da89cc8d87b6e2b1cd84357f3a77901199de2",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -268,9 +650,32 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Carrefour România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog",
+      "source": "https://carrefour.ro/campanii/oferte-saptamanale",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://carrefour.ro/campanii/oferte-saptamanale",
+            "status": 200,
+            "payload_sha256": "2af4705ea62674aaa3a8ac11b53609611ca7c1f0a79078b7fdbdf12b0be84bfc",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "aa073207a49e96dd20519a70a25da89cc8d87b6e2b1cd84357f3a77901199de2",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -280,9 +685,32 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Carrefour România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog",
+      "source": "https://carrefour.ro/campanii/oferte-saptamanale",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://carrefour.ro/campanii/oferte-saptamanale",
+            "status": 200,
+            "payload_sha256": "2af4705ea62674aaa3a8ac11b53609611ca7c1f0a79078b7fdbdf12b0be84bfc",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "aa073207a49e96dd20519a70a25da89cc8d87b6e2b1cd84357f3a77901199de2",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -292,9 +720,32 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Carrefour România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog",
+      "source": "https://carrefour.ro/campanii/oferte-saptamanale",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://carrefour.ro/campanii/oferte-saptamanale",
+            "status": 200,
+            "payload_sha256": "2af4705ea62674aaa3a8ac11b53609611ca7c1f0a79078b7fdbdf12b0be84bfc",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "aa073207a49e96dd20519a70a25da89cc8d87b6e2b1cd84357f3a77901199de2",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -304,9 +755,32 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Carrefour România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog",
+      "source": "https://carrefour.ro/campanii/oferte-saptamanale",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://carrefour.ro/campanii/oferte-saptamanale",
+            "status": 200,
+            "payload_sha256": "2af4705ea62674aaa3a8ac11b53609611ca7c1f0a79078b7fdbdf12b0be84bfc",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "aa073207a49e96dd20519a70a25da89cc8d87b6e2b1cd84357f3a77901199de2",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.225298+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -316,9 +790,74 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Auchan România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog",
+      "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "status": 200,
+            "payload_sha256": "0a5439339fad65a7eb0d20215d8b83da38fea8ce41d78d009aa158a07b7195d9",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "status": 200,
+            "payload_sha256": "15329156469575d75dd4c6a1ec7e3a82b2dd0d6b6f1fcb0ce7d64b51471ab4bc",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/auchan/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "1aa9e7350d303ef237a052d3e88fd6f2c3a1b994d10bb49daa5c13bae304751a",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Fragedo, caserola, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat fara piele Deliciosul de Vaslui, caserola, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia Puiul Vegetarian, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Puiul de Craiesti Zero Antibiotice, +/-1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat feliat fara piele Fragedo, caserola, +/- 900 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Auchan, hranit cu porumb si cereale, +/- 800 g",
+            "reason": "Missing or invalid source validity date"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -328,9 +867,74 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Auchan România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog",
+      "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "status": 200,
+            "payload_sha256": "0a5439339fad65a7eb0d20215d8b83da38fea8ce41d78d009aa158a07b7195d9",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "status": 200,
+            "payload_sha256": "15329156469575d75dd4c6a1ec7e3a82b2dd0d6b6f1fcb0ce7d64b51471ab4bc",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/auchan/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "1aa9e7350d303ef237a052d3e88fd6f2c3a1b994d10bb49daa5c13bae304751a",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Fragedo, caserola, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat fara piele Deliciosul de Vaslui, caserola, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia Puiul Vegetarian, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Puiul de Craiesti Zero Antibiotice, +/-1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat feliat fara piele Fragedo, caserola, +/- 900 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Auchan, hranit cu porumb si cereale, +/- 800 g",
+            "reason": "Missing or invalid source validity date"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -340,9 +944,74 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Auchan România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog",
+      "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "status": 200,
+            "payload_sha256": "0a5439339fad65a7eb0d20215d8b83da38fea8ce41d78d009aa158a07b7195d9",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "status": 200,
+            "payload_sha256": "15329156469575d75dd4c6a1ec7e3a82b2dd0d6b6f1fcb0ce7d64b51471ab4bc",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/auchan/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "1aa9e7350d303ef237a052d3e88fd6f2c3a1b994d10bb49daa5c13bae304751a",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Fragedo, caserola, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat fara piele Deliciosul de Vaslui, caserola, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia Puiul Vegetarian, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Puiul de Craiesti Zero Antibiotice, +/-1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat feliat fara piele Fragedo, caserola, +/- 900 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Auchan, hranit cu porumb si cereale, +/- 800 g",
+            "reason": "Missing or invalid source validity date"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -352,9 +1021,74 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Auchan România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "Oferta promoțională anterioară (19.99 lei/kg redus de la 29.99 lei/kg) a expirat la 10.11.2026; în cataloagele oficiale Auchan 11–17.11 și 18–24.11.2026 nu există ofertă activă pentru ceafă de porc f.o.",
+      "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "status": 200,
+            "payload_sha256": "0a5439339fad65a7eb0d20215d8b83da38fea8ce41d78d009aa158a07b7195d9",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "status": 200,
+            "payload_sha256": "15329156469575d75dd4c6a1ec7e3a82b2dd0d6b6f1fcb0ce7d64b51471ab4bc",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/auchan/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "1aa9e7350d303ef237a052d3e88fd6f2c3a1b994d10bb49daa5c13bae304751a",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Fragedo, caserola, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat fara piele Deliciosul de Vaslui, caserola, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia Puiul Vegetarian, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Puiul de Craiesti Zero Antibiotice, +/-1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat feliat fara piele Fragedo, caserola, +/- 900 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Auchan, hranit cu porumb si cereale, +/- 800 g",
+            "reason": "Missing or invalid source validity date"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     },
     {
@@ -364,17 +1098,82 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Auchan România – catalog oficial WK47",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog",
+      "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+      "source_date": "2026-12-04",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "status": 200,
+            "payload_sha256": "0a5439339fad65a7eb0d20215d8b83da38fea8ce41d78d009aa158a07b7195d9",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "status": 200,
+            "payload_sha256": "15329156469575d75dd4c6a1ec7e3a82b2dd0d6b6f1fcb0ce7d64b51471ab4bc",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/auchan/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "1aa9e7350d303ef237a052d3e88fd6f2c3a1b994d10bb49daa5c13bae304751a",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "512226d23b41efca4798c38833ad844e62d4931051c759cb9e2444ff37526182",
+            "checked_at": "2026-12-04T06:56:13.225649+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Fragedo, caserola, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat fara piele Deliciosul de Vaslui, caserola, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia Puiul Vegetarian, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Puiul de Craiesti Zero Antibiotice, +/-1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat feliat fara piele Fragedo, caserola, +/- 900 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Auchan, hranit cu porumb si cereale, +/- 800 g",
+            "reason": "Missing or invalid source validity date"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
       "isBest": false
     }
   ],
   "classification_counts": {
-    "confirmat_primar": 8,
+    "confirmat_primar": 3,
     "confirmat_secundar": 0,
     "neconfirmat": 0,
-    "indisponibil": 17
+    "indisponibil": 22
   },
   "is_fallback_engaged": false,
   "fallback_events": [],
@@ -388,110 +1187,55 @@
   "secondary_sources": [],
   "summary": {
     "cell_count": 25,
-    "verified_count": 8,
-    "nv_count": 17,
+    "verified_count": 3,
+    "nv_count": 22,
     "best_prices": {
-      "Spată porc fără os": 13.99,
-      "Pulpă porc fără os": 15.99,
-      "Cotlet porc fără os": 19.9,
-      "Ceafă porc fără os": 20.99,
-      "Piept pui dezosat": 24.6
+      "Cotlet porc fără os": 16.99,
+      "Piept pui dezosat": 24.5
     }
   },
   "hashes": {
-    "dataset_sha256": "071bb1eaa2b9a251dad998b354ff58ebcf637ed316bad74a6994cd31c311cf12",
-    "output_sha256": "ef0866329704dc03f72cd3da73d8414f86e4f0659280dffa43548ba8b0970f3f",
+    "dataset_sha256": "0ca148ed4c40f7101f46a54776a54588a6e5c39ca9737edfe8f1585abf16b587",
+    "output_sha256": "f6ac352a7e0df27d4e618773684fa6c174d3094898fab7b8ab0fbf706ea87999",
     "release_receipt_sha256": "379c8ae3c9d62c3bd5e2cb51a80c08e588b8eecaa5d90be1a3f9ef848b5f5ee5",
     "master_sha256": "5c272afc25f7813c5060d6204128ac75964eaadb1d8d708378db7c59e396966c",
-    "renderer_sha256": "3f99b788bd766add379a2451c46cd73ed91419293d626430ce146c24f3f8378e"
+    "renderer_sha256": "470d1795bc6d7ba3f2913c99b1974cca6e9ee67d05082fe0a0342d8ce1ad2d17"
   },
-  "image_url": "/TOP5_PREȚURI_COMPETITORI_WK47_2026.png",
+  "image_url": "/TOP5_PREȚURI_COMPETITORI_WK49_2026.png",
   "commercial_conclusions": {
     "schema_version": "1.0-commercial-conclusions",
-    "week": "WK47",
+    "week": "WK49",
     "year": 2026,
-    "calendar_period": "16–22 NOI 2026",
+    "calendar_period": "30 NOI – 06 DEC 2026",
     "items": [
       {
         "kvi": "Spată porc fără os",
-        "has_offers": true,
-        "best_price": 13.99,
-        "best_retailers": [
-          "Kaufland"
-        ],
-        "summary_title": "Spată porc fără os (Lider Kaufland la 13.99 lei/kg)",
-        "text": "Kaufland asigură cel mai mic preț la 13.99 lei/kg, în timp ce PENNY la 15.99 lei/kg [reducere cu PENNY card (preț standard 21.90 lei/kg)] (+2.00 lei, +14.3%); Lidl la 18.90 lei/kg (+4.91 lei, +35.1%).",
-        "offers_count": 3,
-        "offers_detail": [
-          {
-            "retailer": "Kaufland",
-            "price_lei_kg": 13.99,
-            "exact_product": "Spată de porc fără os, bucată întreagă",
-            "discount": "-39%",
-            "mechanic": "reducere catalog (redus de la 22.99 lei)",
-            "validity": "18.11–24.11.2026",
-            "is_best": true,
-            "diff_lei_kg": 0.0,
-            "diff_percent": 0.0,
-            "is_conditional": false,
-            "price_standard_lei_kg": 22.99
-          },
-          {
-            "retailer": "PENNY",
-            "price_lei_kg": 15.99,
-            "exact_product": "Hanul Boieresc Spată de porc fără os",
-            "discount": "-26%",
-            "mechanic": "reducere cu PENNY card (preț standard 21.90 lei/kg)",
-            "validity": "11.11–17.11.2026",
-            "is_best": false,
-            "diff_lei_kg": 2.0,
-            "diff_percent": 14.3,
-            "is_conditional": true
-          },
-          {
-            "retailer": "Lidl",
-            "price_lei_kg": 18.9,
-            "exact_product": "Spată de porc fără os",
-            "discount": "promoție catalog",
-            "mechanic": "promoție catalog (1.89 lei/100g)",
-            "validity": "16.11–22.11.2026",
-            "is_best": false,
-            "diff_lei_kg": 4.91,
-            "diff_percent": 35.1,
-            "is_conditional": false
-          }
-        ],
+        "has_offers": false,
+        "best_price": null,
+        "best_retailers": [],
+        "summary_title": "Spată porc fără os (Fără oferte confirmate)",
+        "text": "Niciun retailer monitorizat nu are oferte promoționale de catalog active pentru Spată porc fără os în săptămâna WK49 (toate celulele sunt auditate N/V).",
+        "offers_count": 0,
+        "offers_detail": [],
         "nv_retailers": [
+          "Kaufland",
+          "Lidl",
+          "PENNY",
           "Carrefour",
           "Auchan"
         ]
       },
       {
         "kvi": "Pulpă porc fără os",
-        "has_offers": true,
-        "best_price": 15.99,
-        "best_retailers": [
-          "Kaufland"
-        ],
-        "summary_title": "Pulpă porc fără os (Ofertă unică Kaufland)",
-        "text": "Kaufland asigură unica ofertă promoțională confirmată din piață la 15.99 lei/kg [promoție catalog (redus de la 23.99 lei)]. Ceilalți retaileri (Lidl, PENNY, Carrefour, Auchan) nu au inclus Pulpă porc fără os în cataloagele promoționale din WK47.",
-        "offers_count": 1,
-        "offers_detail": [
-          {
-            "retailer": "Kaufland",
-            "price_lei_kg": 15.99,
-            "exact_product": "K-Purland Pulpă de porc fără os",
-            "discount": "-33%",
-            "mechanic": "promoție catalog (redus de la 23.99 lei)",
-            "validity": "18.11–24.11.2026",
-            "is_best": true,
-            "diff_lei_kg": 0.0,
-            "diff_percent": 0.0,
-            "is_conditional": false,
-            "price_standard_lei_kg": 23.99
-          }
-        ],
+        "has_offers": false,
+        "best_price": null,
+        "best_retailers": [],
+        "summary_title": "Pulpă porc fără os (Fără oferte confirmate)",
+        "text": "Niciun retailer monitorizat nu are oferte promoționale de catalog active pentru Pulpă porc fără os în săptămâna WK49 (toate celulele sunt auditate N/V).",
+        "offers_count": 0,
+        "offers_detail": [],
         "nv_retailers": [
+          "Kaufland",
           "Lidl",
           "PENNY",
           "Carrefour",
@@ -501,30 +1245,44 @@
       {
         "kvi": "Cotlet porc fără os",
         "has_offers": true,
-        "best_price": 19.9,
+        "best_price": 16.99,
         "best_retailers": [
-          "Lidl"
+          "Kaufland"
         ],
-        "summary_title": "Cotlet porc fără os (Ofertă unică Lidl)",
-        "text": "Lidl asigură unica ofertă promoțională confirmată din piață la 19.90 lei/kg [preț permanent de raft (nu este promoție de catalog)]. Ceilalți retaileri (Kaufland, PENNY, Carrefour, Auchan) nu au inclus Cotlet porc fără os în cataloagele promoționale din WK47.",
-        "offers_count": 1,
+        "summary_title": "Cotlet porc fără os (Lider Kaufland la 16.99 lei/kg)",
+        "text": "Kaufland asigură cel mai mic preț la 16.99 lei/kg, în timp ce Lidl la 21.50 lei/kg cu card Lidl (+4.51 lei, +26.5%; preț standard fără card: 31.90 lei/kg).",
+        "offers_count": 2,
         "offers_detail": [
           {
-            "retailer": "Lidl",
-            "price_lei_kg": 19.9,
-            "exact_product": "Cotlet de porc fără os",
-            "discount": "0%",
-            "mechanic": "preț permanent de raft (nu este promoție de catalog)",
-            "validity": "16.11–22.11.2026",
+            "retailer": "Kaufland",
+            "price_lei_kg": 16.99,
+            "exact_product": "Cotlet de porc fără os  Cotlet de porc fără os bucată ideală pentru gătit",
+            "discount": 39,
+            "mechanic": "reducere catalog",
+            "validity": "02.12.2026–08.12.2026",
             "is_best": true,
             "diff_lei_kg": 0.0,
             "diff_percent": 0.0,
             "is_conditional": false,
-            "price_standard_lei_kg": 19.9
+            "price_standard_lei_kg": 16.99
+          },
+          {
+            "retailer": "Lidl",
+            "price_lei_kg": 21.5,
+            "exact_product": "- Cotlet porc fără os, feliat   feliat",
+            "discount": "-32%",
+            "mechanic": "pret cu card Lidl Plus",
+            "validity": "30.11.2026–06.12.2026",
+            "is_best": false,
+            "diff_lei_kg": 4.51,
+            "diff_percent": 26.5,
+            "is_conditional": true,
+            "price_standard_lei_kg": 31.9,
+            "price_card_lei_kg": 21.5,
+            "mechanic_type": "LIDL_PLUS_CARD"
           }
         ],
         "nv_retailers": [
-          "Kaufland",
           "PENNY",
           "Carrefour",
           "Auchan"
@@ -532,30 +1290,15 @@
       },
       {
         "kvi": "Ceafă porc fără os",
-        "has_offers": true,
-        "best_price": 20.99,
-        "best_retailers": [
-          "Kaufland"
-        ],
-        "summary_title": "Ceafă porc fără os (Ofertă unică Kaufland)",
-        "text": "Kaufland asigură unica ofertă promoțională confirmată din piață la 20.99 lei/kg [reducere catalog (redus de la 28.99 lei)]. Ceilalți retaileri (Lidl, PENNY, Carrefour, Auchan) nu au inclus Ceafă porc fără os în cataloagele promoționale din WK47.",
-        "offers_count": 1,
-        "offers_detail": [
-          {
-            "retailer": "Kaufland",
-            "price_lei_kg": 20.99,
-            "exact_product": "Ceafă de porc fără os bucată",
-            "discount": "-27%",
-            "mechanic": "reducere catalog (redus de la 28.99 lei)",
-            "validity": "11.11–17.11.2026",
-            "is_best": true,
-            "diff_lei_kg": 0.0,
-            "diff_percent": 0.0,
-            "is_conditional": false,
-            "price_standard_lei_kg": 28.99
-          }
-        ],
+        "has_offers": false,
+        "best_price": null,
+        "best_retailers": [],
+        "summary_title": "Ceafă porc fără os (Fără oferte confirmate)",
+        "text": "Niciun retailer monitorizat nu are oferte promoționale de catalog active pentru Ceafă porc fără os în săptămâna WK49 (toate celulele sunt auditate N/V).",
+        "offers_count": 0,
+        "offers_detail": [],
         "nv_retailers": [
+          "Kaufland",
           "Lidl",
           "PENNY",
           "Carrefour",
@@ -565,63 +1308,51 @@
       {
         "kvi": "Piept pui dezosat",
         "has_offers": true,
-        "best_price": 24.6,
+        "best_price": 24.5,
         "best_retailers": [
-          "PENNY"
+          "Lidl"
         ],
-        "summary_title": "Piept pui dezosat (Lider PENNY la 24.60 lei/kg)",
-        "text": "PENNY asigură cel mai mic preț la 24.60 lei/kg [reducere cu PENNY card (caserolă 650g la 15.99 lei; standard: 21.49 lei)], în timp ce Kaufland la 32.79 lei/kg (+8.19 lei, +33.3%).",
-        "offers_count": 2,
+        "summary_title": "Piept pui dezosat (Ofertă unică Lidl)",
+        "text": "Lidl asigură unica ofertă promoțională confirmată din piață la 24.50 lei/kg [pret catalog standard]. Ceilalți retaileri (Kaufland, PENNY, Carrefour, Auchan) nu au inclus Piept pui dezosat în cataloagele promoționale din WK49.",
+        "offers_count": 1,
         "offers_detail": [
           {
-            "retailer": "PENNY",
-            "price_lei_kg": 24.6,
-            "exact_product": "Hanul Boieresc Piept de pui dezosat",
-            "discount": "-25%",
-            "mechanic": "reducere cu PENNY card (caserolă 650g la 15.99 lei; standard: 21.49 lei)",
-            "validity": "18.11–24.11.2026",
+            "retailer": "Lidl",
+            "price_lei_kg": 24.5,
+            "exact_product": "Piept de pui dezosat",
+            "discount": "—",
+            "mechanic": "pret catalog standard",
+            "validity": "03.12.2026–06.12.2026",
             "is_best": true,
             "diff_lei_kg": 0.0,
             "diff_percent": 0.0,
-            "is_conditional": true
-          },
-          {
-            "retailer": "Kaufland",
-            "price_lei_kg": 32.79,
-            "exact_product": "Gustavi piept de pui dezosat fără piele hrănit cu porumb",
-            "discount": "0%",
-            "mechanic": "preț catalog",
-            "validity": "18.11–24.11.2026",
-            "is_best": false,
-            "diff_lei_kg": 8.19,
-            "diff_percent": 33.3,
-            "is_conditional": false
+            "is_conditional": false,
+            "price_standard_lei_kg": 24.5
           }
         ],
         "nv_retailers": [
-          "Lidl",
+          "Kaufland",
+          "PENNY",
           "Carrefour",
           "Auchan"
         ]
       }
     ],
     "competitive_summary": {
-      "week": "WK47",
+      "week": "WK49",
       "year": 2026,
-      "calendar_period": "16–22 NOI 2026",
+      "calendar_period": "30 NOI – 06 DEC 2026",
       "best_price_counts": {
-        "Kaufland": 3,
-        "Lidl": 1,
-        "PENNY": 1
+        "Kaufland": 1,
+        "Lidl": 1
       },
       "verified_offer_counts": {
-        "Kaufland": 4,
-        "PENNY": 2,
+        "Kaufland": 1,
         "Lidl": 2
       },
       "ranked_retailers": [
-        "Kaufland",
         "Lidl",
+        "Kaufland",
         "PENNY",
         "Carrefour",
         "Auchan"
