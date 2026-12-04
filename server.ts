@@ -9,6 +9,14 @@ import { createServer as createViteServer } from 'vite';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
+// The preview container may have Python without Pillow or pip. The launcher
+// provisions interpreter-compatible packages locally before executing BI scripts.
+function spawnPython(args: string[], options: { cwd?: string; env?: NodeJS.ProcessEnv } = {}) {
+  const launcher = path.resolve(__dirname, 'fresh_meat_bi', 'python_runtime.py');
+  return spawn('python3', [launcher, ...args], options);
+}
+
+
 const app = express();
 const PORT = parseInt(process.env.PORT || '3000', 10);
 const isProd = process.env.NODE_ENV === 'production';
@@ -163,7 +171,7 @@ function executeRetailMediaCollector(flags: string[] = []): Promise<{ success: b
     isCollecting = true;
     const startTime = Date.now();
     const pythonScript = path.resolve(__dirname, 'fresh_meat_bi', 'daily_retail_media_monitor.py');
-    const pyProcess = spawn('python3', [pythonScript, ...flags], {
+    const pyProcess = spawnPython([pythonScript, ...flags], {
       cwd: __dirname,
       env: { ...process.env, PYTHONUNBUFFERED: '1' }
     });
@@ -455,7 +463,7 @@ function executePromoCollectorWithJob(
 
     const scriptPath = path.resolve(__dirname, 'fresh_meat_bi', 'promo_weekly_scheduler.py');
     const resultPath = path.resolve(__dirname, 'fresh_meat_bi', `tmp_result_${jobId}.json`);
-    const pyProcess = spawn('python3', [scriptPath, ...flags, '--result-file', resultPath], {
+    const pyProcess = spawnPython([scriptPath, ...flags, '--result-file', resultPath], {
       cwd: __dirname,
       env: { ...process.env, PYTHONUNBUFFERED: '1' }
     });
@@ -872,7 +880,7 @@ function executeEuPorkCollector(flags: string[] = ['--run-pipeline']): Promise<{
     isCollectingEuPork = true;
     const startTime = Date.now();
     const scriptPath = path.resolve(__dirname, 'fresh_meat_bi', 'eu_pork_collector.py');
-    const pyProcess = spawn('python3', [scriptPath, ...flags], {
+    const pyProcess = spawnPython([scriptPath, ...flags], {
       cwd: __dirname,
       env: { ...process.env, PYTHONUNBUFFERED: '1' }
     });
@@ -897,7 +905,7 @@ function executeEuPorkCollector(flags: string[] = ['--run-pipeline']): Promise<{
         // Update manifest automatically
         try {
           const updateScript = path.resolve(__dirname, 'fresh_meat_bi', 'update_market_intelligence_manifest.py');
-          const manProc = spawn('python3', [updateScript], { cwd: __dirname });
+          const manProc = spawnPython([updateScript], { cwd: __dirname });
           manProc.on('close', () => {
             console.log('[EU PORK COLLECTOR] Manifest actualizat cu succes.');
           });

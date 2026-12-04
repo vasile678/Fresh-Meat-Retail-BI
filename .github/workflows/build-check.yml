@@ -85,8 +85,14 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r fresh_meat_bi/requirements.txt
 
+      - name: Verify image runtime without system Pillow or pip
+        run: |
+          python3 -m venv --without-pip "$RUNNER_TEMP/bi-clean-python"
+          "$RUNNER_TEMP/bi-clean-python/bin/python" fresh_meat_bi/python_runtime.py fresh_meat_bi/weekly_pipeline.py --week WK49 --year 2026 --domain PROMO --dataset fresh_meat_bi/PROMO_WEEKLY_CANONICAL_LOCK_WK49.json --research fresh_meat_bi/RESEARCH_RECEIPT_WK49.json --reconciliation fresh_meat_bi/RECONCILIATION_RECEIPT_WK49.json
+
       - name: Run Fresh Meat BI Engine Regression & Gate Tests
         run: |
+          python3 fresh_meat_bi/python_runtime.py --check
           python3 fresh_meat_bi/test_live_promo_sources.py
           python3 fresh_meat_bi/test_engine.py
           python3 fresh_meat_bi/test_weekly_pipeline.py

@@ -294,9 +294,18 @@ export default function SmartRefreshButton({
             const stage = json.stage || json.status || 'RUNNING';
             const isFinished = stage === 'COMPLETED' || stage === 'PUBLISHED' || stage === 'RELEASE_BLOCKED' || stage === 'FAILED' || stage === 'BLOCKED';
 
-            if (!isFinished && pollCountRef.current <= 50) {
-              const step = json.current_step || 'Cercetare în curs...';
-              setFeedbackMessage(`[${stage}] ${step}`);
+            if (!isFinished) {
+              if (pollCountRef.current <= 180) {
+                const step = json.current_step || 'Cercetare în curs...';
+                setFeedbackMessage(`[${stage}] ${step}`);
+                return;
+              }
+              if (pollingTimerRef.current) clearInterval(pollingTimerRef.current);
+              pollingTimerRef.current = null;
+              setIsRefreshing(false);
+              setCurrentStatus('EROARE');
+              setCurrentStatusLabel('Rezultat neconfirmat');
+              setFeedbackMessage('Procesarea nu s-a incheiat in intervalul de verificare. Rezultatul nu este confirmat.');
               return;
             }
 
