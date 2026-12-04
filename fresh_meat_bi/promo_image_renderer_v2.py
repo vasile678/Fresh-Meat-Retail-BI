@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROMO deterministic renderer v2.1
+# PROMO deterministic renderer v2.2
 # Usage: python promo_image_renderer_v2.py WKxx_LOCK.json output.png
 from PIL import Image, ImageDraw, ImageFont
 from pathlib import Path
@@ -58,7 +58,7 @@ for ri,k in enumerate(KVI):
       verified=c["status"]=="VERIFIED"
       d.rectangle((x+1,y+1,x+w-2,y+h-2),fill=(224,248,220) if verified else (255,247,220))
       price=f'{float(c["price_lei_kg"]):.2f}'.replace(".",",")
-      lines=[(price,font(31,True)),("lei/kg",font(18)),((str(c["validity"]) if verified else "USER-REPORTED"),font(14))]
+      lines=[(price,font(31,True)),(("lei/kg (card)" if c.get("price_card_lei_kg") is not None else "lei/kg (cupon)" if c.get("price_cupon_lei_kg") is not None else "lei/kg"),font(18)),((str(c["validity"]) if verified else "USER-REPORTED"),font(14))]
       yy=y+30
       for t,f in lines:
         bb=d.textbbox((0,0),t,font=f); d.text((x+(w-(bb[2]-bb[0]))//2,yy),t,font=f,fill=(6,87,31)); yy+=34
@@ -69,7 +69,7 @@ for ri,k in enumerate(KVI):
 
 out=Path(sys.argv[2]); img.save(out)
 lock_hash=hashlib.sha256(json.dumps(lock,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
-manifest={"status":"PASS","renderer":"v2.1","master_sha256":sha(MASTER),"lock_hash":lock_hash,"dataset_sha256":sha(Path(sys.argv[1])),
+manifest={"status":"PASS","renderer":"v2.2","master_sha256":sha(MASTER),"lock_hash":lock_hash,"dataset_sha256":sha(Path(sys.argv[1])),
 "week":week,"year":year,"calendar_period":period,"coverage_checked":"25/25",
 "retailers":RETAILERS,"kvi":KVI,"cell_count":25,"output_sha256":sha(out),
 "checks":["master_hash","schema_5x5","no_Profi","coverage_25/25","verified_and_user_reported_required_fields","price_only_verified_or_user_reported","dynamic_week_badge","4:3"]}

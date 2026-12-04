@@ -1,24 +1,31 @@
 {
   "schema_version": "1.0-scheduler-diagnosis",
-  "evaluated_at_bucharest": "22.11.2026 09:53:51 EET",
-  "evaluated_at_utc": "2026-11-22T07:53:51.937064+00:00",
+  "evaluated_at_bucharest": "04.12.2026 08:58:27 EET",
+  "evaluated_at_utc": "2026-12-04T06:58:27.431640+00:00",
   "timezone": "Europe/Bucharest",
   "schedule_rule": "Every Monday at 09:00 Europe/Bucharest",
   "target_release": {
-    "week": "WK47",
+    "week": "WK49",
     "year": 2026,
-    "period": "16–22 NOI 2026"
+    "period": "30 NOI – 06 DEC 2026"
   },
   "active_release": {
-    "week": "WK47",
+    "week": "WK49",
     "year": 2026,
-    "release_id": "2026/WK47_071bb1ea",
+    "release_id": "2026/WK49_0ca148ed",
     "release_status": "RELEASE_PASS",
-    "published_at_utc": "2026-11-22T07:37:19.456541+00:00",
-    "dataset_sha256": "071bb1eaa2b9a251dad998b354ff58ebcf637ed316bad74a6994cd31c311cf12"
+    "published_at_utc": "2026-12-04T06:58:27.391796+00:00",
+    "dataset_sha256": "0ca148ed4c40f7101f46a54776a54588a6e5c39ca9737edfe8f1585abf16b587"
   },
   "is_overdue": false,
   "status": "UP_TO_DATE",
-  "detail": "Raportul WK47 este deja publicat și activ.",
-  "result_code": "ALREADY_CURRENT"
+  "detail": "Raportul curent (WK49) este conform cu calendarul de publicare.",
+  "result_code": "RELEASE_PUBLISHED",
+  "action_result": {
+    "status": "RELEASE_PASS",
+    "published": true,
+    "release_id": "2026/WK49_0ca148ed",
+    "output_png_sha256": "f6ac352a7e0df27d4e618773684fa6c174d3094898fab7b8ab0fbf706ea87999",
+    "dataset_sha256": "0ca148ed4c40f7101f46a54776a54588a6e5c39ca9737edfe8f1585abf16b587"
+  }
 }

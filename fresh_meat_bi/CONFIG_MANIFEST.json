@@ -21,7 +21,7 @@
     "canonical_lock": "PROMO_WEEKLY_CANONICAL_LOCK.json",
     "renderer": "promo_image_renderer_v2.py",
     "renderer_version": "2.1",
-    "renderer_sha256": "3f99b788bd766add379a2451c46cd73ed91419293d626430ce146c24f3f8378e",
+    "renderer_sha256": "470d1795bc6d7ba3f2913c99b1974cca6e9ee67d05082fe0a0342d8ce1ad2d17",
     "render_mode": "DETERMINISTIC_ONLY",
     "generative_fallback": false,
     "contract_version": "2.6.2-hardening",

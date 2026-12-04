@@ -166,27 +166,29 @@ def run_all_tests():
     # TEST 8: Lipsa de regresii în celelalte module
     # -------------------------------------------------------------
     print("\n[TEST 8/8] Verificare integritate alte module (FĂRĂ REGRESII):")
-    # A. Promo Weekly WK46
+    # A. Validate the active release, independently of its calendar week.
     assert PROMO_ACTIVE_FILE.exists(), f"Lipsește active_release.json: {PROMO_ACTIVE_FILE}"
     active_release = json.loads(PROMO_ACTIVE_FILE.read_text(encoding="utf-8"))
-    assert any(w in active_release.get("release_id", "") for w in ["WK46", "WK47"]), f"Promo Weekly a fost alterat: {active_release.get('release_id')}"
+    assert active_release.get("release_id", "").startswith(f"{active_release['year']}/{active_release['week']}_"), "Promo release identity mismatch"
     assert active_release.get("release_status") == "RELEASE_PASS" or active_release.get("status") == "RELEASE_PASS", "Promo Weekly status alterat"
     
     bi_export = json.loads((PUBLIC_DATA_DIR / "bi_dashboard_export.json").read_text(encoding="utf-8"))
-    assert bi_export.get("week") in ["WK46", "WK47"], f"bi_dashboard_export week alterat: {bi_export.get('week')}"
+    assert (bi_export.get("week"), bi_export.get("year")) == (active_release["week"], active_release["year"]), "Promo pointer/export calendar mismatch"
+    assert bi_export.get("hashes", {}).get("dataset_sha256") == active_release["dataset_sha256"], "Promo dataset hash mismatch"
     cells_count = len(bi_export.get("cells", [])) or len(bi_export.get("offers", []))
     assert cells_count == 25, f"Promo Weekly trebuie să aibă 25 celule validate, are {cells_count}"
     
     # B. EU Pork Market
     assert EU_PORK_FILE.exists(), f"Lipsește eu_pork_market_export.json: {EU_PORK_FILE}"
     eu_data = json.loads(EU_PORK_FILE.read_text(encoding="utf-8"))
-    assert eu_data.get("week") in ("WK45", "WK46", "WK47"), f"EU Pork Market week invalid: {eu_data.get('week')}"
+    import datetime
+    datetime.date.fromisocalendar(eu_data["year"], int(eu_data["week"].replace("WK", "")), 1)
     benchmarks_count = len(eu_data.get("rows", [])) or len(eu_data.get("benchmarks", []))
     assert benchmarks_count == 8, f"EU Pork Market benchmarks alterat: {benchmarks_count}"
 
-    print(f"  ✓ Promo Weekly WK46 (25 oferte, status PASS): INTEGRU")
+    print(f"  ✓ Promo Weekly {active_release['week']} (25 celule, status PASS): INTEGRU")
     print(f"  ✓ EU Pork Market {eu_data.get('week')} (8 benchmarks): INTEGRU")
-    print(f"  ✓ Nicio modificare în formule, concluzii sau arhive [PASS]")
+    print("  ✓ Coerenta modulelor verificata [PASS]")
 
     print("\n=================================================================")
     print(" TOATE CELE 8 TESTE RETAIL MEDIA MONITOR AU TRECUT CU SUCCES (100% PASS)")

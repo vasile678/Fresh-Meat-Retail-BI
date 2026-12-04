@@ -224,10 +224,10 @@ def export_data(lock_path: Path, png_path: Path, release_receipt_path: Path, out
                                 f"și {cupon_p:.2f} lei/kg cu cupon {o['retailer']} Plus (+{c_diff:.2f} lei, +{c_pct}%)"
                             )
                         elif o.get("price_card_lei_kg") is not None:
-                            std_p = o.get("price_standard_lei_kg", 22.99)
+                            std_p = o.get("price_standard_lei_kg")
                             other_chunks.append(
                                 f"{o['retailer']} la {o['price_lei_kg']:.2f} lei/kg cu card {o['retailer']} (+{d_l:.2f} lei, +{d_p}%; "
-                                f"preț standard fără card: {std_p:.2f} lei/kg)"
+                                + (f"preț standard fără card: {std_p:.2f} lei/kg)" if std_p is not None else "preț standard fără card: N/V)")
                             )
                         else:
                             cond_o = f" [{o.get('mechanic', '')}]" if o.get("mechanic") and ("card" in o["mechanic"].lower() or "cupon" in o["mechanic"].lower()) else ""
