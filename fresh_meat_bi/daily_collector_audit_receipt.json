@@ -1,13 +1,13 @@
 {
-  "execution_date": "04.12.2026",
-  "start_time_bucharest": "2026-12-04 22:59:43",
-  "end_time_bucharest": "2026-12-04 22:59:52",
-  "start_time_iso": "2026-12-04T22:59:43.441665+02:00",
-  "end_time_iso": "2026-12-04T22:59:52.537349+02:00",
-  "duration_seconds": 9.1,
+  "execution_date": "05.12.2026",
+  "start_time_bucharest": "2026-12-05 15:58:28",
+  "end_time_bucharest": "2026-12-05 15:58:38",
+  "start_time_iso": "2026-12-05T15:58:28.555261+02:00",
+  "end_time_iso": "2026-12-05T15:58:38.593730+02:00",
+  "duration_seconds": 10.04,
   "total_publications": 14,
-  "total_new_articles_accepted": 22,
-  "total_verified_articles": 27,
+  "total_new_articles_accepted": 2,
+  "total_verified_articles": 28,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -41,29 +41,8 @@
       "website": "https://www.trendshrb.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 4,
-      "new_accepted": [
-        {
-          "title": "Mesopotamia a deschis la Brăila primul său restaurant sub noul format, Meso",
-          "published_at": "04.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/mesopotamia-a-deschis-la-braila-primul-sau-restaurant-sub-noul-format-meso/"
-        },
-        {
-          "title": "Brâncoveanu Vinars marchează 20 de ani ediție aniversară în parteneriat cu Art Safari New Museum",
-          "published_at": "04.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/brancoveanu-vinars-marcheaza-20-de-ani-editie-aniversara-in-parteneriat-cu-art-safari-new-museum/"
-        },
-        {
-          "title": "Julius Meinl își consolidează poziția pe piața cafelei HoReCa din Italia prin achiziția Daroma și Neronobile",
-          "published_at": "03.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/julius-meinl-isi-consolideaza-pozitia-pe-piata-cafelei-horeca-din-italia-prin-achizitia-daroma-si-neronobile/"
-        },
-        {
-          "title": "Popeyes deschide cel de-al nouălea restaurant din București",
-          "published_at": "02.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/popeyes-deschide-cel-de-al-noualea-restaurant-din-bucuresti/"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 2,
       "rejected_details": [
         {
@@ -84,24 +63,8 @@
       "website": "https://modernbuyer.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 3,
-      "new_accepted": [
-        {
-          "title": "RO Fruits & Vegetables Show: Cum definesc buyerii din retail un partener strategic în categoria de fructe și legume proaspete?",
-          "published_at": "04.12.2026",
-          "url": "https://modernbuyer.ro/ro-fruits-vegetables-show-cum-definesc-buyerii-din-retail-un-partener-strategic-in-categoria-de-fructe-si-legume-proaspete/"
-        },
-        {
-          "title": "Kaufland: “Urmărim să creștem volumul achizițiilor de fructe și legume românești în 2027”",
-          "published_at": "03.12.2026",
-          "url": "https://modernbuyer.ro/kaufland-urmarim-sa-crestem-volumul-achizitiilor-de-fructe-si-legume-romanesti-in-2027/"
-        },
-        {
-          "title": "NIQ: Evoluția categoriei de fructe și legume în 2026 este determinată de normalizarea prețurilor",
-          "published_at": "02.12.2026",
-          "url": "https://modernbuyer.ro/niq-evolutia-categoriei-de-fructe-si-legume-in-2026-este-determinata-de-normalizarea-preturilor/"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 3,
       "rejected_details": [
         {
@@ -126,43 +89,18 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 6,
+      "new_articles_count": 1,
       "new_accepted": [
         {
-          "title": "Diana Supermarket deschide la Vlădești, în județul Vâlcea, un magazin modern",
-          "published_at": "04.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/diana-supermarket-vladesti-magazin.html"
-        },
-        {
-          "title": "Mesopotamia vizează 100 de restaurante în 2027. Noul format Meso debutează la Brăila",
-          "published_at": "03.12.2026",
-          "url": "https://www.retail-fmcg.ro/food-service/mesopotamia-vizeaza-100-de-restaurante-in-2027.html"
-        },
-        {
-          "title": "Pernod Ricard România, la lansarea Chivas Regal 16: „Consumatorul român devine mai selectiv”",
-          "published_at": "03.12.2026",
-          "url": "https://www.retail-fmcg.ro/fmcg/pernod-ricard-romania-la-lansarea-chivas-regal-16.html"
-        },
-        {
-          "title": "Situația deschiderilor de magazine din retailul FMCG din România, în luna noiembrie 2026",
-          "published_at": "03.12.2026",
-          "url": "https://www.retail-fmcg.ro/analize/deschideri-magazine-retailul-fmcg-romania-noiembrie-2026.html"
-        },
-        {
-          "title": "Grupul Julius Meinl Coffee finalizează cea mai mare achiziție din istoria sa și intră în top 5 pe piața cafelei HoReCa din Italia",
-          "published_at": "03.12.2026",
-          "url": "https://www.retail-fmcg.ro/fmcg/julius-meinl-coffee-achizitie-top-5-piata-cafea-horeca-italia.html"
-        },
-        {
-          "title": "Kaufland își extinde rețeaua și deschide al optulea magazin în Timișoara",
-          "published_at": "02.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/kaufland-magazin-in-timisoara.html"
+          "title": "Retail & FMCG – Sinteza perioadei 26 noiembrie – 4 decembrie 2026",
+          "published_at": "05.12.2026",
+          "url": "https://www.retail-fmcg.ro/analize/retail-fmcg-sinteza-4-decembrie-2026.html"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 7,
-      "latest_published_at": "04.12.2026"
+      "latest_published_at": "05.12.2026"
     },
     {
       "pub_id": "meatmilk",
@@ -170,24 +108,8 @@
       "website": "https://www.meat-milk.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
-      "new_accepted": [
-        {
-          "title": "De la fermă la carcasă: miza economică a consultărilor pentru sectorul ovin",
-          "published_at": "04.12.2026",
-          "url": "https://www.meat-milk.ro/article/de-la-ferma-la-carcasa-miza-economica-a-consultarilor-pentru-sectorul-ovin-22zWV1TS"
-        },
-        {
-          "title": "Piața bovinelor: vițeii de carne din România, peste media UE, carcasele au o evoluție diferită",
-          "published_at": "04.12.2026",
-          "url": "https://www.meat-milk.ro/article/piata-bovinelor-viteii-de-carne-din-romania-peste-media-ue-carcasele-au-o-evolutie-diferita-7epQz0fx"
-        },
-        {
-          "title": "Mai puține antibiotice în avicultură: prevenția începe înainte de apariția bolii",
-          "published_at": "03.12.2026",
-          "url": "https://www.meat-milk.ro/article/mai-putine-antibiotice-in-avicultura-preventia-incepe-inainte-de-aparitia-bolii-eudSqdQG"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 3,
@@ -277,28 +199,12 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
-      "new_accepted": [
-        {
-          "title": "El Departamento de Agricultura de Cataluña activa nuevas medidas preventivas para reducir el riesgo de influenza aviar en las explotaciones avícolas El Departamento de Agricultura, Ganadería, Pesca y Alimentación de Cataluña activó ayer nuevas medidas preventivas, que entran... Más información",
-          "published_at": "04.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/72971/kw/El+Departamento+de+Agricultura+de+Catalu%C3%B1a+activa+nuevas+medidas+preventivas+para+reducir+el+riesgo+de+influenza+aviar+en+las+explotaciones+av%C3%ADcolas"
-        },
-        {
-          "title": "La IGP Ternasco de Aragón lleva por primera vez su Ternasquería Foodtruck a Fitruf Sarrión",
-          "published_at": "04.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/72990/kw/La+IGP+Ternasco+de+Arag%C3%B3n+lleva+por+primera+vez+su+Ternasquer%C3%ADa+Foodtruck+a+Fitruf+Sarri%C3%B3n"
-        },
-        {
-          "title": "Argentina Alimenta cerró su primera edición con más de 2.300 reuniones de negocios",
-          "published_at": "04.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/72986/kw/Argentina+Alimenta+cerr%C3%B3+su+primera+edici%C3%B3n+con+m%C3%A1s+de+2.300+reuniones+de+negocios"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 5,
-      "latest_published_at": "04.12.2026"
+      "latest_published_at": "05.12.2026"
     },
     {
       "pub_id": "frs",
@@ -306,28 +212,18 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
+      "new_articles_count": 1,
       "new_accepted": [
         {
-          "title": "El Jamón, Family Cash, Primaprix y Masymas se suman a Aldi, Mercadona y Dia entre las cadenas que más crecen a fin de año",
-          "published_at": "04.12.2026",
-          "url": "https://www.foodretail.es/retailers/el-jamon-family-cash-primaprix-y-masymas-se-suman-a-aldi-mercadona-y-dia-entre-las-cadenas-que-mas-crecen-a-fin-de-ano.html"
-        },
-        {
-          "title": "3 BonÀrea traslada su tienda de Sant Vicenç de Castellet (Barcelona) a un nuevo local más amplio",
-          "published_at": "04.12.2026",
-          "url": "https://www.foodretail.es/retailers/bonarea-traslada-su-tienda-de-sant-vicenc-de-castellet-barcelona-a-un-nuevo-local-mas-amplio.html"
-        },
-        {
-          "title": "5 Bon Preu elige a la cocinera y divulgadora Maria Nicolau como embajadora de sus canelones Terra i Tast",
-          "published_at": "04.12.2026",
-          "url": "https://www.foodretail.es/retailers/bon-preu-elige-a-la-cocinera-y-divulgadora-maria-nicolau-como-embajadora-de-sus-canelones-terra-i-tast.html"
+          "title": "Bruselas quiere limitar el uso del precio recomendado en la publicidad de descuentos",
+          "published_at": "05.12.2026",
+          "url": "https://www.foodretail.es/retailers/bruselas-quiere-limitar-el-uso-del-precio-recomendado-en-la-publicidad-de-descuentos.html"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 5,
-      "latest_published_at": "04.12.2026"
+      "final_top3_count": 6,
+      "latest_published_at": "05.12.2026"
     }
   ]
 }
