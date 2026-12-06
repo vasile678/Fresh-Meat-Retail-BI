@@ -1,12 +1,12 @@
 {
-  "execution_date": "05.12.2026",
-  "start_time_bucharest": "2026-12-05 15:58:28",
-  "end_time_bucharest": "2026-12-05 15:58:38",
-  "start_time_iso": "2026-12-05T15:58:28.555261+02:00",
-  "end_time_iso": "2026-12-05T15:58:38.593730+02:00",
-  "duration_seconds": 10.04,
+  "execution_date": "06.12.2026",
+  "start_time_bucharest": "2026-12-06 16:08:10",
+  "end_time_bucharest": "2026-12-06 16:08:20",
+  "start_time_iso": "2026-12-06T16:08:10.392791+02:00",
+  "end_time_iso": "2026-12-06T16:08:20.575036+02:00",
+  "duration_seconds": 10.18,
   "total_publications": 14,
-  "total_new_articles_accepted": 2,
+  "total_new_articles_accepted": 0,
   "total_verified_articles": 28,
   "publications_audit": [
     {
@@ -89,14 +89,8 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 1,
-      "new_accepted": [
-        {
-          "title": "Retail & FMCG – Sinteza perioadei 26 noiembrie – 4 decembrie 2026",
-          "published_at": "05.12.2026",
-          "url": "https://www.retail-fmcg.ro/analize/retail-fmcg-sinteza-4-decembrie-2026.html"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 7,
@@ -204,7 +198,7 @@
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 5,
-      "latest_published_at": "05.12.2026"
+      "latest_published_at": "06.12.2026"
     },
     {
       "pub_id": "frs",
@@ -212,14 +206,8 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 1,
-      "new_accepted": [
-        {
-          "title": "Bruselas quiere limitar el uso del precio recomendado en la publicidad de descuentos",
-          "published_at": "05.12.2026",
-          "url": "https://www.foodretail.es/retailers/bruselas-quiere-limitar-el-uso-del-precio-recomendado-en-la-publicidad-de-descuentos.html"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 6,

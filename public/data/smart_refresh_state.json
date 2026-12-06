@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "05.12.2026 15:58:40",
+  "last_updated_at": "06.12.2026 16:08:23",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
@@ -141,14 +141,14 @@
     },
     "retail_media_monitor": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20261205_155840_28c9ad",
+      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20261206_160823_d31efc",
       "module": "retail_media_monitor",
       "module_title": "Retail Media Monitor",
-      "started_at_bucharest": "05.12.2026 15:58:28",
-      "completed_at_bucharest": "05.12.2026 15:58:40",
-      "started_at_iso": "2026-12-05T15:58:28.555261+02:00",
-      "completed_at_iso": "2026-12-05T15:58:40.510224+02:00",
-      "duration_seconds": 11.95,
+      "started_at_bucharest": "06.12.2026 16:08:10",
+      "completed_at_bucharest": "06.12.2026 16:08:23",
+      "started_at_iso": "2026-12-06T16:08:10.392791+02:00",
+      "completed_at_iso": "2026-12-06T16:08:23.046343+02:00",
+      "duration_seconds": 12.65,
       "sources_checked": [
         "Revista Progresiv",
         "Revista Piața",
@@ -215,12 +215,12 @@
       },
       "fallback_events": [],
       "is_fallback_engaged": true,
-      "new_or_modified_items_count": 2,
-      "status": "ACTUALIZAT",
-      "status_label": "Noutăți Confirmate",
-      "last_check_bucharest": "05.12.2026 15:58:40",
+      "new_or_modified_items_count": 0,
+      "status": "PARTIAL",
+      "status_label": "Sursă Indisponibilă",
+      "last_check_bucharest": "06.12.2026 16:08:23",
       "last_data_update_bucharest": "05.12.2026 15:58:40",
-      "dataset_sha256": "0f2be635a4edaa760076d2d375674550445403670f92a49c346b39902a246131",
+      "dataset_sha256": "3aa0d5757896a16762846d7f01ddc211f9295426ef5ab55776cb6d13b0e52e4c",
       "errors": [],
       "metadata": {
         "edition_date": "05.12.2026",
