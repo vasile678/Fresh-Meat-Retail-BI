@@ -71,7 +71,7 @@ jobs:
           if is_forced:
               print('Execuție forțată / manuală (workflow_dispatch). Se continuă verificarea.')
               should_run = True
-          elif hour == 8 and minute >= 25:
+          elif (hour, minute) >= (8, 30):
               print(f'Fereastra de rulare 08:30 Europe/Bucharest confirmată ({hour}:{minute:02d}). Se continuă execuția.')
               should_run = True
           else:
