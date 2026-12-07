@@ -2,7 +2,7 @@
 """
 Fresh Meat Retail BI — Promo Weekly Automated Scheduler & Recovery Engine
 Enforces:
-1. Schedule rule: Every Monday at 09:00 Europe/Bucharest.
+1. Schedule rule: Every Monday at 08:45 Europe/Bucharest.
 2. Missed execution detection: Identifies if current time > scheduled time and active release is behind target week.
 3. Automated recovery upon request/startup with strict FAIL_CLOSED policy:
    - Validates existence of authentic dataset and 25/25 research & reconciliation receipts.
@@ -32,8 +32,8 @@ SCHEDULE_STATUS_PATH = PUBLIC_DATA_DIR / "schedule_status.json"
 SCHEDULE_TIMEZONE = "Europe/Bucharest"
 from audit_trail import record_refresh_execution, TIMEZONE
 SCHEDULE_DAY_OF_WEEK = 1  # 1 = Monday
-SCHEDULE_HOUR = 9         # 09:00
-SCHEDULE_MINUTE = 0
+SCHEDULE_HOUR = 8         # 08:45
+SCHEDULE_MINUTE = 45
 
 def get_now_bucharest() -> datetime.datetime:
     return datetime.datetime.now(ZoneInfo(SCHEDULE_TIMEZONE))
@@ -41,16 +41,16 @@ def get_now_bucharest() -> datetime.datetime:
 def calculate_target_promo_week(dt: datetime.datetime) -> tuple[str, int, str]:
     """
     Calculates the expected active Promo Weekly release according to the rule:
-    Updated every Monday at 09:00 Europe/Bucharest.
+    Updated every Monday at 08:45 Europe/Bucharest.
     
-    If current day is Monday and time < 09:00:
+    If current day is Monday and time < 08:45:
       Target week is previous ISO week.
-    If current day is Monday and time >= 09:00, or Tuesday..Sunday:
+    If current day is Monday and time >= 08:45, or Tuesday..Sunday:
       Target week is current ISO week.
     """
     iso_year, iso_week, iso_weekday = dt.isocalendar()
     
-    # If Monday before 09:00, target week is previous week
+    # If Monday before 08:45, target week is previous week
     if iso_weekday == 1 and (dt.hour < SCHEDULE_HOUR or (dt.hour == SCHEDULE_HOUR and dt.minute < SCHEDULE_MINUTE)):
         prior_dt = dt - datetime.timedelta(days=7)
         target_year, target_week_num, _ = prior_dt.isocalendar()
@@ -108,7 +108,7 @@ def diagnose_scheduler_state(now_dt: datetime.datetime = None) -> dict:
         "evaluated_at_bucharest": dt.strftime("%d.%m.%Y %H:%M:%S %Z"),
         "evaluated_at_utc": dt.astimezone(datetime.timezone.utc).isoformat(),
         "timezone": SCHEDULE_TIMEZONE,
-        "schedule_rule": "Every Monday at 09:00 Europe/Bucharest",
+        "schedule_rule": "Every Monday at 08:45 Europe/Bucharest",
         "target_release": {
             "week": target_week,
             "year": target_year,
@@ -153,7 +153,7 @@ def diagnose_scheduler_state(now_dt: datetime.datetime = None) -> dict:
         if len(missing) > 0:
             state["block_reason"] = "MISSING_VERIFIED_PREREQUISITES"
             state["detail"] = (
-                f"Ora 09:00 a trecut pentru săptămâna {target_week} ({target_period}), "
+                f"Ora 08:45 a trecut pentru săptămâna {target_week} ({target_period}), "
                 f"dar dovezile verificate 25/25 lipsesc ({', '.join(missing)}). "
                 f"Conform politicii FAIL_CLOSED, raportul anterior ({active_week} {active_year}) "
                 f"este păstrat ca ultim raport oficial validat."
@@ -168,7 +168,7 @@ def diagnose_scheduler_state(now_dt: datetime.datetime = None) -> dict:
 def run_autonomous_cycle(now_dt: datetime.datetime = None, force: bool = False, simulate_primary_down: bool = False) -> dict:
     """
     Executes complete autonomous cycle without human intervention:
-    1. Evaluates target week based on Europe/Bucharest calendar time (Monday 09:00 rule).
+    1. Evaluates target week based on Europe/Bucharest calendar time (Monday 08:45 rule).
     2. Enforces idempotency: If target week is already active, verified, and free of expired offers, exits cleanly.
     3. Runs autonomous collector against all 5 retailers (Kaufland, Lidl, PENNY, Carrefour, Auchan)
        and all 5 KVIs (25 cells total).
@@ -420,10 +420,10 @@ def run_tests():
 
     tz = ZoneInfo(SCHEDULE_TIMEZONE)
     for dt, expected in [
-        (datetime.datetime(2026, 11, 9, 8, 59, tzinfo=tz), ("WK45", 2026)),
+        (datetime.datetime(2026, 11, 9, 8, 44, tzinfo=tz), ("WK45", 2026)),
         (datetime.datetime(2026, 11, 9, 9, 0, tzinfo=tz), ("WK46", 2026)),
         (datetime.datetime(2026, 3, 30, 9, 0, tzinfo=tz), ("WK14", 2026)),
-        (datetime.datetime(2027, 1, 4, 8, 59, tzinfo=tz), ("WK53", 2026)),
+        (datetime.datetime(2027, 1, 4, 8, 44, tzinfo=tz), ("WK53", 2026)),
         (datetime.datetime(2027, 1, 4, 9, 0, tzinfo=tz), ("WK01", 2027)),
     ]:
         assert calculate_target_promo_week(dt)[:2] == expected

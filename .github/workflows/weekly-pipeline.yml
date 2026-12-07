@@ -1,12 +1,15 @@
 name: Fresh Meat BI - Weekly Controlled Pipeline
 
 on:
+  push:
+    branches: [main]
+    paths: [fresh_meat_bi/promo_weekly_scheduler.py]
   schedule:
     # Rulează în fiecare luni la 06:00, 07:00, 08:00, 09:00, 10:00, 12:00, 14:00 UTC (EET / EEST).
     # Acoperă 08:00, 09:00, 10:00, 11:00, 12:00, 14:00, 16:00 Europe/Bucharest cu recuperare automată a întârzierilor.
     # Include de asemenea verificări zilnice de recuperare marți–vineri la 07:00 UTC dacă săptămâna activă este în urmă.
-    - cron: '0 6,7,8,9,10,12,14 * * 1'
-    - cron: '0 7 * * 2-5'
+    - cron: '45 5,6 * * 1'
+    - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
       week:
@@ -116,7 +119,7 @@ jobs:
           python3 fresh_meat_bi/test_strategic_category_intelligence.py
 
       - name: Execute Autonomous Pipeline (Scheduled or Dynamic Dispatch)
-        if: env.SHOULD_RUN == 'true' && (github.event_name == 'schedule' || inputs.week == '')
+        if: env.SHOULD_RUN == 'true' && (github.event_name != 'workflow_dispatch' || inputs.week == '')
         run: |
           echo "Executing end-to-end autonomous collection, 25/25 audit, validation and atomic release..."
           python3 fresh_meat_bi/promo_weekly_scheduler.py --run-autonomous
