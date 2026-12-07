@@ -149,7 +149,10 @@ interface DashboardExport {
 }
 
 export default function App() {
-  const [activeModule, setActiveModule] = useState<'home' | 'promo' | 'eu-pork' | 'clipping'>('home');
+  const [activeModule, setActiveModule] = useState<'home' | 'promo' | 'eu-pork' | 'clipping'>(() => {
+    const hash = window.location.hash.slice(1);
+    return hash === 'promo' || hash === 'eu-pork' || hash === 'clipping' ? hash : 'home';
+  });
   const [data, setData] = useState<DashboardExport | null>(null);
   const [activeRelease, setActiveRelease] = useState<ActiveRelease | null>(null);
   const [loading, setLoading] = useState<boolean>(true);
@@ -315,7 +318,7 @@ export default function App() {
     let lastErr: any = null;
     for (let attempt = 0; attempt <= retries; attempt++) {
       try {
-        const res = await fetch(url, { cache: 'no-store' });
+        const res = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(12000) });
         const contentType = (res.headers.get('content-type') || '').toLowerCase();
 
         if (!res.ok) {
@@ -466,8 +469,7 @@ export default function App() {
   };
 
   useEffect(() => {
-    // 1. Load latest validated release immediately on open/refresh
-    loadDashboardData();
+    // Promo route effect owns the initial dashboard request.
 
     // 2. Intelligent check on page opening (no redundant pipelines if already up to date)
     performOnPageOpenCheck();
