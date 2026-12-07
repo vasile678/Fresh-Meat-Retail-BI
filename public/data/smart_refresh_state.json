@@ -1,36 +1,24 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "06.12.2026 16:08:23",
+  "last_updated_at": "07.12.2026 18:10:39",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_PROMO_WEEKLY_20261204_085827_abeca9",
+      "execution_id": "EXEC_PROMO_WEEKLY_20261207_181039_dd7cf0",
       "module": "promo_weekly",
       "module_title": "Promo Weekly",
-      "started_at_bucharest": "04.12.2026 06:56:13",
-      "completed_at_bucharest": "04.12.2026 08:58:27",
-      "started_at_iso": "2026-12-04T06:56:13.224680+00:00",
-      "completed_at_iso": "2026-12-04T08:58:27.430342+02:00",
-      "duration_seconds": 134.21,
+      "started_at_bucharest": "07.12.2026 18:10:34",
+      "completed_at_bucharest": "07.12.2026 18:10:39",
+      "started_at_iso": "2026-12-07T18:10:34.733564+02:00",
+      "completed_at_iso": "2026-12-07T18:10:39.090661+02:00",
+      "duration_seconds": 4.36,
       "sources_checked": [
-        "https://carrefour.ro/campanii/oferte-saptamanale",
-        "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
-        "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
-        "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-        "https://www.kimbino.ro/auchan/catalog-nou/",
-        "https://www.kimbino.ro/carrefour/catalog-nou/",
-        "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
-        "https://www.kimbino.ro/lidl/catalog-nou/",
-        "https://www.kimbino.ro/penny/catalog-nou/",
-        "https://www.lidl.ro/h/carne-proaspata/h10095752",
-        "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
-        "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
-        "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
-        "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
-        "https://www.ofertecatalog.ro/penny-catalog-nou.html",
-        "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-        "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641"
+        "Lidl Schwarz Digital Leaflets API",
+        "Kaufland Embedded Meat Offers",
+        "PENNY Nuxt SSR & Tile Extractor",
+        "Carrefour Campaign Payload Ingestion",
+        "Auchan VTEX Schema.org Extractor"
       ],
       "sources_unavailable": [],
       "primary_sources": [
@@ -42,27 +30,26 @@
       ],
       "secondary_sources": [],
       "classification_counts": {
-        "confirmat_primar": 3,
+        "confirmat_primar": 2,
         "confirmat_secundar": 0,
         "neconfirmat": 0,
-        "indisponibil": 22
+        "indisponibil": 23
       },
       "fallback_events": [],
       "is_fallback_engaged": false,
-      "new_or_modified_items_count": 3,
+      "new_or_modified_items_count": 2,
       "status": "NOUTATI_CONFIRMATE",
       "status_label": "Noutăți Confirmate",
-      "last_check_bucharest": "04.12.2026 08:58:27",
-      "last_data_update_bucharest": "04.12.2026 08:58:27",
-      "dataset_sha256": "0ca148ed4c40f7101f46a54776a54588a6e5c39ca9737edfe8f1585abf16b587",
+      "last_check_bucharest": "07.12.2026 18:10:39",
+      "last_data_update_bucharest": "07.12.2026 18:10:39",
+      "dataset_sha256": "c42c4fdb0169cae146eb8755668aed227a66fb2ebe4343593f9e620ff2145063",
       "errors": [],
       "metadata": {
-        "target_week": "WK49",
+        "target_week": "WK50",
         "target_year": 2026,
-        "verified_count": 3,
-        "nv_count": 22,
+        "verified_count": 2,
         "coverage": "25/25",
-        "release_id": "2026/WK49_0ca148ed"
+        "is_fallback_engaged": false
       }
     },
     "eu_pork_market": {
