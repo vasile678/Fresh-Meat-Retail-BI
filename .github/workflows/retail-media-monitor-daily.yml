@@ -26,7 +26,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: "retail-media-collector"
   cancel-in-progress: false
 
 jobs:
