@@ -1,11 +1,15 @@
 name: EU Pork Market Weekly - Scheduled Thursday Pipeline
 
 on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/eu-pork-market-weekly.yml]
   schedule:
     # Rulează joi pentru colectare automată la 09:00, 14:00 și 16:00 Europe/Bucharest.
     # Acoperă atât ora de vară (UTC+3) cât și ora de iarnă (UTC+2) pentru a asigura sincronizarea
     # cu sesiunile de închidere ale burselor (inclusiv Mercolleida ~13:00 CET și CUN ~11:00 CET).
     - cron: '0 6,7,11,12,13,14 * * 4'
+    - cron: '37 7-21 * * 4'
   workflow_dispatch:
   repository_dispatch:
     types: [on_demand_eu_pork, on_demand_eu_pork_market]
@@ -42,7 +46,7 @@ jobs:
           now = datetime.datetime.now(tz)
           hour = now.hour
           minute = now.minute
-          is_forced = '${{ github.event_name }}' in ['workflow_dispatch', 'repository_dispatch']
+          is_forced = '${{ github.event_name }}' in ['workflow_dispatch', 'repository_dispatch', 'push']
           print(f'Ora locală în Europe/Bucharest: {now.strftime(\"%Y-%m-%d %H:%M:%S\")} (ora: {hour}, minut: {minute})')
 
           should_run = False

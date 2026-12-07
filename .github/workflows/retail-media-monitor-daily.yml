@@ -3,12 +3,13 @@ name: Retail Media Monitor - Daily Competitive Intelligence
 on:
   push:
     branches: [main]
-    paths: [fresh_meat_bi/refresh_markets.py]
+    paths: [fresh_meat_bi/refresh_markets.py, .github/workflows/retail-media-monitor-daily.yml]
   schedule:
     # Rulează la 05:00 UTC și 06:00 UTC în fiecare zi (inclusiv sâmbătă și duminică).
     # Gestionează automat ora de vară (EEST = UTC+3, 05:00 UTC) și ora de iarnă (EET = UTC+2, 06:00 UTC)
     # pentru a asigura execuția zilnică la 08:00 Europe/Bucharest.
     - cron: '0 5,6 * * *'
+    - cron: '23 * * * *'
   workflow_dispatch:
     inputs:
       force_run:
@@ -95,7 +96,7 @@ jobs:
             sudo apt-get update
             sudo apt-get install -y fonts-dejavu-core
             pip install -r fresh_meat_bi/requirements.txt
-            python3 fresh_meat_bi/refresh_markets.py
+            # EU collection runs independently in its own workflow.
           fi
           python3 fresh_meat_bi/daily_retail_media_monitor.py
           python3 fresh_meat_bi/update_market_intelligence_manifest.py
