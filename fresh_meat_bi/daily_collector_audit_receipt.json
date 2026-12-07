@@ -1,13 +1,13 @@
 {
-  "execution_date": "06.12.2026",
-  "start_time_bucharest": "2026-12-06 16:08:10",
-  "end_time_bucharest": "2026-12-06 16:08:20",
-  "start_time_iso": "2026-12-06T16:08:10.392791+02:00",
-  "end_time_iso": "2026-12-06T16:08:20.575036+02:00",
-  "duration_seconds": 10.18,
+  "execution_date": "07.12.2026",
+  "start_time_bucharest": "2026-12-07 18:19:29",
+  "end_time_bucharest": "2026-12-07 18:19:40",
+  "start_time_iso": "2026-12-07T18:19:29.463438+02:00",
+  "end_time_iso": "2026-12-07T18:19:40.730753+02:00",
+  "duration_seconds": 11.27,
   "total_publications": 14,
-  "total_new_articles_accepted": 0,
-  "total_verified_articles": 28,
+  "total_new_articles_accepted": 10,
+  "total_verified_articles": 34,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -41,21 +41,23 @@
       "website": "https://www.trendshrb.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 0,
-      "new_accepted": [],
-      "rejected_count": 2,
+      "new_articles_count": 1,
+      "new_accepted": [
+        {
+          "title": "Caju by Joseph Hadad aniversează zece ani de activitate și se repoziționează ca bistro gourmet",
+          "published_at": "07.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/caju-by-joseph-hadad-aniverseaza-zece-ani-de-activitate-si-se-repozitioneaza-ca-bistro-gourmet/"
+        }
+      ],
+      "rejected_count": 1,
       "rejected_details": [
         {
           "url": "https://www.trendshrb.ro/stiri/bitsoft-dezvolta-breeze-ai-analytics-o-platforma-ai-destinata-restaurantelor/",
           "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
-        },
-        {
-          "url": "https://www.trendshrb.ro/stiri/sphera-franchise-group-vanzari-de-116-miliarde-lei-in-primele-trei-trimestre-din-2026/",
-          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
         }
       ],
-      "final_top3_count": 4,
-      "latest_published_at": "04.12.2026"
+      "final_top3_count": 5,
+      "latest_published_at": "07.12.2026"
     },
     {
       "pub_id": "modernbuyer",
@@ -63,25 +65,28 @@
       "website": "https://modernbuyer.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 0,
-      "new_accepted": [],
-      "rejected_count": 3,
+      "new_articles_count": 2,
+      "new_accepted": [
+        {
+          "title": "Un an bun la producție, dar greu la vânzare: Ce spun legumicultorii despre 2026",
+          "published_at": "07.12.2026",
+          "url": "https://modernbuyer.ro/un-an-bun-la-productie-dar-greu-la-vanzare-ce-spun-legumicultorii-despre-2026/"
+        },
+        {
+          "title": "Cum arată inovația în categoria de fructe și legume, de la semințe și până la raftul din retail?",
+          "published_at": "04.12.2026",
+          "url": "https://modernbuyer.ro/cum-arata-inovatia-in-categoria-de-fructe-si-legume-de-la-seminte-si-pana-la-raftul-din-retail/"
+        }
+      ],
+      "rejected_count": 1,
       "rejected_details": [
         {
           "url": "https://modernbuyer.ro/peste-250-de-participanti-la-evenimentul-ro-fruits-vegetables-show-2026/",
           "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
-        },
-        {
-          "url": "https://modernbuyer.ro/gala-ro-fruits-vegetables-show-2026-si-a-desemnat-castigatorii-pe-26-noiembrie-la-zooma-events/",
-          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
-        },
-        {
-          "url": "https://modernbuyer.ro/sfarsitul-cumparaturilor-din-obisnuinta-fiecare-produs-trebuie-sa-si-castige-locul-in-cos/",
-          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
         }
       ],
-      "final_top3_count": 3,
-      "latest_published_at": "04.12.2026"
+      "final_top3_count": 5,
+      "latest_published_at": "07.12.2026"
     },
     {
       "pub_id": "retailfmcg",
@@ -89,12 +94,23 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 2,
+      "new_accepted": [
+        {
+          "title": "FiscalMag, la 10 ani: de la casa de marcat clasică la sisteme integrate de vânzare",
+          "published_at": "07.12.2026",
+          "url": "https://www.retail-fmcg.ro/servicii/fiscalmag-la-10-ani.html"
+        },
+        {
+          "title": "McDonald’s deschide primul restaurant în Bistrița și ajunge la 120 de restaurante la nivel național",
+          "published_at": "07.12.2026",
+          "url": "https://www.retail-fmcg.ro/food-service/mcdonalds-restaurant-bistrita-120.html"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 7,
-      "latest_published_at": "05.12.2026"
+      "final_top3_count": 9,
+      "latest_published_at": "07.12.2026"
     },
     {
       "pub_id": "meatmilk",
@@ -102,12 +118,23 @@
       "website": "https://www.meat-milk.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 2,
+      "new_accepted": [
+        {
+          "title": "România, printre cele mai mari creșteri ale producției de carne de pasăre din UE",
+          "published_at": "07.12.2026",
+          "url": "https://www.meat-milk.ro/article/romania-printre-cele-mai-mari-cresteri-ale-productiei-de-carne-de-pasare-din-ue-9HW2rgX0"
+        },
+        {
+          "title": "Brânzeturile și proteinele lactate susțin exporturile UE. Ce indică prognoza Comisiei Europene",
+          "published_at": "07.12.2026",
+          "url": "https://www.meat-milk.ro/article/branzeturile-si-proteinele-lactate-sustin-exporturile-ue-ce-indica-prognoza-comisiei-europene-uZgvcoRY"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 3,
-      "latest_published_at": "04.12.2026"
+      "final_top3_count": 5,
+      "latest_published_at": "07.12.2026"
     },
     {
       "pub_id": "retailro",
@@ -193,12 +220,28 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "Perú permitirá importar productos porcinos de zonas libres de PPA de España e Italia El Servicio Nacional de Sanidad Agraria (Senasa) de Perú ha modificado la prohibición que mantenía desde 2019 sobre la... Más información",
+          "published_at": "07.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/72994/kw/Per%C3%BA+permitir%C3%A1+importar+productos+porcinos+de+zonas+libres+de+PPA+de+Espa%C3%B1a+e+Italia"
+        },
+        {
+          "title": "Una tesis doctoral aporta nuevas herramientas para mejorar la producción del cerdo ibérico en extensivo",
+          "published_at": "07.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/72999/kw/Una+tesis+doctoral+aporta+nuevas+herramientas+para+mejorar+la+producci%C3%B3n+del+cerdo+ib%C3%A9rico+en+extensivo"
+        },
+        {
+          "title": "El reto solidario patrocinado por Incarlopsa recauda más de 12.000 euros contra el cáncer infantil",
+          "published_at": "07.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/72997/kw/El+reto+solidario+patrocinado+por+Incarlopsa+recauda+m%C3%A1s+de+12.000+euros+contra+el+c%C3%A1ncer+infantil"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 5,
-      "latest_published_at": "06.12.2026"
+      "final_top3_count": 6,
+      "latest_published_at": "07.12.2026"
     },
     {
       "pub_id": "frs",
@@ -210,7 +253,7 @@
       "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 6,
+      "final_top3_count": 4,
       "latest_published_at": "05.12.2026"
     }
   ]

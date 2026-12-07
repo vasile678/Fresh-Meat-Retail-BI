@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "07.12.2026 18:10:39",
+  "last_updated_at": "07.12.2026 18:19:42",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
@@ -128,14 +128,14 @@
     },
     "retail_media_monitor": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20261206_160823_d31efc",
+      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20261207_181942_b9165c",
       "module": "retail_media_monitor",
       "module_title": "Retail Media Monitor",
-      "started_at_bucharest": "06.12.2026 16:08:10",
-      "completed_at_bucharest": "06.12.2026 16:08:23",
-      "started_at_iso": "2026-12-06T16:08:10.392791+02:00",
-      "completed_at_iso": "2026-12-06T16:08:23.046343+02:00",
-      "duration_seconds": 12.65,
+      "started_at_bucharest": "07.12.2026 18:19:29",
+      "completed_at_bucharest": "07.12.2026 18:19:42",
+      "started_at_iso": "2026-12-07T18:19:29.463438+02:00",
+      "completed_at_iso": "2026-12-07T18:19:42.920346+02:00",
+      "duration_seconds": 13.46,
       "sources_checked": [
         "Revista Progresiv",
         "Revista Piața",
@@ -196,23 +196,23 @@
       ],
       "classification_counts": {
         "confirmat_primar": 0,
-        "confirmat_secundar": 28,
+        "confirmat_secundar": 34,
         "neconfirmat": 0,
         "indisponibil": 30
       },
       "fallback_events": [],
       "is_fallback_engaged": true,
-      "new_or_modified_items_count": 0,
-      "status": "PARTIAL",
-      "status_label": "Sursă Indisponibilă",
-      "last_check_bucharest": "06.12.2026 16:08:23",
-      "last_data_update_bucharest": "05.12.2026 15:58:40",
-      "dataset_sha256": "3aa0d5757896a16762846d7f01ddc211f9295426ef5ab55776cb6d13b0e52e4c",
+      "new_or_modified_items_count": 10,
+      "status": "ACTUALIZAT",
+      "status_label": "Noutăți Confirmate",
+      "last_check_bucharest": "07.12.2026 18:19:42",
+      "last_data_update_bucharest": "07.12.2026 18:19:42",
+      "dataset_sha256": "21287f63553b8c2c471de670b3292e200ce2cc6196801d24e6307ba6cc518275",
       "errors": [],
       "metadata": {
-        "edition_date": "05.12.2026",
-        "edition_time": "15:58",
-        "total_verified_articles": 28,
+        "edition_date": "07.12.2026",
+        "edition_time": "18:19",
+        "total_verified_articles": 34,
         "is_fallback_engaged": false
       }
     }
