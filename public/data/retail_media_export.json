@@ -1677,24 +1677,38 @@
     }
   ],
   "competitive_intelligence": {
-    "release_id": "2026/WK50_c42c4fdb",
+    "release_id": "2026/WK50_7b712fe0",
     "promo_week": "WK50",
     "promo_year": 2026,
     "promo_period": "07–13 DEC 2026",
     "active_offers_only": true,
-    "synchronized_at_utc": "2026-12-08T16:10:27.833665+00:00",
-    "executive_summary": "WK50 2026 (07–13 DEC 2026): 2 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Cotlet porc f.o. 16,99 lei/kg; Lidl: Piept pui dezosat 27,90 lei/kg (card) / 33,50 lei/kg (std)",
+    "synchronized_at_utc": "2026-12-08T17:02:17.123688+00:00",
+    "executive_summary": "WK50 2026 (07–13 DEC 2026): 4 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Spată porc f.o. 13,99 lei/kg; Kaufland: Cotlet porc f.o. 16,99 lei/kg; Kaufland: Piept pui dezosat 27,90 lei/kg; Lidl: Piept pui dezosat 27,90 lei/kg (card) / 33,50 lei/kg (std)",
     "top_signals": [
       {
         "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
+        "type": "PRICE_LEADERSHIP",
+        "signal": "Kaufland: Spată porc f.o. 13,99 lei/kg",
+        "impact": "Minim intre ofertele verificate pentru acest KVI; reducere catalog"
+      },
+      {
+        "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+        "date": "2026-12-08",
         "type": "PRICE_LEADERSHIP",
         "signal": "Kaufland: Cotlet porc f.o. 16,99 lei/kg",
         "impact": "Minim intre ofertele verificate pentru acest KVI; reducere catalog"
       },
       {
+        "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+        "date": "2026-12-08",
+        "type": "PRICE_LEADERSHIP",
+        "signal": "Kaufland: Piept pui dezosat 27,90 lei/kg",
+        "impact": "Minim intre ofertele verificate pentru acest KVI; reducere catalog"
+      },
+      {
         "source": "https://www.lidl.ro/p/piept-de-pui-dezosat-fara-piele/p11595625",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "type": "PRICE_LEADERSHIP",
         "signal": "Lidl: Piept pui dezosat 27,90 lei/kg (card) / 33,50 lei/kg (std)",
         "impact": "Minim intre ofertele verificate pentru acest KVI; pret cu card Lidl Plus"
@@ -1713,9 +1727,9 @@
         "retailer": "Kaufland",
         "aggressiveness": "N/V",
         "primary_mechanic": "reducere catalog",
-        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. 16,99 lei/kg | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
+        "lead_kvi_price": "Spată porc f.o. 13,99 lei/kg | Pulpă porc f.o. N/V | Cotlet porc f.o. 16,99 lei/kg | Ceafă porc f.o. N/V | Piept pui dezosat 27,90 lei/kg",
         "private_brand_share": "N/V — fara date validate",
-        "positioning_note": "1 oferte verificate in WK50; diferentele de card si valabilitate raman distincte."
+        "positioning_note": "3 oferte verificate in WK50; diferentele de card si valabilitate raman distincte."
       },
       {
         "retailer": "Penny",
@@ -1764,11 +1778,11 @@
         "id": "price-intelligence",
         "title": "PRICE INTELLIGENCE",
         "domain": "Preturi verificate",
-        "insight": "WK50 2026 (07–13 DEC 2026): 2 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Cotlet porc f.o. 16,99 lei/kg; Lidl: Piept pui dezosat 27,90 lei/kg (card) / 33,50 lei/kg (std)",
+        "insight": "WK50 2026 (07–13 DEC 2026): 4 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Spată porc f.o. 13,99 lei/kg; Kaufland: Cotlet porc f.o. 16,99 lei/kg; Kaufland: Piept pui dezosat 27,90 lei/kg; Lidl: Piept pui dezosat 27,90 lei/kg (card) / 33,50 lei/kg (std)",
         "business_implication": "Comparati preturile numai pentru produse si conditii echivalente.",
         "tactical_opportunity": "Verificati disponibilitatea si marja inainte de o reactie de pret.",
         "recommended_action": "Folositi ofertele verificate; pastrati N/V pentru restul.",
-        "source_and_date": "Promo Weekly WK50/2026 · 2026/WK50_c42c4fdb"
+        "source_and_date": "Promo Weekly WK50/2026 · 2026/WK50_7b712fe0"
       }
     ]
   },
