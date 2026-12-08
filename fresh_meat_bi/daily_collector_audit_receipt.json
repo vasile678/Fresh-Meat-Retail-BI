@@ -1,13 +1,13 @@
 {
-  "execution_date": "07.12.2026",
-  "start_time_bucharest": "2026-12-07 18:24:36",
-  "end_time_bucharest": "2026-12-07 18:24:46",
-  "start_time_iso": "2026-12-07T18:24:36.670958+02:00",
-  "end_time_iso": "2026-12-07T18:24:46.031541+02:00",
-  "duration_seconds": 9.36,
+  "execution_date": "08.12.2026",
+  "start_time_bucharest": "2026-12-08 18:10:15",
+  "end_time_bucharest": "2026-12-08 18:10:26",
+  "start_time_iso": "2026-12-08T18:10:15.953091+02:00",
+  "end_time_iso": "2026-12-08T18:10:26.316264+02:00",
+  "duration_seconds": 10.36,
   "total_publications": 14,
-  "total_new_articles_accepted": 0,
-  "total_verified_articles": 34,
+  "total_new_articles_accepted": 13,
+  "total_verified_articles": 47,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -41,17 +41,38 @@
       "website": "https://www.trendshrb.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 0,
-      "new_accepted": [],
-      "rejected_count": 1,
-      "rejected_details": [
+      "new_articles_count": 5,
+      "new_accepted": [
         {
-          "url": "https://www.trendshrb.ro/stiri/bitsoft-dezvolta-breeze-ai-analytics-o-platforma-ai-destinata-restaurantelor/",
-          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+          "title": "Fabrica de Lapte Brașov va prelua operațiunile FrieslandCampina din România",
+          "published_at": "08.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/fabrica-de-lapte-brasov-va-prelua-operatiunile-frieslandcampina-din-romania/"
+        },
+        {
+          "title": "Paul Copăceanu va reprezenta România în finala internațională Lavazza Barista Challenge 2026",
+          "published_at": "08.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/paul-copaceanu-va-reprezenta-romania-in-finala-internationala-lavazza-barista-challenge-2026/"
+        },
+        {
+          "title": "KFC lansează cea mai amplă colaborare globală, cu Marvel Studios. Meniul Doomified va fi în peste 100 de țări",
+          "published_at": "08.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/kfc-lanseaza-cea-mai-ampla-colaborare-globala-cu-marvel-studios-meniul-doomified-va-fi-in-peste-100-de-tari/"
+        },
+        {
+          "title": "Ediția limitată Chivas Regal 16 Year Old Charles Leclerc, lansată oficial pe piața locală",
+          "published_at": "08.12.2026",
+          "url": "https://www.trendshrb.ro/nou-in-horeca/editia-limitata-chivas-regal-16-year-old-charles-leclerc-lansata-oficial-pe-piata-locala/"
+        },
+        {
+          "title": "Jamoneria by Alioli „intră” în supermarketul online Sezamo cu peste 50 de produse",
+          "published_at": "08.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/jamoneria-by-alioli-intra-in-supermarketul-online-sezamo-cu-peste-50-de-produse/"
         }
       ],
-      "final_top3_count": 5,
-      "latest_published_at": "07.12.2026"
+      "rejected_count": 0,
+      "rejected_details": [],
+      "final_top3_count": 10,
+      "latest_published_at": "08.12.2026"
     },
     {
       "pub_id": "modernbuyer",
@@ -59,17 +80,28 @@
       "website": "https://modernbuyer.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 0,
-      "new_accepted": [],
-      "rejected_count": 1,
-      "rejected_details": [
+      "new_articles_count": 3,
+      "new_accepted": [
         {
-          "url": "https://modernbuyer.ro/peste-250-de-participanti-la-evenimentul-ro-fruits-vegetables-show-2026/",
-          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+          "title": "FrieslandCampina a găsit un nou cumpărător pentru Napolact: Hellenic Dairies, producătorul Olympus",
+          "published_at": "08.12.2026",
+          "url": "https://modernbuyer.ro/frieslandcampina-a-gasit-un-nou-cumparator-pentru-napolact-hellenic-dairies-producatorul-olympus/"
+        },
+        {
+          "title": "Maspex România a atras finanțări nerambursabile de 2,7 mil. euro în ultimii 4 ani",
+          "published_at": "08.12.2026",
+          "url": "https://modernbuyer.ro/maspex-romania-a-atras-finantari-nerambursabile-de-27-mil-euro-in-ultimii-4-ani/"
+        },
+        {
+          "title": "Senic Gross & Market pune orașul Botoșani pe harta magazinelor sale",
+          "published_at": "08.12.2026",
+          "url": "https://modernbuyer.ro/senic-gross-market-pune-orasul-botosani-pe-harta-magazinelor-sale/"
         }
       ],
-      "final_top3_count": 5,
-      "latest_published_at": "07.12.2026"
+      "rejected_count": 0,
+      "rejected_details": [],
+      "final_top3_count": 8,
+      "latest_published_at": "08.12.2026"
     },
     {
       "pub_id": "retailfmcg",
@@ -77,12 +109,23 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 2,
+      "new_accepted": [
+        {
+          "title": "Producătorul lactatelor Olympus semnează un acord pentru preluarea Napolact și a operațiunilor FrieslandCampina din România",
+          "published_at": "08.12.2026",
+          "url": "https://www.retail-fmcg.ro/fmcg/olympus-preluare-napolact-frieslandcampina.html"
+        },
+        {
+          "title": "Ferrero România celebrează sărbătorile alături de brandurile sale emblematice",
+          "published_at": "08.12.2026",
+          "url": "https://www.retail-fmcg.ro/fmcg/ferrero-romania-celebreaza-sarbatori-branduri.html"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 9,
-      "latest_published_at": "07.12.2026"
+      "final_top3_count": 11,
+      "latest_published_at": "08.12.2026"
     },
     {
       "pub_id": "meatmilk",
@@ -90,12 +133,23 @@
       "website": "https://www.meat-milk.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 2,
+      "new_accepted": [
+        {
+          "title": "Înainte de tranșare și ambalare: roboții preiau o etapă mai puțin vizibilă din procesarea cărnii",
+          "published_at": "08.12.2026",
+          "url": "https://www.meat-milk.ro/article/inainte-de-transare-si-ambalare-robotii-preiau-o-etapa-mai-putin-vizibila-din-procesarea-carnii-th3dGm6G"
+        },
+        {
+          "title": "Costuri mai mici în ferme: ce arată evaluările europene despre consiliere și inovare",
+          "published_at": "08.12.2026",
+          "url": "https://www.meat-milk.ro/article/costuri-mai-mici-in-ferme-ce-arata-evaluarile-europene-despre-consiliere-si-inovare-gm47ek00"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 5,
-      "latest_published_at": "07.12.2026"
+      "final_top3_count": 7,
+      "latest_published_at": "08.12.2026"
     },
     {
       "pub_id": "retailro",
@@ -181,12 +235,18 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 1,
+      "new_accepted": [
+        {
+          "title": "Castilla y León reduce en torno a un 30 % los coeficientes de producción de purines en porcino",
+          "published_at": "08.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73004/kw/Castilla+y+Le%C3%B3n+reduce+en+torno+a+un+30+%25+los+coeficientes+de+producci%C3%B3n+de+purines+en+porcino"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 6,
-      "latest_published_at": "07.12.2026"
+      "final_top3_count": 7,
+      "latest_published_at": "08.12.2026"
     },
     {
       "pub_id": "frs",

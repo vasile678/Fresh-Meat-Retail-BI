@@ -1,5 +1,14 @@
 [
   {
+    "filename": "report_20261208_181015.json",
+    "edition_date": "08.12.2026",
+    "edition_time": "18:10:15",
+    "period_analyzed": "01.12.2026 – 08.12.2026 (Ultimele 7 zile)",
+    "update_state": "VERIFIED_FRESH_UPDATE",
+    "total_new_items": 13,
+    "dataset_sha256": "db17c2e7d7cdf03b7c82919e7a2129fecd4795dda97822f5656aa03c6cf569e9"
+  },
+  {
     "filename": "report_20261207_182436.json",
     "edition_date": "07.12.2026",
     "edition_time": "18:24:36",
