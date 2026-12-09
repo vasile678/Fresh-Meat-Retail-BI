@@ -21,10 +21,10 @@
     "Piept pui dezosat"
   ],
   "classification_counts": {
-    "confirmat_primar": 4,
+    "confirmat_primar": 3,
     "confirmat_secundar": 0,
     "neconfirmat": 0,
-    "indisponibil": 21
+    "indisponibil": 22
   },
   "is_fallback_engaged": false,
   "fallback_events": [],
@@ -46,7 +46,7 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "offer": {
           "name": "Spată de porc fără os bucată întreagă\nkg Spată de porc fără os\nbucată întreagă",
@@ -61,8 +61,8 @@
           "conditions": "Kaufland România; verifica magazinul si stocul local"
         },
         "source_url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-        "payload_sha256": "d09c4c092745b0529cc0cf0246a541d9c572ee6e5c3e4233d8da5981ab15a1c4",
-        "checked_at": "2026-12-08T17:02:08.531689+00:00"
+        "payload_sha256": "b47ae6771e7fa97b6c44309cba5f751a2cf079897e8d1e2aa387e01194c9d1c5",
+        "checked_at": "2026-12-09T19:19:08.720887+00:00"
       },
       "conditions": "Kaufland România; verifica magazinul si stocul local",
       "price_lei_kg": 13.99,
@@ -80,26 +80,25 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
             "status": 200,
-            "payload_sha256": "d09c4c092745b0529cc0cf0246a541d9c572ee6e5c3e4233d8da5981ab15a1c4",
-            "checked_at": "2026-12-08T17:02:08.531689+00:00"
+            "payload_sha256": "b47ae6771e7fa97b6c44309cba5f751a2cf079897e8d1e2aa387e01194c9d1c5",
+            "checked_at": "2026-12-09T19:19:08.720887+00:00"
           },
           {
             "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
             "status": 200,
-            "payload_sha256": "f46dc6596f1d0e20847282ae02f92b8ff93e5e35dd7e93e80c24f63fc46036c3",
-            "checked_at": "2026-12-08T17:02:08.531689+00:00"
+            "payload_sha256": "29379c053807260ba4d530b10b7730e8f6a93de84c51e6ce832778eaca15a7d6",
+            "checked_at": "2026-12-09T19:19:08.720887+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531689+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -109,36 +108,35 @@
     {
       "retailer": "Kaufland",
       "kvi": "Cotlet porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
-        "offer": {
-          "name": "Cotlet de porc fără os  Cotlet de porc fără os bucată ideală pentru gătit",
-          "price": 16.99,
-          "unit": "kg",
-          "start": "2026-12-02",
-          "end": "2026-12-08",
-          "currency": "RON",
-          "offer_id": "20261202000000.00069311.RO.3400.0000061284",
-          "discount": 39,
-          "mechanic": "reducere catalog",
-          "conditions": "Kaufland România; verifica magazinul si stocul local"
-        },
-        "source_url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-        "payload_sha256": "d09c4c092745b0529cc0cf0246a541d9c572ee6e5c3e4233d8da5981ab15a1c4",
-        "checked_at": "2026-12-08T17:02:08.531689+00:00"
+        "source_captures": [
+          {
+            "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "status": 200,
+            "payload_sha256": "b47ae6771e7fa97b6c44309cba5f751a2cf079897e8d1e2aa387e01194c9d1c5",
+            "checked_at": "2026-12-09T19:19:08.720887+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
+            "status": 200,
+            "payload_sha256": "29379c053807260ba4d530b10b7730e8f6a93de84c51e6ce832778eaca15a7d6",
+            "checked_at": "2026-12-09T19:19:08.720887+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
+            "status": 403,
+            "error": "HTTP_403"
+          }
+        ],
+        "rejected": []
       },
-      "conditions": "Kaufland România; verifica magazinul si stocul local",
-      "price_lei_kg": 16.99,
-      "validity": "02.12.2026–08.12.2026",
-      "exact_product": "Cotlet de porc fără os  Cotlet de porc fără os bucată ideală pentru gătit",
-      "discount": 39,
-      "mechanic": "reducere catalog",
-      "price_standard_lei_kg": 16.99
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Kaufland",
@@ -148,26 +146,25 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
             "status": 200,
-            "payload_sha256": "d09c4c092745b0529cc0cf0246a541d9c572ee6e5c3e4233d8da5981ab15a1c4",
-            "checked_at": "2026-12-08T17:02:08.531689+00:00"
+            "payload_sha256": "b47ae6771e7fa97b6c44309cba5f751a2cf079897e8d1e2aa387e01194c9d1c5",
+            "checked_at": "2026-12-09T19:19:08.720887+00:00"
           },
           {
             "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
             "status": 200,
-            "payload_sha256": "f46dc6596f1d0e20847282ae02f92b8ff93e5e35dd7e93e80c24f63fc46036c3",
-            "checked_at": "2026-12-08T17:02:08.531689+00:00"
+            "payload_sha256": "29379c053807260ba4d530b10b7730e8f6a93de84c51e6ce832778eaca15a7d6",
+            "checked_at": "2026-12-09T19:19:08.720887+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531689+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -182,7 +179,7 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "offer": {
           "name": "Puiul de odinioară Piept de pui, dezosat\nhrănit cu porumb Piept de pui, dezosat Puiul de odinioară\nhrănit cu porumb",
@@ -197,8 +194,8 @@
           "conditions": "Kaufland România; verifica magazinul si stocul local"
         },
         "source_url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-        "payload_sha256": "d09c4c092745b0529cc0cf0246a541d9c572ee6e5c3e4233d8da5981ab15a1c4",
-        "checked_at": "2026-12-08T17:02:08.531689+00:00"
+        "payload_sha256": "b47ae6771e7fa97b6c44309cba5f751a2cf079897e8d1e2aa387e01194c9d1c5",
+        "checked_at": "2026-12-09T19:19:08.720887+00:00"
       },
       "conditions": "Kaufland România; verifica magazinul si stocul local",
       "price_lei_kg": 27.9,
@@ -216,29 +213,34 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
             "status": 200,
-            "payload_sha256": "77eaaeb9636bc3a0a5275f5c515a5bbe76081f29921de62e78c487feeeb98fef",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "payload_sha256": "6a39e0242946fe6f5ea0cc9e8e597ce5069be0ee6807197a9d12dda1e905ba2d",
+            "checked_at": "2026-12-09T19:19:08.720815+00:00"
           },
           {
             "url": "https://www.kimbino.ro/lidl/catalog-nou/",
             "status": 200,
-            "payload_sha256": "682a8557a9356057e6a65f11e414d4f08d31f0da266fde10ba4057282cbe01cf",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "payload_sha256": "22604bc36e9304237f3da0a59205a6122217aa1e45cc544258c1de10c8d1becf",
+            "checked_at": "2026-12-09T19:19:08.720815+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
-        "rejected": []
+        "rejected": [
+          {
+            "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "product": "Piept de pui dezosat ",
+            "reason": "Offer validity does not overlap target ISO week"
+          }
+        ]
       },
       "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
@@ -250,29 +252,34 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
             "status": 200,
-            "payload_sha256": "77eaaeb9636bc3a0a5275f5c515a5bbe76081f29921de62e78c487feeeb98fef",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "payload_sha256": "6a39e0242946fe6f5ea0cc9e8e597ce5069be0ee6807197a9d12dda1e905ba2d",
+            "checked_at": "2026-12-09T19:19:08.720815+00:00"
           },
           {
             "url": "https://www.kimbino.ro/lidl/catalog-nou/",
             "status": 200,
-            "payload_sha256": "682a8557a9356057e6a65f11e414d4f08d31f0da266fde10ba4057282cbe01cf",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "payload_sha256": "22604bc36e9304237f3da0a59205a6122217aa1e45cc544258c1de10c8d1becf",
+            "checked_at": "2026-12-09T19:19:08.720815+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
-        "rejected": []
+        "rejected": [
+          {
+            "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "product": "Piept de pui dezosat ",
+            "reason": "Offer validity does not overlap target ISO week"
+          }
+        ]
       },
       "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
@@ -284,29 +291,34 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
             "status": 200,
-            "payload_sha256": "77eaaeb9636bc3a0a5275f5c515a5bbe76081f29921de62e78c487feeeb98fef",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "payload_sha256": "6a39e0242946fe6f5ea0cc9e8e597ce5069be0ee6807197a9d12dda1e905ba2d",
+            "checked_at": "2026-12-09T19:19:08.720815+00:00"
           },
           {
             "url": "https://www.kimbino.ro/lidl/catalog-nou/",
             "status": 200,
-            "payload_sha256": "682a8557a9356057e6a65f11e414d4f08d31f0da266fde10ba4057282cbe01cf",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "payload_sha256": "22604bc36e9304237f3da0a59205a6122217aa1e45cc544258c1de10c8d1becf",
+            "checked_at": "2026-12-09T19:19:08.720815+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
-        "rejected": []
+        "rejected": [
+          {
+            "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "product": "Piept de pui dezosat ",
+            "reason": "Offer validity does not overlap target ISO week"
+          }
+        ]
       },
       "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
@@ -318,29 +330,34 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
             "status": 200,
-            "payload_sha256": "77eaaeb9636bc3a0a5275f5c515a5bbe76081f29921de62e78c487feeeb98fef",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "payload_sha256": "6a39e0242946fe6f5ea0cc9e8e597ce5069be0ee6807197a9d12dda1e905ba2d",
+            "checked_at": "2026-12-09T19:19:08.720815+00:00"
           },
           {
             "url": "https://www.kimbino.ro/lidl/catalog-nou/",
             "status": 200,
-            "payload_sha256": "682a8557a9356057e6a65f11e414d4f08d31f0da266fde10ba4057282cbe01cf",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "payload_sha256": "22604bc36e9304237f3da0a59205a6122217aa1e45cc544258c1de10c8d1becf",
+            "checked_at": "2026-12-09T19:19:08.720815+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531639+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
-        "rejected": []
+        "rejected": [
+          {
+            "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "product": "Piept de pui dezosat ",
+            "reason": "Offer validity does not overlap target ISO week"
+          }
+        ]
       },
       "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
@@ -352,7 +369,7 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.lidl.ro/p/piept-de-pui-dezosat-fara-piele/p11595625",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "offer": {
           "name": "- Piept de pui dezosat, fără piele <ul><li>hrănit cu porumb</li></ul>",
@@ -373,8 +390,8 @@
           ]
         },
         "source_url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
-        "payload_sha256": "77eaaeb9636bc3a0a5275f5c515a5bbe76081f29921de62e78c487feeeb98fef",
-        "checked_at": "2026-12-08T17:02:08.531639+00:00"
+        "payload_sha256": "6a39e0242946fe6f5ea0cc9e8e597ce5069be0ee6807197a9d12dda1e905ba2d",
+        "checked_at": "2026-12-09T19:19:08.720815+00:00"
       },
       "conditions": "pret cu card Lidl Plus; regiune sursa 1",
       "price_lei_kg": 27.9,
@@ -394,33 +411,30 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-      "source_date": "2026-12-08",
+      "source": "https://www.kimbino.ro/penny/catalog-nou/",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-            "status": 200,
-            "payload_sha256": "86028737570cef6810c4833653d8f46b53aa6d6a0f177ef1cfba0f387f807351",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           },
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
-            "status": 200,
-            "payload_sha256": "9ab95656a5cf895fed2e6e77a9dbd4ffb585bd1567d38697547b67dcc45257a3",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           },
           {
             "url": "https://www.kimbino.ro/penny/catalog-nou/",
             "status": 200,
-            "payload_sha256": "45300270573b34f476d84c50a74ee59f4c279e0e6f84eecb1c73030aba473b4d",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "payload_sha256": "f6816a5f3154ace8f0df8d3bb436361b502b7839cb7b514713ccf1a91509a77a",
+            "checked_at": "2026-12-09T19:19:08.720925+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -434,33 +448,30 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-      "source_date": "2026-12-08",
+      "source": "https://www.kimbino.ro/penny/catalog-nou/",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-            "status": 200,
-            "payload_sha256": "86028737570cef6810c4833653d8f46b53aa6d6a0f177ef1cfba0f387f807351",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           },
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
-            "status": 200,
-            "payload_sha256": "9ab95656a5cf895fed2e6e77a9dbd4ffb585bd1567d38697547b67dcc45257a3",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           },
           {
             "url": "https://www.kimbino.ro/penny/catalog-nou/",
             "status": 200,
-            "payload_sha256": "45300270573b34f476d84c50a74ee59f4c279e0e6f84eecb1c73030aba473b4d",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "payload_sha256": "f6816a5f3154ace8f0df8d3bb436361b502b7839cb7b514713ccf1a91509a77a",
+            "checked_at": "2026-12-09T19:19:08.720925+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -474,33 +485,30 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-      "source_date": "2026-12-08",
+      "source": "https://www.kimbino.ro/penny/catalog-nou/",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-            "status": 200,
-            "payload_sha256": "86028737570cef6810c4833653d8f46b53aa6d6a0f177ef1cfba0f387f807351",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           },
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
-            "status": 200,
-            "payload_sha256": "9ab95656a5cf895fed2e6e77a9dbd4ffb585bd1567d38697547b67dcc45257a3",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           },
           {
             "url": "https://www.kimbino.ro/penny/catalog-nou/",
             "status": 200,
-            "payload_sha256": "45300270573b34f476d84c50a74ee59f4c279e0e6f84eecb1c73030aba473b4d",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "payload_sha256": "f6816a5f3154ace8f0df8d3bb436361b502b7839cb7b514713ccf1a91509a77a",
+            "checked_at": "2026-12-09T19:19:08.720925+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -514,33 +522,30 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-      "source_date": "2026-12-08",
+      "source": "https://www.kimbino.ro/penny/catalog-nou/",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-            "status": 200,
-            "payload_sha256": "86028737570cef6810c4833653d8f46b53aa6d6a0f177ef1cfba0f387f807351",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           },
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
-            "status": 200,
-            "payload_sha256": "9ab95656a5cf895fed2e6e77a9dbd4ffb585bd1567d38697547b67dcc45257a3",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           },
           {
             "url": "https://www.kimbino.ro/penny/catalog-nou/",
             "status": 200,
-            "payload_sha256": "45300270573b34f476d84c50a74ee59f4c279e0e6f84eecb1c73030aba473b4d",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "payload_sha256": "f6816a5f3154ace8f0df8d3bb436361b502b7839cb7b514713ccf1a91509a77a",
+            "checked_at": "2026-12-09T19:19:08.720925+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -554,33 +559,30 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-      "source_date": "2026-12-08",
+      "source": "https://www.kimbino.ro/penny/catalog-nou/",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-            "status": 200,
-            "payload_sha256": "86028737570cef6810c4833653d8f46b53aa6d6a0f177ef1cfba0f387f807351",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           },
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
-            "status": 200,
-            "payload_sha256": "9ab95656a5cf895fed2e6e77a9dbd4ffb585bd1567d38697547b67dcc45257a3",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           },
           {
             "url": "https://www.kimbino.ro/penny/catalog-nou/",
             "status": 200,
-            "payload_sha256": "45300270573b34f476d84c50a74ee59f4c279e0e6f84eecb1c73030aba473b4d",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "payload_sha256": "f6816a5f3154ace8f0df8d3bb436361b502b7839cb7b514713ccf1a91509a77a",
+            "checked_at": "2026-12-09T19:19:08.720925+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531742+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -595,26 +597,25 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://carrefour.ro/campanii/oferte-saptamanale",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://carrefour.ro/campanii/oferte-saptamanale",
             "status": 200,
-            "payload_sha256": "706ddeb9a1c6bc62b50f83828e5626bb7841ad57cf1ffcd0d066c47a251c7414",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "payload_sha256": "46012e9029f69d7ec01c0aa8c08f25fd7f236a2bc1487dcffd949cbf4437c6c8",
+            "checked_at": "2026-12-09T19:19:08.720965+00:00"
           },
           {
             "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
             "status": 200,
-            "payload_sha256": "644141e32ba1aa61d837a437a701abbaa268f5ee125d43c8e357f70b2fe97ed0",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "payload_sha256": "ac448c7f39f08b10deb068993d808da1d05dcf5128ee1bec371f206884816ad7",
+            "checked_at": "2026-12-09T19:19:08.720965+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -629,26 +630,25 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://carrefour.ro/campanii/oferte-saptamanale",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://carrefour.ro/campanii/oferte-saptamanale",
             "status": 200,
-            "payload_sha256": "706ddeb9a1c6bc62b50f83828e5626bb7841ad57cf1ffcd0d066c47a251c7414",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "payload_sha256": "46012e9029f69d7ec01c0aa8c08f25fd7f236a2bc1487dcffd949cbf4437c6c8",
+            "checked_at": "2026-12-09T19:19:08.720965+00:00"
           },
           {
             "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
             "status": 200,
-            "payload_sha256": "644141e32ba1aa61d837a437a701abbaa268f5ee125d43c8e357f70b2fe97ed0",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "payload_sha256": "ac448c7f39f08b10deb068993d808da1d05dcf5128ee1bec371f206884816ad7",
+            "checked_at": "2026-12-09T19:19:08.720965+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -663,26 +663,25 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://carrefour.ro/campanii/oferte-saptamanale",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://carrefour.ro/campanii/oferte-saptamanale",
             "status": 200,
-            "payload_sha256": "706ddeb9a1c6bc62b50f83828e5626bb7841ad57cf1ffcd0d066c47a251c7414",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "payload_sha256": "46012e9029f69d7ec01c0aa8c08f25fd7f236a2bc1487dcffd949cbf4437c6c8",
+            "checked_at": "2026-12-09T19:19:08.720965+00:00"
           },
           {
             "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
             "status": 200,
-            "payload_sha256": "644141e32ba1aa61d837a437a701abbaa268f5ee125d43c8e357f70b2fe97ed0",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "payload_sha256": "ac448c7f39f08b10deb068993d808da1d05dcf5128ee1bec371f206884816ad7",
+            "checked_at": "2026-12-09T19:19:08.720965+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -697,26 +696,25 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://carrefour.ro/campanii/oferte-saptamanale",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://carrefour.ro/campanii/oferte-saptamanale",
             "status": 200,
-            "payload_sha256": "706ddeb9a1c6bc62b50f83828e5626bb7841ad57cf1ffcd0d066c47a251c7414",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "payload_sha256": "46012e9029f69d7ec01c0aa8c08f25fd7f236a2bc1487dcffd949cbf4437c6c8",
+            "checked_at": "2026-12-09T19:19:08.720965+00:00"
           },
           {
             "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
             "status": 200,
-            "payload_sha256": "644141e32ba1aa61d837a437a701abbaa268f5ee125d43c8e357f70b2fe97ed0",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "payload_sha256": "ac448c7f39f08b10deb068993d808da1d05dcf5128ee1bec371f206884816ad7",
+            "checked_at": "2026-12-09T19:19:08.720965+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -731,26 +729,25 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://carrefour.ro/campanii/oferte-saptamanale",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://carrefour.ro/campanii/oferte-saptamanale",
             "status": 200,
-            "payload_sha256": "706ddeb9a1c6bc62b50f83828e5626bb7841ad57cf1ffcd0d066c47a251c7414",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "payload_sha256": "46012e9029f69d7ec01c0aa8c08f25fd7f236a2bc1487dcffd949cbf4437c6c8",
+            "checked_at": "2026-12-09T19:19:08.720965+00:00"
           },
           {
             "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
             "status": 200,
-            "payload_sha256": "644141e32ba1aa61d837a437a701abbaa268f5ee125d43c8e357f70b2fe97ed0",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "payload_sha256": "ac448c7f39f08b10deb068993d808da1d05dcf5128ee1bec371f206884816ad7",
+            "checked_at": "2026-12-09T19:19:08.720965+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.531784+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": []
@@ -765,32 +762,31 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
             "status": 200,
-            "payload_sha256": "117555870efce76f68edfe19495338b1149d20c5bd4b5542fc3f81048fdfa470",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "4967514a6c4659b136c1052fa097b15445c21a47bb2ade2c82b9f471a428081d",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "status": 200,
-            "payload_sha256": "746ca1b2f3523fc301f040ba78bd65181ee8193a84cbb87d4066137d615252da",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "502be99d876086eb6b09a22bcb256795ded0ff1f52677750fbf85ecf94676e10",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.kimbino.ro/auchan/catalog-nou/",
             "status": 200,
-            "payload_sha256": "61eaa41f76ea9537b010a943a29b730ef73789e1bc6c11a17d88790a538881a7",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "18339c8f3826835e1ee76418757f0390b6d7d05c294ecaadaf81656fa532b8b7",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": [
@@ -857,6 +853,11 @@
           {
             "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Puiul de Craiesti Zero Antibiotice, +/-1 kg",
             "reason": "Missing or invalid source validity date"
           },
           {
@@ -881,32 +882,31 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
             "status": 200,
-            "payload_sha256": "117555870efce76f68edfe19495338b1149d20c5bd4b5542fc3f81048fdfa470",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "4967514a6c4659b136c1052fa097b15445c21a47bb2ade2c82b9f471a428081d",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "status": 200,
-            "payload_sha256": "746ca1b2f3523fc301f040ba78bd65181ee8193a84cbb87d4066137d615252da",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "502be99d876086eb6b09a22bcb256795ded0ff1f52677750fbf85ecf94676e10",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.kimbino.ro/auchan/catalog-nou/",
             "status": 200,
-            "payload_sha256": "61eaa41f76ea9537b010a943a29b730ef73789e1bc6c11a17d88790a538881a7",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "18339c8f3826835e1ee76418757f0390b6d7d05c294ecaadaf81656fa532b8b7",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": [
@@ -973,6 +973,11 @@
           {
             "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Puiul de Craiesti Zero Antibiotice, +/-1 kg",
             "reason": "Missing or invalid source validity date"
           },
           {
@@ -997,32 +1002,31 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
             "status": 200,
-            "payload_sha256": "117555870efce76f68edfe19495338b1149d20c5bd4b5542fc3f81048fdfa470",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "4967514a6c4659b136c1052fa097b15445c21a47bb2ade2c82b9f471a428081d",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "status": 200,
-            "payload_sha256": "746ca1b2f3523fc301f040ba78bd65181ee8193a84cbb87d4066137d615252da",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "502be99d876086eb6b09a22bcb256795ded0ff1f52677750fbf85ecf94676e10",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.kimbino.ro/auchan/catalog-nou/",
             "status": 200,
-            "payload_sha256": "61eaa41f76ea9537b010a943a29b730ef73789e1bc6c11a17d88790a538881a7",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "18339c8f3826835e1ee76418757f0390b6d7d05c294ecaadaf81656fa532b8b7",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": [
@@ -1089,6 +1093,11 @@
           {
             "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Puiul de Craiesti Zero Antibiotice, +/-1 kg",
             "reason": "Missing or invalid source validity date"
           },
           {
@@ -1113,32 +1122,31 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
             "status": 200,
-            "payload_sha256": "117555870efce76f68edfe19495338b1149d20c5bd4b5542fc3f81048fdfa470",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "4967514a6c4659b136c1052fa097b15445c21a47bb2ade2c82b9f471a428081d",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "status": 200,
-            "payload_sha256": "746ca1b2f3523fc301f040ba78bd65181ee8193a84cbb87d4066137d615252da",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "502be99d876086eb6b09a22bcb256795ded0ff1f52677750fbf85ecf94676e10",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.kimbino.ro/auchan/catalog-nou/",
             "status": 200,
-            "payload_sha256": "61eaa41f76ea9537b010a943a29b730ef73789e1bc6c11a17d88790a538881a7",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "18339c8f3826835e1ee76418757f0390b6d7d05c294ecaadaf81656fa532b8b7",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": [
@@ -1205,6 +1213,11 @@
           {
             "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Puiul de Craiesti Zero Antibiotice, +/-1 kg",
             "reason": "Missing or invalid source validity date"
           },
           {
@@ -1229,32 +1242,31 @@
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
       "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
-      "source_date": "2026-12-08",
+      "source_date": "2026-12-09",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
             "status": 200,
-            "payload_sha256": "117555870efce76f68edfe19495338b1149d20c5bd4b5542fc3f81048fdfa470",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "4967514a6c4659b136c1052fa097b15445c21a47bb2ade2c82b9f471a428081d",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "status": 200,
-            "payload_sha256": "746ca1b2f3523fc301f040ba78bd65181ee8193a84cbb87d4066137d615252da",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "502be99d876086eb6b09a22bcb256795ded0ff1f52677750fbf85ecf94676e10",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.kimbino.ro/auchan/catalog-nou/",
             "status": 200,
-            "payload_sha256": "61eaa41f76ea9537b010a943a29b730ef73789e1bc6c11a17d88790a538881a7",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "payload_sha256": "18339c8f3826835e1ee76418757f0390b6d7d05c294ecaadaf81656fa532b8b7",
+            "checked_at": "2026-12-09T19:19:08.721013+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
-            "status": 200,
-            "payload_sha256": "dc82a46ba0e9a6535b3f429c62539f79165eb7ce7fef26d3a1b78d298fdf96ea",
-            "checked_at": "2026-12-08T17:02:08.532202+00:00"
+            "status": 403,
+            "error": "HTTP_403"
           }
         ],
         "rejected": [
@@ -1321,6 +1333,11 @@
           {
             "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Puiul de Craiesti Zero Antibiotice, +/-1 kg",
             "reason": "Missing or invalid source validity date"
           },
           {

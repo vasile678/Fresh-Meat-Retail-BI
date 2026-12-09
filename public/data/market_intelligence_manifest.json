@@ -1,16 +1,16 @@
 {
   "schema_version": "2.0-market-intelligence-manifest",
   "platform_policy": "ALWAYS_SHOW_LATEST_VERIFIED_MARKET_INTELLIGENCE",
-  "generated_at_utc": "2026-12-09T19:04:55.994715+02:00",
+  "generated_at_utc": "2026-12-09T21:19:13.358543+02:00",
   "execution_timezone": "Europe/Bucharest",
   "modules": {
     "promo_weekly": {
       "module_id": "promo_weekly",
       "title": "Promo Weekly",
       "schedule": "Luni, 09:00 Europe/Bucharest",
-      "last_verified_update": "08.12.2026 19:02:17",
-      "last_check_bucharest": "08.12.2026 19:02:17",
-      "last_data_update_bucharest": "08.12.2026 19:02:17",
+      "last_verified_update": "09.12.2026 21:19:13",
+      "last_check_bucharest": "09.12.2026 21:19:13",
+      "last_data_update_bucharest": "09.12.2026 21:19:13",
       "refresh_status": "NOUTATI_CONFIRMATE",
       "refresh_status_label": "Noutăți Confirmate",
       "updated_date": "08.12.2026",
@@ -21,14 +21,14 @@
       "status": "RELEASE_PASS",
       "data_file": "/data/bi_dashboard_export.json",
       "active_release_file": "/data/active_release.json",
-      "dataset_sha256": "7b712fe066905f67741c9640bd3823bf9c71d42ad65e402e2ef9bf261a5eecb4",
+      "dataset_sha256": "234f5018df796c6174cc7cdd43c660a0e7cb600180649d03b1fb267f330174cc",
       "verified_cells_count": 25,
       "verified_retailers_count": 5,
       "classification_counts": {
-        "confirmat_primar": 4,
+        "confirmat_primar": 3,
         "confirmat_secundar": 0,
         "neconfirmat": 0,
-        "indisponibil": 21
+        "indisponibil": 22
       },
       "is_fallback_engaged": false
     },
@@ -65,7 +65,7 @@
       "period": "02.12.2026 – 09.12.2026 (Ultimele 7 zile)",
       "status": "ACTIVE_MONITORED",
       "data_file": "/data/retail_media_export.json",
-      "dataset_sha256": "10be1f91fb6bf946647d7f6226d78f67e4c4268767ca86febe35ef037be2666d",
+      "dataset_sha256": "25d627f969b3b0f36cf2833f079a524689f9b2974dd3c40d0f7e3c8f8d75a27c",
       "verified_publications_count": 14,
       "verified_articles_count": 55
     },
