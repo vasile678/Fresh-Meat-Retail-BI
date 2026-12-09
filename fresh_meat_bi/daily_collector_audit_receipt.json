@@ -1,13 +1,13 @@
 {
-  "execution_date": "08.12.2026",
-  "start_time_bucharest": "2026-12-08 18:10:15",
-  "end_time_bucharest": "2026-12-08 18:10:26",
-  "start_time_iso": "2026-12-08T18:10:15.953091+02:00",
-  "end_time_iso": "2026-12-08T18:10:26.316264+02:00",
-  "duration_seconds": 10.36,
+  "execution_date": "09.12.2026",
+  "start_time_bucharest": "2026-12-09 19:04:41",
+  "end_time_bucharest": "2026-12-09 19:04:53",
+  "start_time_iso": "2026-12-09T19:04:41.314757+02:00",
+  "end_time_iso": "2026-12-09T19:04:53.528068+02:00",
+  "duration_seconds": 12.21,
   "total_publications": 14,
-  "total_new_articles_accepted": 13,
-  "total_verified_articles": 47,
+  "total_new_articles_accepted": 15,
+  "total_verified_articles": 55,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -41,37 +41,11 @@
       "website": "https://www.trendshrb.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 5,
-      "new_accepted": [
-        {
-          "title": "Fabrica de Lapte Brașov va prelua operațiunile FrieslandCampina din România",
-          "published_at": "08.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/fabrica-de-lapte-brasov-va-prelua-operatiunile-frieslandcampina-din-romania/"
-        },
-        {
-          "title": "Paul Copăceanu va reprezenta România în finala internațională Lavazza Barista Challenge 2026",
-          "published_at": "08.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/paul-copaceanu-va-reprezenta-romania-in-finala-internationala-lavazza-barista-challenge-2026/"
-        },
-        {
-          "title": "KFC lansează cea mai amplă colaborare globală, cu Marvel Studios. Meniul Doomified va fi în peste 100 de țări",
-          "published_at": "08.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/kfc-lanseaza-cea-mai-ampla-colaborare-globala-cu-marvel-studios-meniul-doomified-va-fi-in-peste-100-de-tari/"
-        },
-        {
-          "title": "Ediția limitată Chivas Regal 16 Year Old Charles Leclerc, lansată oficial pe piața locală",
-          "published_at": "08.12.2026",
-          "url": "https://www.trendshrb.ro/nou-in-horeca/editia-limitata-chivas-regal-16-year-old-charles-leclerc-lansata-oficial-pe-piata-locala/"
-        },
-        {
-          "title": "Jamoneria by Alioli „intră” în supermarketul online Sezamo cu peste 50 de produse",
-          "published_at": "08.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/jamoneria-by-alioli-intra-in-supermarketul-online-sezamo-cu-peste-50-de-produse/"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 10,
+      "final_top3_count": 9,
       "latest_published_at": "08.12.2026"
     },
     {
@@ -80,28 +54,18 @@
       "website": "https://modernbuyer.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 3,
+      "new_articles_count": 1,
       "new_accepted": [
         {
-          "title": "FrieslandCampina a găsit un nou cumpărător pentru Napolact: Hellenic Dairies, producătorul Olympus",
-          "published_at": "08.12.2026",
-          "url": "https://modernbuyer.ro/frieslandcampina-a-gasit-un-nou-cumparator-pentru-napolact-hellenic-dairies-producatorul-olympus/"
-        },
-        {
-          "title": "Maspex România a atras finanțări nerambursabile de 2,7 mil. euro în ultimii 4 ani",
-          "published_at": "08.12.2026",
-          "url": "https://modernbuyer.ro/maspex-romania-a-atras-finantari-nerambursabile-de-27-mil-euro-in-ultimii-4-ani/"
-        },
-        {
-          "title": "Senic Gross & Market pune orașul Botoșani pe harta magazinelor sale",
-          "published_at": "08.12.2026",
-          "url": "https://modernbuyer.ro/senic-gross-market-pune-orasul-botosani-pe-harta-magazinelor-sale/"
+          "title": "Modern Buyer lansează prima analiză dedicată operatorilor Cash & Carry din România",
+          "published_at": "09.12.2026",
+          "url": "https://modernbuyer.ro/modern-buyer-lanseaza-prima-analiza-dedicata-operatorilor-cash-carry-din-romania/"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 8,
-      "latest_published_at": "08.12.2026"
+      "latest_published_at": "09.12.2026"
     },
     {
       "pub_id": "retailfmcg",
@@ -109,23 +73,43 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 2,
+      "new_articles_count": 6,
       "new_accepted": [
         {
-          "title": "Producătorul lactatelor Olympus semnează un acord pentru preluarea Napolact și a operațiunilor FrieslandCampina din România",
-          "published_at": "08.12.2026",
-          "url": "https://www.retail-fmcg.ro/fmcg/olympus-preluare-napolact-frieslandcampina.html"
+          "title": "Daniel Costache, director Achiziții Food, și Monica Șerban, director Achiziții Non-Food la PENNY România: De la furnizor la partener strategic de marcă proprie",
+          "published_at": "09.12.2026",
+          "url": "https://www.retail-fmcg.ro/retail/penny-romania-de-la-furnizor-la-partener-strategic-de-marca-proprie.html"
         },
         {
-          "title": "Ferrero România celebrează sărbătorile alături de brandurile sale emblematice",
-          "published_at": "08.12.2026",
-          "url": "https://www.retail-fmcg.ro/fmcg/ferrero-romania-celebreaza-sarbatori-branduri.html"
+          "title": "Popeyes inaugurează primul său restaurant din județul Ilfov în Jilava, la Sud Retail Park, cu format Drive Thru",
+          "published_at": "09.12.2026",
+          "url": "https://www.retail-fmcg.ro/food-service/popeyes-restaurant-jilava-sud-retail-park.html"
+        },
+        {
+          "title": "Oana Barna, Director Managementul Calității PENNY România: „Parteneriatul pentru calitate înseamnă responsabilitate pentru fiecare lot livrat”",
+          "published_at": "09.12.2026",
+          "url": "https://www.retail-fmcg.ro/retail/oana-barna-penny-romania-parteneriatul-pentru-calitate.html"
+        },
+        {
+          "title": "Lidl România redeschide pe 10 decembrie magazinul din Onești",
+          "published_at": "09.12.2026",
+          "url": "https://www.retail-fmcg.ro/retail/lidl-romania-magazin-onesti.html"
+        },
+        {
+          "title": "PENNY inaugurează un nou magazin în Drobeta-Turnu Severin și ajunge la 487 de unități la nivel național",
+          "published_at": "09.12.2026",
+          "url": "https://www.retail-fmcg.ro/retail/penny-magazin-drobeta-turnu-severin-487.html"
+        },
+        {
+          "title": "One United Properties preia controlul MK Discount, dezvoltator de spații comerciale pentru retaileri",
+          "published_at": "09.12.2026",
+          "url": "https://www.retail-fmcg.ro/retail/one-united-properties-preia-controlul-mk-discount.html"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 11,
-      "latest_published_at": "08.12.2026"
+      "final_top3_count": 12,
+      "latest_published_at": "09.12.2026"
     },
     {
       "pub_id": "meatmilk",
@@ -136,20 +120,20 @@
       "new_articles_count": 2,
       "new_accepted": [
         {
-          "title": "Înainte de tranșare și ambalare: roboții preiau o etapă mai puțin vizibilă din procesarea cărnii",
-          "published_at": "08.12.2026",
-          "url": "https://www.meat-milk.ro/article/inainte-de-transare-si-ambalare-robotii-preiau-o-etapa-mai-putin-vizibila-din-procesarea-carnii-th3dGm6G"
+          "title": "De la lapte crud la ingrediente: DN AGRAR începe livrările comerciale de la Straja",
+          "published_at": "09.12.2026",
+          "url": "https://www.meat-milk.ro/article/de-la-lapte-crud-la-ingrediente-dn-agrar-incepe-livrarile-comerciale-de-la-straja-XsNgU95Y"
         },
         {
-          "title": "Costuri mai mici în ferme: ce arată evaluările europene despre consiliere și inovare",
-          "published_at": "08.12.2026",
-          "url": "https://www.meat-milk.ro/article/costuri-mai-mici-in-ferme-ce-arata-evaluarile-europene-despre-consiliere-si-inovare-gm47ek00"
+          "title": "Iaurt și brânzeturi moi în carton: ce schimbă noul format Tetra Reva",
+          "published_at": "09.12.2026",
+          "url": "https://www.meat-milk.ro/article/iaurt-si-branzeturi-moi-in-carton-ce-schimba-noul-format-tetra-reva-zpinDq6P"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 7,
-      "latest_published_at": "08.12.2026"
+      "final_top3_count": 9,
+      "latest_published_at": "09.12.2026"
     },
     {
       "pub_id": "retailro",
@@ -235,18 +219,28 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 1,
+      "new_articles_count": 3,
       "new_accepted": [
         {
-          "title": "Castilla y León reduce en torno a un 30 % los coeficientes de producción de purines en porcino",
-          "published_at": "08.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73004/kw/Castilla+y+Le%C3%B3n+reduce+en+torno+a+un+30+%25+los+coeficientes+de+producci%C3%B3n+de+purines+en+porcino"
+          "title": "La CE prevé menos vacuno, porcino y ovino y más carne de ave de cara a 2035 La Comisión Europea prevé que la producción de carne de vacuno, porcino y ovino y caprino de la UE siga cayendo hasta 2035. Solo... Más información",
+          "published_at": "09.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73007/kw/La+CE+prev%C3%A9+menos+vacuno%2C+porcino+y+ovino+y+m%C3%A1s+carne+de+ave+de+cara+a%26nbsp%3B2035"
+        },
+        {
+          "title": "CharcutExpo 2027 dibujará el futuro de una charcutería más innovadora, rentable y competitiva",
+          "published_at": "09.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73020/kw/CharcutExpo+2027+dibujar%C3%A1+el+futuro+de+una+charcuter%C3%ADa+m%C3%A1s+innovadora%2C+rentable+y+competitiva"
+        },
+        {
+          "title": "El 90 % de los consumidores ha incorporado nuevos productos a su compra recientemente",
+          "published_at": "09.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73010/kw/El+90+%25+de+los+consumidores+ha+incorporado+nuevos+productos+a+su+compra+recientemente"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 7,
-      "latest_published_at": "08.12.2026"
+      "final_top3_count": 10,
+      "latest_published_at": "09.12.2026"
     },
     {
       "pub_id": "frs",
@@ -254,12 +248,28 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "El Corte Inglés presenta su campaña de platos preparados para esta Navidad",
+          "published_at": "09.12.2026",
+          "url": "https://www.foodretail.es/retailers/el-corte-ingles-presenta-su-campana-de-platos-preparados-para-esta-navidad.html"
+        },
+        {
+          "title": "Pepco factura 4.558 millones en 2026, un 8,9% más",
+          "published_at": "09.12.2026",
+          "url": "https://www.foodretail.es/retailers/pepco-factura-4558-millones-en-2026-un-89-mas.html"
+        },
+        {
+          "title": "Grupo Upper renueva su supermercado Eurospar de la calle Trafalgar en Cartagena (Murcia)",
+          "published_at": "09.12.2026",
+          "url": "https://www.foodretail.es/retailers/grupo-upper-renueva-su-supermercado-eurospar-de-la-calle-trafalgar-en-cartagena-murcia.html"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 4,
-      "latest_published_at": "05.12.2026"
+      "final_top3_count": 7,
+      "latest_published_at": "09.12.2026"
     }
   ]
 }
