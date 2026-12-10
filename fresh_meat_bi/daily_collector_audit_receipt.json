@@ -1,13 +1,13 @@
 {
-  "execution_date": "09.12.2026",
-  "start_time_bucharest": "2026-12-09 19:04:41",
-  "end_time_bucharest": "2026-12-09 19:04:53",
-  "start_time_iso": "2026-12-09T19:04:41.314757+02:00",
-  "end_time_iso": "2026-12-09T19:04:53.528068+02:00",
-  "duration_seconds": 12.21,
+  "execution_date": "10.12.2026",
+  "start_time_bucharest": "2026-12-10 09:00:45",
+  "end_time_bucharest": "2026-12-10 09:00:53",
+  "start_time_iso": "2026-12-10T09:00:45.243307+02:00",
+  "end_time_iso": "2026-12-10T09:00:53.665636+02:00",
+  "duration_seconds": 8.42,
   "total_publications": 14,
-  "total_new_articles_accepted": 15,
-  "total_verified_articles": 55,
+  "total_new_articles_accepted": 4,
+  "total_verified_articles": 59,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -54,14 +54,8 @@
       "website": "https://modernbuyer.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 1,
-      "new_accepted": [
-        {
-          "title": "Modern Buyer lansează prima analiză dedicată operatorilor Cash & Carry din România",
-          "published_at": "09.12.2026",
-          "url": "https://modernbuyer.ro/modern-buyer-lanseaza-prima-analiza-dedicata-operatorilor-cash-carry-din-romania/"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 8,
@@ -73,39 +67,8 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 6,
-      "new_accepted": [
-        {
-          "title": "Daniel Costache, director Achiziții Food, și Monica Șerban, director Achiziții Non-Food la PENNY România: De la furnizor la partener strategic de marcă proprie",
-          "published_at": "09.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/penny-romania-de-la-furnizor-la-partener-strategic-de-marca-proprie.html"
-        },
-        {
-          "title": "Popeyes inaugurează primul său restaurant din județul Ilfov în Jilava, la Sud Retail Park, cu format Drive Thru",
-          "published_at": "09.12.2026",
-          "url": "https://www.retail-fmcg.ro/food-service/popeyes-restaurant-jilava-sud-retail-park.html"
-        },
-        {
-          "title": "Oana Barna, Director Managementul Calității PENNY România: „Parteneriatul pentru calitate înseamnă responsabilitate pentru fiecare lot livrat”",
-          "published_at": "09.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/oana-barna-penny-romania-parteneriatul-pentru-calitate.html"
-        },
-        {
-          "title": "Lidl România redeschide pe 10 decembrie magazinul din Onești",
-          "published_at": "09.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/lidl-romania-magazin-onesti.html"
-        },
-        {
-          "title": "PENNY inaugurează un nou magazin în Drobeta-Turnu Severin și ajunge la 487 de unități la nivel național",
-          "published_at": "09.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/penny-magazin-drobeta-turnu-severin-487.html"
-        },
-        {
-          "title": "One United Properties preia controlul MK Discount, dezvoltator de spații comerciale pentru retaileri",
-          "published_at": "09.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/one-united-properties-preia-controlul-mk-discount.html"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
@@ -120,20 +83,20 @@
       "new_articles_count": 2,
       "new_accepted": [
         {
-          "title": "De la lapte crud la ingrediente: DN AGRAR începe livrările comerciale de la Straja",
-          "published_at": "09.12.2026",
-          "url": "https://www.meat-milk.ro/article/de-la-lapte-crud-la-ingrediente-dn-agrar-incepe-livrarile-comerciale-de-la-straja-XsNgU95Y"
+          "title": "Gripa aviară crește în Europa: prevenția din ferme devine esențială pentru continuitatea producției",
+          "published_at": "10.12.2026",
+          "url": "https://www.meat-milk.ro/article/gripa-aviara-creste-in-europa-preventia-din-ferme-devine-esentiala-pentru-continuitatea-productiei-8AoPHDGy"
         },
         {
-          "title": "Iaurt și brânzeturi moi în carton: ce schimbă noul format Tetra Reva",
-          "published_at": "09.12.2026",
-          "url": "https://www.meat-milk.ro/article/iaurt-si-branzeturi-moi-in-carton-ce-schimba-noul-format-tetra-reva-zpinDq6P"
+          "title": "Ferme avicole fără cuști: Copa-Cogeca cere finanțare și termene adaptate investițiilor",
+          "published_at": "10.12.2026",
+          "url": "https://www.meat-milk.ro/article/ferme-avicole-fara-custi-copa-cogeca-cere-finantare-si-termene-adaptate-investitiilor-xpfdoPKJ"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 9,
-      "latest_published_at": "09.12.2026"
+      "final_top3_count": 11,
+      "latest_published_at": "10.12.2026"
     },
     {
       "pub_id": "retailro",
@@ -219,28 +182,23 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
+      "new_articles_count": 2,
       "new_accepted": [
         {
-          "title": "La CE prevé menos vacuno, porcino y ovino y más carne de ave de cara a 2035 La Comisión Europea prevé que la producción de carne de vacuno, porcino y ovino y caprino de la UE siga cayendo hasta 2035. Solo... Más información",
-          "published_at": "09.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73007/kw/La+CE+prev%C3%A9+menos+vacuno%2C+porcino+y+ovino+y+m%C3%A1s+carne+de+ave+de+cara+a%26nbsp%3B2035"
+          "title": "Celebrar la Navidad con Foie Gras español: qué comprar y cómo servirlo",
+          "published_at": "10.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73021/kw/Celebrar+la+Navidad+con+Foie+Gras+espa%C3%B1ol%3A+qu%C3%A9+comprar+y+c%C3%B3mo+servirlo"
         },
         {
-          "title": "CharcutExpo 2027 dibujará el futuro de una charcutería más innovadora, rentable y competitiva",
-          "published_at": "09.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73020/kw/CharcutExpo+2027+dibujar%C3%A1+el+futuro+de+una+charcuter%C3%ADa+m%C3%A1s+innovadora%2C+rentable+y+competitiva"
-        },
-        {
-          "title": "El 90 % de los consumidores ha incorporado nuevos productos a su compra recientemente",
-          "published_at": "09.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73010/kw/El+90+%25+de+los+consumidores+ha+incorporado+nuevos+productos+a+su+compra+recientemente"
+          "title": "La industria de alimentación y bebidas supera el medio millón de afiliados, reforzando la creación de empleo",
+          "published_at": "10.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73019/kw/La+industria+de+alimentaci%C3%B3n+y+bebidas+supera+el+medio+mill%C3%B3n+de+afiliados%2C%26nbsp%3Breforzando+la+creaci%C3%B3n+de+empleo%26nbsp%3B"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 10,
-      "latest_published_at": "09.12.2026"
+      "final_top3_count": 12,
+      "latest_published_at": "10.12.2026"
     },
     {
       "pub_id": "frs",
@@ -248,24 +206,8 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
-      "new_accepted": [
-        {
-          "title": "El Corte Inglés presenta su campaña de platos preparados para esta Navidad",
-          "published_at": "09.12.2026",
-          "url": "https://www.foodretail.es/retailers/el-corte-ingles-presenta-su-campana-de-platos-preparados-para-esta-navidad.html"
-        },
-        {
-          "title": "Pepco factura 4.558 millones en 2026, un 8,9% más",
-          "published_at": "09.12.2026",
-          "url": "https://www.foodretail.es/retailers/pepco-factura-4558-millones-en-2026-un-89-mas.html"
-        },
-        {
-          "title": "Grupo Upper renueva su supermercado Eurospar de la calle Trafalgar en Cartagena (Murcia)",
-          "published_at": "09.12.2026",
-          "url": "https://www.foodretail.es/retailers/grupo-upper-renueva-su-supermercado-eurospar-de-la-calle-trafalgar-en-cartagena-murcia.html"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 7,
