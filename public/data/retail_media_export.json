@@ -1839,31 +1839,31 @@
     }
   ],
   "competitive_intelligence": {
-    "release_id": "2026/WK50_234f5018",
+    "release_id": "2026/WK50_29941421",
     "promo_week": "WK50",
     "promo_year": 2026,
     "promo_period": "07–13 DEC 2026",
     "active_offers_only": true,
-    "synchronized_at_utc": "2026-12-10T07:00:55.514202+00:00",
+    "synchronized_at_utc": "2026-12-10T21:14:15.993219+00:00",
     "executive_summary": "WK50 2026 (07–13 DEC 2026): 3 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Spată porc f.o. 13,99 lei/kg; Kaufland: Piept pui dezosat 27,90 lei/kg; Lidl: Piept pui dezosat 27,90 lei/kg (card) / 33,50 lei/kg (std)",
     "top_signals": [
       {
         "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "type": "PRICE_LEADERSHIP",
         "signal": "Kaufland: Spată porc f.o. 13,99 lei/kg",
         "impact": "Minim intre ofertele verificate pentru acest KVI; reducere catalog"
       },
       {
         "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "type": "PRICE_LEADERSHIP",
         "signal": "Kaufland: Piept pui dezosat 27,90 lei/kg",
         "impact": "Minim intre ofertele verificate pentru acest KVI; reducere catalog"
       },
       {
         "source": "https://www.lidl.ro/p/piept-de-pui-dezosat-fara-piele/p11595625",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "type": "PRICE_LEADERSHIP",
         "signal": "Lidl: Piept pui dezosat 27,90 lei/kg (card) / 33,50 lei/kg (std)",
         "impact": "Minim intre ofertele verificate pentru acest KVI; pret cu card Lidl Plus"
@@ -1937,7 +1937,7 @@
         "business_implication": "Comparati preturile numai pentru produse si conditii echivalente.",
         "tactical_opportunity": "Verificati disponibilitatea si marja inainte de o reactie de pret.",
         "recommended_action": "Folositi ofertele verificate; pastrati N/V pentru restul.",
-        "source_and_date": "Promo Weekly WK50/2026 · 2026/WK50_234f5018"
+        "source_and_date": "Promo Weekly WK50/2026 · 2026/WK50_29941421"
       }
     ]
   },
