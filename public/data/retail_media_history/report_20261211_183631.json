@@ -1,0 +1,1898 @@
+{
+  "schema_version": "2.0-daily-7retailers-6pillars",
+  "status": "ACTIVE_MONITORED",
+  "update_state": "VERIFIED_FRESH_UPDATE",
+  "update_state_label": "Actualizare Verificată (+21 noutăți)",
+  "updated": "11.12.2026, 18:36",
+  "updated_date": "11.12.2026",
+  "updated_time": "18:36",
+  "last_collection_bucharest": "11.12.2026 18:36",
+  "last_collection_iso": "2026-12-11T18:36:31.381127+02:00",
+  "last_successful_check": "11.12.2026 18:36",
+  "period_analyzed": "04.12.2026 – 11.12.2026 (Ultimele 7 zile)",
+  "execution_timezone": "Europe/Bucharest",
+  "new_articles_count": 21,
+  "total_verified_articles": 56,
+  "classification_counts": {
+    "confirmat_primar": 0,
+    "confirmat_secundar": 56,
+    "neconfirmat": 0,
+    "indisponibil": 29
+  },
+  "is_fallback_engaged": false,
+  "fallback_events": [],
+  "primary_sources": [],
+  "secondary_sources": [
+    "Revista Progresiv",
+    "Revista Piața",
+    "Trends HRB",
+    "Modern Buyer",
+    "Retail-FMCG",
+    "Meat.Milk",
+    "Retail.ro",
+    "RetailArena.ro",
+    "Pig Progress",
+    "pig333",
+    "EuroMeatNews",
+    "Meat Management",
+    "Eurocarne",
+    "FRS – Food Retail & Service"
+  ],
+  "retailers": [
+    {
+      "id": "lidl",
+      "name": "Lidl",
+      "catalog_url": "https://www.lidl.ro/l/ro/cataloage/",
+      "validity": "Luni – Duminică (Ediții Săptămânale)",
+      "app_name": "Lidl Plus",
+      "app_url": "https://www.lidl.ro/lidl-plus",
+      "private_brand": "Cămara Noastră & Pikok",
+      "focus_meat_kvi": [
+        "Spată porc f.o.",
+        "Pulpă porc f.o.",
+        "Cotlet porc f.o.",
+        "Piept pui dezosat"
+      ],
+      "active_mechanics": "Cupon Lidl Plus (-20% la -25%), Promoții XXL, Super Weekend",
+      "meat_price_position": "Lider de preț pe spata de porc (cupon digital / catalog)",
+      "intelligence_stream": {
+        "commercial_decisions": {
+          "pillar_id": "commercial_decisions",
+          "title": "Știri și decizii comerciale",
+          "description": "Parteneriate strategice, achiziții, politică comercială, branduri naționale și private label",
+          "items": [
+            {
+              "id": "lidl-commercial_decisions-2b0c203a",
+              "title": "Retail & FMCG – Sinteza perioadei 26 noiembrie – 4 decembrie 2026",
+              "summary": "Principalele știri, interviuri și analize din retailul alimentar și industria FMCG din România, în sinteza perioadei 26 noiembrie – 4 decembrie 2026. După ediția scurtă din 23–25 noiembrie, publicată înaintea zilelor libere de Sfântul Andre...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/analize/retail-fmcg-sinteza-4-decembrie-2026.html",
+              "published_at": "05.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "1 informație/informații verificate"
+        },
+        "pricing_promotions": {
+          "pillar_id": "pricing_promotions",
+          "title": "Promoții și strategii de preț",
+          "description": "Mecanisme promoționale, cupoane digitale, campanii sezoniere și agresivitate KVI",
+          "items": [
+            {
+              "id": "lidl-pricing_promotions-571d30e0",
+              "title": "Lidl România redeschide pe 10 decembrie magazinul din Onești",
+              "summary": "Lidl România continuă investițiile în modernizarea rețelei sale de magazine și redeschide joi, 10 decembrie, un magazin din Onești, județul Bacău. Cu această ocazie, retailerul le pregătește clienților oferte speciale la o selecție variată ...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/retail/lidl-romania-magazin-onesti.html",
+              "published_at": "09.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            },
+            {
+              "id": "lidl-pricing_promotions-b35369f6",
+              "title": "One United Properties preia controlul MK Discount, dezvoltator de spații comerciale pentru retaileri",
+              "summary": "One United Properties (BVB: ONE), unul dintre principalii investitori și dezvoltatori de proprietăți imobiliare rezidențiale, de birouri și cu funcțiuni mixte din România, anunță intrarea pe segmentul comerţului de proximitate din România p...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/retail/one-united-properties-preia-controlul-mk-discount.html",
+              "published_at": "09.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "2 informație/informații verificate"
+        },
+        "expansion_investments": {
+          "pillar_id": "expansion_investments",
+          "title": "Expansiune și investiții",
+          "description": "Deschideri de magazine noi, modernizări, capacități logistice și investiții în rețea",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "operations_management": {
+          "pillar_id": "operations_management",
+          "title": "Modificări operaționale și management",
+          "description": "Numiri cheie în conducere, reorganizări, digitalizare în magazin și procese operaționale",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "reputation_claims": {
+          "pillar_id": "reputation_claims",
+          "title": "Reputație, reclamații și apariții negative",
+          "description": "Controverse, retrageri de produse, controale ANPC/DSVSA și impact reputațional",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "fresh_meat_impact": {
+          "pillar_id": "fresh_meat_impact",
+          "title": "Tendințe competitive și impact potențial asupra Fresh Meat",
+          "description": "Dinamica raioanelor de carne, filiere locale de calitate și oportunități de categorie",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        }
+      }
+    },
+    {
+      "id": "kaufland",
+      "name": "Kaufland",
+      "catalog_url": "https://www.kaufland.ro/cataloage-cu-reduceri.html",
+      "validity": "Miercuri – Marți (Ciclul principal de miercuri)",
+      "app_name": "Kaufland Card",
+      "app_url": "https://www.kaufland.ro/kaufland-card.html",
+      "private_brand": "K-Purland & Vreau din România",
+      "focus_meat_kvi": [
+        "Spată porc f.o.",
+        "Pulpă porc f.o.",
+        "Cotlet porc f.o.",
+        "Ceafă porc f.o."
+      ],
+      "active_mechanics": "Reducere directă de catalog (-21% la -33%), Steaua Zilei, Weekend Kaufland",
+      "meat_price_position": "Agresivitate directă: pulpă porc la 15,99 lei/kg și cotlet întreg la 16,99 lei/kg",
+      "intelligence_stream": {
+        "commercial_decisions": {
+          "pillar_id": "commercial_decisions",
+          "title": "Știri și decizii comerciale",
+          "description": "Parteneriate strategice, achiziții, politică comercială, branduri naționale și private label",
+          "items": [
+            {
+              "id": "kaufland-commercial_decisions-2b0c203a",
+              "title": "Retail & FMCG – Sinteza perioadei 26 noiembrie – 4 decembrie 2026",
+              "summary": "Principalele știri, interviuri și analize din retailul alimentar și industria FMCG din România, în sinteza perioadei 26 noiembrie – 4 decembrie 2026. După ediția scurtă din 23–25 noiembrie, publicată înaintea zilelor libere de Sfântul Andre...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/analize/retail-fmcg-sinteza-4-decembrie-2026.html",
+              "published_at": "05.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "1 informație/informații verificate"
+        },
+        "pricing_promotions": {
+          "pillar_id": "pricing_promotions",
+          "title": "Promoții și strategii de preț",
+          "description": "Mecanisme promoționale, cupoane digitale, campanii sezoniere și agresivitate KVI",
+          "items": [
+            {
+              "id": "kaufland-pricing_promotions-b35369f6",
+              "title": "One United Properties preia controlul MK Discount, dezvoltator de spații comerciale pentru retaileri",
+              "summary": "One United Properties (BVB: ONE), unul dintre principalii investitori și dezvoltatori de proprietăți imobiliare rezidențiale, de birouri și cu funcțiuni mixte din România, anunță intrarea pe segmentul comerţului de proximitate din România p...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/retail/one-united-properties-preia-controlul-mk-discount.html",
+              "published_at": "09.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "1 informație/informații verificate"
+        },
+        "expansion_investments": {
+          "pillar_id": "expansion_investments",
+          "title": "Expansiune și investiții",
+          "description": "Deschideri de magazine noi, modernizări, capacități logistice și investiții în rețea",
+          "items": [
+            {
+              "id": "kaufland-expansion_investments-37bf57ff",
+              "title": "Kaufland deschide un magazin în complexul Family Market din comuna Tomești, județul Iași",
+              "summary": "Kaufland România își extinde prezența la nivel național și deschide un magazin în comuna Tomești, județul Iași. Prin această investiție, compania creează 70 de noi locuri de muncă. Situat pe strada Profesor Petru Olteanu nr. 51, noul Kaufla...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/retail/kaufland-magazin-complexul-family-market-tomesti-iasi.html",
+              "published_at": "10.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "1 informație/informații verificate"
+        },
+        "operations_management": {
+          "pillar_id": "operations_management",
+          "title": "Modificări operaționale și management",
+          "description": "Numiri cheie în conducere, reorganizări, digitalizare în magazin și procese operaționale",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "reputation_claims": {
+          "pillar_id": "reputation_claims",
+          "title": "Reputație, reclamații și apariții negative",
+          "description": "Controverse, retrageri de produse, controale ANPC/DSVSA și impact reputațional",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "fresh_meat_impact": {
+          "pillar_id": "fresh_meat_impact",
+          "title": "Tendințe competitive și impact potențial asupra Fresh Meat",
+          "description": "Dinamica raioanelor de carne, filiere locale de calitate și oportunități de categorie",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        }
+      }
+    },
+    {
+      "id": "carrefour",
+      "name": "Carrefour",
+      "catalog_url": "https://carrefour.ro/corporate/cataloage",
+      "validity": "Joi – Miercuri (Catalog Hipermarket / Market)",
+      "app_name": "ActForFood / Aplicația Carrefour",
+      "app_url": "https://carrefour.ro/corporate/aplicatia-carrefour",
+      "private_brand": "Filiera Calității Carrefour & Drag de România",
+      "focus_meat_kvi": [
+        "Pulpă porc f.o.",
+        "Cotlet porc f.o.",
+        "Piept pui dezosat",
+        "Carne tocată"
+      ],
+      "active_mechanics": "Cupoane în aplicație, Reduceri 2+1 la preț special, Promoții ActForFood",
+      "meat_price_position": "Focus pe trasabilitate și filieră de calitate românească, preț mediu KVI",
+      "intelligence_stream": {
+        "commercial_decisions": {
+          "pillar_id": "commercial_decisions",
+          "title": "Știri și decizii comerciale",
+          "description": "Parteneriate strategice, achiziții, politică comercială, branduri naționale și private label",
+          "items": [
+            {
+              "id": "carrefour-commercial_decisions-3d44e3cd",
+              "title": "Viorica Lăudescu, Carrefour: “Am pregătit pentru finalul de an un mix de campanii ingenioase și experiențe care aduc oamenii împreună”",
+              "summary": "Carrefour a construit pentru acest final de an un mix de campanii, concursuri și activări speciale prin care își propune să transforme perioada Sărbătorilor de Iarnă într-o experiență cât mai atractivă și relevantă pentru clienți. Retaileru...",
+              "source": "Modern Buyer",
+              "url": "https://modernbuyer.ro/viorica-laudescu-carrefour-am-pregatit-pentru-finalul-de-an-un-mix-de-campanii-ingenioase-si-experiente-care-aduc-oamenii-impreuna/",
+              "published_at": "11.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            },
+            {
+              "id": "carrefour-commercial_decisions-171c0d5f",
+              "title": "Stella Artois lansează ambalaje în ediție limitată și un pahar special de Crăciun",
+              "summary": "Stella Artois, brand din portofoliul Bergenbier S.A., lansează ambalaje festive pentru sticle și doze, alături de un pahar-cupă special de Crăciun, în cadrul campaniei „Sărbătorile servite perfect”. Lansarea este susținută de o activare în ...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/fmcg/stella-artois-ambalaje-editie-limitata-si-pahar-special-craciun.html",
+              "published_at": "10.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "2 informație/informații verificate"
+        },
+        "pricing_promotions": {
+          "pillar_id": "pricing_promotions",
+          "title": "Promoții și strategii de preț",
+          "description": "Mecanisme promoționale, cupoane digitale, campanii sezoniere și agresivitate KVI",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "expansion_investments": {
+          "pillar_id": "expansion_investments",
+          "title": "Expansiune și investiții",
+          "description": "Deschideri de magazine noi, modernizări, capacități logistice și investiții în rețea",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "operations_management": {
+          "pillar_id": "operations_management",
+          "title": "Modificări operaționale și management",
+          "description": "Numiri cheie în conducere, reorganizări, digitalizare în magazin și procese operaționale",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "reputation_claims": {
+          "pillar_id": "reputation_claims",
+          "title": "Reputație, reclamații și apariții negative",
+          "description": "Controverse, retrageri de produse, controale ANPC/DSVSA și impact reputațional",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "fresh_meat_impact": {
+          "pillar_id": "fresh_meat_impact",
+          "title": "Tendințe competitive și impact potențial asupra Fresh Meat",
+          "description": "Dinamica raioanelor de carne, filiere locale de calitate și oportunități de categorie",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        }
+      }
+    },
+    {
+      "id": "penny",
+      "name": "Penny",
+      "catalog_url": "https://www.penny.ro/vezi-pliantele-saptamanii",
+      "validity": "Miercuri – Marți (Pliant Național)",
+      "app_name": "PENNY Card",
+      "app_url": "https://www.penny.ro/penny-card",
+      "private_brand": "Hanul Boieresc (Carne cu origine România)",
+      "focus_meat_kvi": [
+        "Pulpă porc f.o.",
+        "Spată porc f.o.",
+        "Cotlet porc feliat",
+        "Piept pui dezosat"
+      ],
+      "active_mechanics": "Preț redus cu scanare PENNY Card (-30%), Reduceri de volum (3 bucăți)",
+      "meat_price_position": "Paritate competitivă la pulpa de porc f.o. Hanul Boieresc (15,99 lei/kg)",
+      "intelligence_stream": {
+        "commercial_decisions": {
+          "pillar_id": "commercial_decisions",
+          "title": "Știri și decizii comerciale",
+          "description": "Parteneriate strategice, achiziții, politică comercială, branduri naționale și private label",
+          "items": [
+            {
+              "id": "penny-commercial_decisions-2b0c203a",
+              "title": "Retail & FMCG – Sinteza perioadei 26 noiembrie – 4 decembrie 2026",
+              "summary": "Principalele știri, interviuri și analize din retailul alimentar și industria FMCG din România, în sinteza perioadei 26 noiembrie – 4 decembrie 2026. După ediția scurtă din 23–25 noiembrie, publicată înaintea zilelor libere de Sfântul Andre...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/analize/retail-fmcg-sinteza-4-decembrie-2026.html",
+              "published_at": "05.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "1 informație/informații verificate"
+        },
+        "pricing_promotions": {
+          "pillar_id": "pricing_promotions",
+          "title": "Promoții și strategii de preț",
+          "description": "Mecanisme promoționale, cupoane digitale, campanii sezoniere și agresivitate KVI",
+          "items": [
+            {
+              "id": "penny-pricing_promotions-2e80e7dc",
+              "title": "Loialitate dincolo de preț: Ce este relevant pentru cei 4,2 milioane de utilizatori PENNY Card",
+              "summary": "Într-un an marcat de o mare presiune pe bugetele românilor, strategiile de loializare din retail au trecut printr-un test decisiv. Andrei Cismaru, Team Leader CRM la PENNY România, explică modul în care retailerul a adaptat beneficiile celo...",
+              "source": "Modern Buyer",
+              "url": "https://modernbuyer.ro/loializare-prin-penny-card/",
+              "published_at": "10.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "1 informație/informații verificate"
+        },
+        "expansion_investments": {
+          "pillar_id": "expansion_investments",
+          "title": "Expansiune și investiții",
+          "description": "Deschideri de magazine noi, modernizări, capacități logistice și investiții în rețea",
+          "items": [
+            {
+              "id": "penny-expansion_investments-0b206a06",
+              "title": "Martin Gaber, CEO BIPA România: 20–25 de magazine noi în 2027 și o țintă de 250 de unități pe termen lung",
+              "summary": "BIPA, brandul de drogherii al Grupului REWE, își propune să încheie 2026, primul său an de activitate în România, cu o rețea de 18 magazine și pregătește alte 20–25 de deschideri pentru 2027. Într-un interviu acordat retail-FMCG.ro, Martin ...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/retail/martin-gaber-ceo-bipa-romania-20-25-de-magazine-noi-in-2027.html",
+              "published_at": "10.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            },
+            {
+              "id": "penny-expansion_investments-759ef5c8",
+              "title": "PENNY inaugurează un nou magazin în Drobeta-Turnu Severin și ajunge la 487 de unități la nivel național",
+              "summary": "PENNY continuă extinderea rețelei la nivel național și inaugurează un nou magazin în Drobeta-Turnu Severin, județul Mehedinți. Odată cu această deschidere, rețeaua PENNY ajunge la 487 de unități la nivel național. Magazinul din municipiul D...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/retail/penny-magazin-drobeta-turnu-severin-487.html",
+              "published_at": "09.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "2 informație/informații verificate"
+        },
+        "operations_management": {
+          "pillar_id": "operations_management",
+          "title": "Modificări operaționale și management",
+          "description": "Numiri cheie în conducere, reorganizări, digitalizare în magazin și procese operaționale",
+          "items": [
+            {
+              "id": "penny-operations_management-45f4e2ea",
+              "title": "Daniel Gross, CEO PENNY România: Ponderea mărcilor proprii în vânzări ar putea crește de la 35% la 45–50%",
+              "summary": "PENNY România estimează că mărcile proprii vor genera 45–50% din vânzări în următorii cinci până la zece ani, față de 35% în 2025. Dacă PENNY își menține ritmul de creștere din ultimii ani, vânzările de marcă proprie ar putea ajunge la 3–3,...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/retail/daniel-gross-ceo-penny-romania-ponderea-marcilor-proprii-in-vanzari.html",
+              "published_at": "10.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            },
+            {
+              "id": "penny-operations_management-e2b13388",
+              "title": "BIPA lansează aplicația mobilă în România, cu reduceri exclusive în fiecare săptămână",
+              "summary": "BIPA, brandul de drogherii al grupului REWE, lansează pe 10 decembrie prima sa aplicație mobilă în România, disponibilă pentru iOS și Android. Lansarea are loc în cadrul campaniei „Dăruiește un Crăciun roz” și aduce clienților o nouă modali...",
+              "source": "Retail-FMCG",
+              "url": "https://www.retail-fmcg.ro/retail/bipa-aplicatia-mobila-romania-reduceri-exclusive.html",
+              "published_at": "10.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "2 informație/informații verificate"
+        },
+        "reputation_claims": {
+          "pillar_id": "reputation_claims",
+          "title": "Reputație, reclamații și apariții negative",
+          "description": "Controverse, retrageri de produse, controale ANPC/DSVSA și impact reputațional",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "fresh_meat_impact": {
+          "pillar_id": "fresh_meat_impact",
+          "title": "Tendințe competitive și impact potențial asupra Fresh Meat",
+          "description": "Dinamica raioanelor de carne, filiere locale de calitate și oportunități de categorie",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        }
+      }
+    },
+    {
+      "id": "profi",
+      "name": "Profi",
+      "catalog_url": "https://www.profi.ro/reviste-ro/",
+      "validity": "Joi – Miercuri (Revista săptămânală)",
+      "app_name": "Aplicația Profi",
+      "app_url": "https://www.profi.ro/aplicatia-profi/",
+      "private_brand": "Ferma din Deal",
+      "focus_meat_kvi": [
+        "Pulpă porc f.o.",
+        "Spată porc f.o.",
+        "Ceafă porc f.o.",
+        "Carne tocată amestec"
+      ],
+      "active_mechanics": "Cuponiada din aplicație, Reduceri pachet, Promoții locale de proximitate",
+      "meat_price_position": "Accesibilitate în proximitate urbană și rurală; oportunitate de reacție rapidă KVI",
+      "intelligence_stream": {
+        "commercial_decisions": {
+          "pillar_id": "commercial_decisions",
+          "title": "Știri și decizii comerciale",
+          "description": "Parteneriate strategice, achiziții, politică comercială, branduri naționale și private label",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "pricing_promotions": {
+          "pillar_id": "pricing_promotions",
+          "title": "Promoții și strategii de preț",
+          "description": "Mecanisme promoționale, cupoane digitale, campanii sezoniere și agresivitate KVI",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "expansion_investments": {
+          "pillar_id": "expansion_investments",
+          "title": "Expansiune și investiții",
+          "description": "Deschideri de magazine noi, modernizări, capacități logistice și investiții în rețea",
+          "items": [
+            {
+              "id": "profi-expansion_investments-75810ee9",
+              "title": "EXPO PET 2027 – Food & Accessories deschide rezervările pentru expozanți și parteneri. Oferta Early Booking, valabilă până la 15 februarie 2027",
+              "summary": "EXPO PET 2027 – Food & Accessories, târgul profesional B2B dedicat hranei și accesoriilor pentru animale de companie, organizat de publicația de business retail-FMCG.ro, revine cu ediția a IV-a, în perioada 22–23 septembrie 2027, la Univers...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/evenimente/expo-pet-2027-food-accessories-deschide-rezervarile.html",
+              "published_at": "09.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "1 informație/informații verificate"
+        },
+        "operations_management": {
+          "pillar_id": "operations_management",
+          "title": "Modificări operaționale și management",
+          "description": "Numiri cheie în conducere, reorganizări, digitalizare în magazin și procese operaționale",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "reputation_claims": {
+          "pillar_id": "reputation_claims",
+          "title": "Reputație, reclamații și apariții negative",
+          "description": "Controverse, retrageri de produse, controale ANPC/DSVSA și impact reputațional",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "fresh_meat_impact": {
+          "pillar_id": "fresh_meat_impact",
+          "title": "Tendințe competitive și impact potențial asupra Fresh Meat",
+          "description": "Dinamica raioanelor de carne, filiere locale de calitate și oportunități de categorie",
+          "items": [
+            {
+              "id": "profi-fresh_meat_impact-ca72a152",
+              "title": "TRANSAVIA finalizează construcția și echiparea celei mai mari fabrici de hrană pentru animale de companie din România, după o investiție de peste 200 de milioane de euro",
+              "summary": "TRANSAVIA, liderul pieței de carne de pui din România, a finalizat construcția și echiparea fabricii TRANSAVIA PET FOOD cu o capacitate de aproximativ 1.000 de tone de hrană pentru câini și pisici pe zi, destinată pieței românești și export...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/fmcg/transavia-fabrica-de-hrana-pentru-animale-de-companie.html",
+              "published_at": "11.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "1 informație/informații verificate"
+        }
+      }
+    },
+    {
+      "id": "auchan",
+      "name": "Auchan",
+      "catalog_url": "https://www.auchan.ro/cataloage",
+      "validity": "Miercuri – Marți (Catalog Național)",
+      "app_name": "MyClub Auchan",
+      "app_url": "https://romania.auchan.ro/myclub-auchan/",
+      "private_brand": "Filiera Auchan & Pouce",
+      "focus_meat_kvi": [
+        "Pulpă porc f.o.",
+        "Cotlet porc f.o.",
+        "Piept pui dezosat"
+      ],
+      "active_mechanics": "Cashback pe card MyClub (5-10% bani înapoi), Preț redus direct la casă",
+      "meat_price_position": "Pondere ridicată a ambalajelor mari și caserolelor economice de familie",
+      "intelligence_stream": {
+        "commercial_decisions": {
+          "pillar_id": "commercial_decisions",
+          "title": "Știri și decizii comerciale",
+          "description": "Parteneriate strategice, achiziții, politică comercială, branduri naționale și private label",
+          "items": [
+            {
+              "id": "auchan-commercial_decisions-2b0c203a",
+              "title": "Retail & FMCG – Sinteza perioadei 26 noiembrie – 4 decembrie 2026",
+              "summary": "Principalele știri, interviuri și analize din retailul alimentar și industria FMCG din România, în sinteza perioadei 26 noiembrie – 4 decembrie 2026. După ediția scurtă din 23–25 noiembrie, publicată înaintea zilelor libere de Sfântul Andre...",
+              "source": "Retail-FMCG.ro",
+              "url": "https://www.retail-fmcg.ro/analize/retail-fmcg-sinteza-4-decembrie-2026.html",
+              "published_at": "05.12.2026",
+              "verified_at": "11.12.2026 18:36",
+              "verification_status": "VERIFIED",
+              "confirmation_level": "CONFIRMAT SECUNDAR",
+              "source_hierarchy": "NIVEL_2_SECUNDAR",
+              "fallback_active": false,
+              "is_new": true,
+              "time_horizon": "NOU (Ultimele 7 zile)"
+            }
+          ],
+          "has_news": true,
+          "message": "1 informație/informații verificate"
+        },
+        "pricing_promotions": {
+          "pillar_id": "pricing_promotions",
+          "title": "Promoții și strategii de preț",
+          "description": "Mecanisme promoționale, cupoane digitale, campanii sezoniere și agresivitate KVI",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "expansion_investments": {
+          "pillar_id": "expansion_investments",
+          "title": "Expansiune și investiții",
+          "description": "Deschideri de magazine noi, modernizări, capacități logistice și investiții în rețea",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "operations_management": {
+          "pillar_id": "operations_management",
+          "title": "Modificări operaționale și management",
+          "description": "Numiri cheie în conducere, reorganizări, digitalizare în magazin și procese operaționale",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "reputation_claims": {
+          "pillar_id": "reputation_claims",
+          "title": "Reputație, reclamații și apariții negative",
+          "description": "Controverse, retrageri de produse, controale ANPC/DSVSA și impact reputațional",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "fresh_meat_impact": {
+          "pillar_id": "fresh_meat_impact",
+          "title": "Tendințe competitive și impact potențial asupra Fresh Meat",
+          "description": "Dinamica raioanelor de carne, filiere locale de calitate și oportunități de categorie",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        }
+      }
+    },
+    {
+      "id": "mega-image",
+      "name": "Mega Image",
+      "catalog_url": "https://revista.mega-image.ro/",
+      "validity": "Joi – Miercuri (Revista Săptămânală)",
+      "app_name": "Card Connect & Mega Image App",
+      "app_url": "https://www.mega-image.ro/card-connect",
+      "private_brand": "Gusturi Românești & Mega Apetit",
+      "focus_meat_kvi": [
+        "Cotlet porc feliat",
+        "Ceafă porc feliată",
+        "Piept pui dezosat"
+      ],
+      "active_mechanics": "Preț Card Connect, Promoții de weekend, Pachete proaspete gata de gătit",
+      "meat_price_position": "Orientare premium pe piese feliate porționate; preț superior mediei pieței",
+      "intelligence_stream": {
+        "commercial_decisions": {
+          "pillar_id": "commercial_decisions",
+          "title": "Știri și decizii comerciale",
+          "description": "Parteneriate strategice, achiziții, politică comercială, branduri naționale și private label",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "pricing_promotions": {
+          "pillar_id": "pricing_promotions",
+          "title": "Promoții și strategii de preț",
+          "description": "Mecanisme promoționale, cupoane digitale, campanii sezoniere și agresivitate KVI",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "expansion_investments": {
+          "pillar_id": "expansion_investments",
+          "title": "Expansiune și investiții",
+          "description": "Deschideri de magazine noi, modernizări, capacități logistice și investiții în rețea",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "operations_management": {
+          "pillar_id": "operations_management",
+          "title": "Modificări operaționale și management",
+          "description": "Numiri cheie în conducere, reorganizări, digitalizare în magazin și procese operaționale",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "reputation_claims": {
+          "pillar_id": "reputation_claims",
+          "title": "Reputație, reclamații și apariții negative",
+          "description": "Controverse, retrageri de produse, controale ANPC/DSVSA și impact reputațional",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        },
+        "fresh_meat_impact": {
+          "pillar_id": "fresh_meat_impact",
+          "title": "Tendințe competitive și impact potențial asupra Fresh Meat",
+          "description": "Dinamica raioanelor de carne, filiere locale de calitate și oportunități de categorie",
+          "items": [],
+          "has_news": false,
+          "message": "Fără noutăți verificate"
+        }
+      }
+    }
+  ],
+  "publications": [
+    {
+      "id": "progresiv",
+      "name": "Revista Progresiv",
+      "country": "România",
+      "category": "retail_fmcg",
+      "website": "https://revistaprogresiv.ro/",
+      "articles": []
+    },
+    {
+      "id": "piata",
+      "name": "Revista Piața",
+      "country": "România",
+      "category": "retail_fmcg",
+      "website": "https://www.revista-piata.ro/",
+      "articles": []
+    },
+    {
+      "id": "trendshrb",
+      "name": "Trends HRB",
+      "country": "România",
+      "category": "retail_fmcg",
+      "website": "https://www.trendshrb.ro/",
+      "articles": [
+        {
+          "id": "trendshrb-51af071a",
+          "title": "Fabrica de Lapte Brașov va prelua operațiunile FrieslandCampina din România",
+          "published_at": "08.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "Fabrica de Lapte Brașov, parte a grupului Hellenic Dairies și producător al lactatelor Olympus, și Royal FrieslandCampina N.V. au semnat un acord pentru preluarea de către Fabrica de Lapte Brașov a operațiunilor FrieslandCampina din România...",
+          "url": "https://www.trendshrb.ro/stiri/fabrica-de-lapte-brasov-va-prelua-operatiunile-frieslandcampina-din-romania/",
+          "source": "Trends HRB"
+        },
+        {
+          "id": "trendshrb-59fb60c8",
+          "title": "Paul Copăceanu va reprezenta România în finala internațională Lavazza Barista Challenge 2026",
+          "published_at": "08.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "Paul Copăceanu este câștigătorul titlului de „Cel mai bun barista din România”, în cadrul competiției locale Lavazza Barista Challenge, urmat de Alexandru Diaconescu (Pepper’s specialty coffeeshop & Vanfruct), și de Keisuke Hosoda (Dropshot...",
+          "url": "https://www.trendshrb.ro/stiri/paul-copaceanu-va-reprezenta-romania-in-finala-internationala-lavazza-barista-challenge-2026/",
+          "source": "Trends HRB"
+        },
+        {
+          "id": "trendshrb-ca122a74",
+          "title": "KFC lansează cea mai amplă colaborare globală, cu Marvel Studios. Meniul Doomified va fi în peste 100 de țări",
+          "published_at": "08.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "KFC a anunțat recent cea mai amplă colaborare de până acum, alături de Marvel Studios, care aduce produse în ediție limitată inspirate de Doctor Doom, de la burgeri tematici, sosuri speciale și băuturi în ediție limitată, până la ambalaje p...",
+          "url": "https://www.trendshrb.ro/stiri/kfc-lanseaza-cea-mai-ampla-colaborare-globala-cu-marvel-studios-meniul-doomified-va-fi-in-peste-100-de-tari/",
+          "source": "Trends HRB"
+        },
+        {
+          "id": "trendshrb-fc05712d",
+          "title": "Ediția limitată Chivas Regal 16 Year Old Charles Leclerc, lansată oficial pe piața locală",
+          "published_at": "08.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "Chivas Regal, brandul de whisky scoțian de lux, a lansat recent primul whisky cu o maturare de 16 ani din istoria sa și, totodată, primul blend creat în colaborare cu Charles Leclerc, ambasador global al brandului Chivas Regal. Noul Chivas ...",
+          "url": "https://www.trendshrb.ro/nou-in-horeca/editia-limitata-chivas-regal-16-year-old-charles-leclerc-lansata-oficial-pe-piata-locala/",
+          "source": "Trends HRB"
+        },
+        {
+          "id": "trendshrb-58d70c2c",
+          "title": "Jamoneria by Alioli „intră” în supermarketul online Sezamo cu peste 50 de produse",
+          "published_at": "08.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "Supermarketul online Sezamo anunță un parteneriat cu Alioli Group, prin care peste 50 de specialități gastronomice spaniole devin disponibile pe platformă. Colaborarea marchează trecerea în online a magazinului specializat Jamonería by Alio...",
+          "url": "https://www.trendshrb.ro/stiri/jamoneria-by-alioli-intra-in-supermarketul-online-sezamo-cu-peste-50-de-produse/",
+          "source": "Trends HRB"
+        },
+        {
+          "id": "trendshrb-5f267e02",
+          "title": "Caju by Joseph Hadad aniversează zece ani de activitate și se repoziționează ca bistro gourmet",
+          "published_at": "07.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "07.12.2026",
+          "summary": "După un deceniu de activitate, timp în care a primit peste un milion de clienți și a servit aproape 650.000 de porții de pâine marocană pregătită după o rețetă de familie, Caju by Joseph Hadad intră într-o nouă etapă odată cu repoziționarea...",
+          "url": "https://www.trendshrb.ro/stiri/caju-by-joseph-hadad-aniverseaza-zece-ani-de-activitate-si-se-repozitioneaza-ca-bistro-gourmet/",
+          "source": "Trends HRB"
+        }
+      ]
+    },
+    {
+      "id": "modernbuyer",
+      "name": "Modern Buyer",
+      "country": "România",
+      "category": "retail_fmcg",
+      "website": "https://modernbuyer.ro/",
+      "articles": [
+        {
+          "id": "modernbuyer-3d44e3cd",
+          "title": "Viorica Lăudescu, Carrefour: “Am pregătit pentru finalul de an un mix de campanii ingenioase și experiențe care aduc oamenii împreună”",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "Carrefour a construit pentru acest final de an un mix de campanii, concursuri și activări speciale prin care își propune să transforme perioada Sărbătorilor de Iarnă într-o experiență cât mai atractivă și relevantă pentru clienți. Retaileru...",
+          "url": "https://modernbuyer.ro/viorica-laudescu-carrefour-am-pregatit-pentru-finalul-de-an-un-mix-de-campanii-ingenioase-si-experiente-care-aduc-oamenii-impreuna/",
+          "source": "Modern Buyer"
+        },
+        {
+          "id": "modernbuyer-9f597dec",
+          "title": "CIRIO împlinește 170 de ani, iar povestea sa continuă în România printr-un parteneriat de peste trei decenii cu Nordic",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "În 2026, CIRIO marchează 170 de ani de istorie, o poveste începută în Italia, în 1856, și construită în jurul calității, tradiției agricole și inovației. De la pionieratul industrializării conservelor de roșii până la prezența pe piețe inte...",
+          "url": "https://modernbuyer.ro/cirio-implineste-170-de-ani-iar-povestea-sa-continua-in-romania-printr-un-parteneriat-de-peste-trei-decenii-cu-nordic/",
+          "source": "Modern Buyer"
+        },
+        {
+          "id": "modernbuyer-ca3ff302",
+          "title": "Construcția TRANSAVIA Pet Food este finalizată. Ce urmează pentru cea mai mare fabrică de hrană pentru animale din România?",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "TRANSAVIA finalizează construcția și echiparea celei mai mari fabrici de hrană pentru animale de companie din România, după o investiție de peste 200 de milioane de euro. Fără împrumuturi bancare, fără ajutoare de stat și fără fonduri neram...",
+          "url": "https://modernbuyer.ro/cosntructia-transavia-pet-food-este-finalizata-ce-urmeaza-pentru-cea-mai-mare-fabrica-de-hrana-pentru-animale-din-romania/",
+          "source": "Modern Buyer"
+        },
+        {
+          "id": "modernbuyer-2e80e7dc",
+          "title": "Loialitate dincolo de preț: Ce este relevant pentru cei 4,2 milioane de utilizatori PENNY Card",
+          "published_at": "10.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "10.12.2026",
+          "summary": "Într-un an marcat de o mare presiune pe bugetele românilor, strategiile de loializare din retail au trecut printr-un test decisiv. Andrei Cismaru, Team Leader CRM la PENNY România, explică modul în care retailerul a adaptat beneficiile celo...",
+          "url": "https://modernbuyer.ro/loializare-prin-penny-card/",
+          "source": "Modern Buyer"
+        },
+        {
+          "id": "modernbuyer-743a2bf7",
+          "title": "Modern Buyer lansează prima analiză dedicată operatorilor Cash & Carry din România",
+          "published_at": "09.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "Modern Buyer lansează un studiu exclusiv dedicat segmentului de retail Cash & Carry /afacerilor de tip en-gros dezvoltate de antreprenorii independenți. Materialul oferă acces la informații actualizate la nivelul lunii decembrie 2026 cu pri...",
+          "url": "https://modernbuyer.ro/modern-buyer-lanseaza-prima-analiza-dedicata-operatorilor-cash-carry-din-romania/",
+          "source": "Modern Buyer"
+        },
+        {
+          "id": "modernbuyer-7fa0d8b6",
+          "title": "FrieslandCampina a găsit un nou cumpărător pentru Napolact: Hellenic Dairies, producătorul Olympus",
+          "published_at": "08.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "Grupul olandez FrieslandCampina a ajuns la un acord cu producătorul grec Hellenic Dairies, prezent în România cu brandul Olympus, pentru vânzarea brandului Napolact și a celor două fabrici deținute în Cluj-Napoca și Târgu Mureș. La jumătate...",
+          "url": "https://modernbuyer.ro/frieslandcampina-a-gasit-un-nou-cumparator-pentru-napolact-hellenic-dairies-producatorul-olympus/",
+          "source": "Modern Buyer"
+        },
+        {
+          "id": "modernbuyer-176915d8",
+          "title": "Maspex România a atras finanțări nerambursabile de 2,7 mil. euro în ultimii 4 ani",
+          "published_at": "08.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "Maspex Romania, subsidiara locala a grupului polonez Maspex si unul dintre cei mai importanti producatori alimentari de pe piața locală, a atras finantari nerambursabile de peste 2,7 milioane de euro in ultimii patru ani, potrivit unui comu...",
+          "url": "https://modernbuyer.ro/maspex-romania-a-atras-finantari-nerambursabile-de-27-mil-euro-in-ultimii-4-ani/",
+          "source": "Modern Buyer"
+        },
+        {
+          "id": "modernbuyer-16b4f1d0",
+          "title": "Senic Gross & Market pune orașul Botoșani pe harta magazinelor sale",
+          "published_at": "08.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "Joi, 10 decembrie 2026, Senic Gross & Market, rețea cu capital 100% românesc activă din 1994, va deschide un magazin nou în Botoșani, pe Calea Națională nr. 4. Acesta este al 15-lea magazin al rețelei și primul din județul Botoșani. Cu o su...",
+          "url": "https://modernbuyer.ro/senic-gross-market-pune-orasul-botosani-pe-harta-magazinelor-sale/",
+          "source": "Modern Buyer"
+        },
+        {
+          "id": "modernbuyer-98a06529",
+          "title": "Un an bun la producție, dar greu la vânzare: Ce spun legumicultorii despre 2026",
+          "published_at": "07.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "07.12.2026",
+          "summary": "Producătorii de legume care au urcat pe scena celei mai recente ediții RO Fruits & Vegetables Show – eveniment organizat de Modern Buyer – spun că sezonul 2026 cu recoltă mare a adus vânzări și prețuri mai mici, datorate unui consum în decl...",
+          "url": "https://modernbuyer.ro/un-an-bun-la-productie-dar-greu-la-vanzare-ce-spun-legumicultorii-despre-2026/",
+          "source": "Modern Buyer"
+        }
+      ]
+    },
+    {
+      "id": "retailfmcg",
+      "name": "Retail-FMCG",
+      "country": "România",
+      "category": "retail_fmcg",
+      "website": "https://www.retail-fmcg.ro/",
+      "articles": [
+        {
+          "id": "retailfmcg-c7cd4ffb",
+          "title": "Diana Supermarket aduce la Potcoava, în județul Olt, confortul unui supermarket modern",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "Diana Supermarket a inaugurat un nou magazin în orașul Poțcoava, fiind cel de-al cincilea magazin al rețelei din județul Olt. Pe o suprafață de aproximativ 500 mp, noul magazin este situat pe Strada Principală, nr. 85 și oferă un ambient mo...",
+          "url": "https://www.retail-fmcg.ro/retail/diana-supermarket-potcoava-supermarket.html",
+          "source": "Retail-FMCG"
+        },
+        {
+          "id": "retailfmcg-a828921c",
+          "title": "McDonald’s continuă expansiunea la nivel național cu un nou restaurant în Constanța",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "Premier Restaurants România, operatorul lanțului de restaurante McDonald’s în România, inaugurează un nou restaurant în Constanța, în incinta Centrului Comercial Tom, situat pe bulevardul Tomis nr. 391. Prin această deschidere, compania își...",
+          "url": "https://www.retail-fmcg.ro/food-service/mcdonalds-restaurant-constanta.html",
+          "source": "Retail-FMCG"
+        },
+        {
+          "id": "retailfmcg-ca72a152",
+          "title": "TRANSAVIA finalizează construcția și echiparea celei mai mari fabrici de hrană pentru animale de companie din România, după o investiție de peste 200 de milioane de euro",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "TRANSAVIA, liderul pieței de carne de pui din România, a finalizat construcția și echiparea fabricii TRANSAVIA PET FOOD cu o capacitate de aproximativ 1.000 de tone de hrană pentru câini și pisici pe zi, destinată pieței românești și export...",
+          "url": "https://www.retail-fmcg.ro/fmcg/transavia-fabrica-de-hrana-pentru-animale-de-companie.html",
+          "source": "Retail-FMCG"
+        },
+        {
+          "id": "retailfmcg-8353dda4",
+          "title": "Alimentation Couche-Tard preia controlul Żabka Group, proprietarul Froo România. Rețeaua locală intră într-o nouă etapă de dezvoltare",
+          "published_at": "10.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "10.12.2026",
+          "summary": "Grupul canadian Alimentation Couche-Tard a anunțat azi, 10 decembrie 2026, că a finalizat achiziția pachetului de control al Żabka Group, proprietarul rețelei Froo din România, și deține 95,58% din acțiunile și drepturile de vot ale compani...",
+          "url": "https://www.retail-fmcg.ro/retail/alimentation-couche-tard-preia-controlul-zabka-group-proprietarul-froo.html",
+          "source": "Retail-FMCG"
+        },
+        {
+          "id": "retailfmcg-e2b13388",
+          "title": "BIPA lansează aplicația mobilă în România, cu reduceri exclusive în fiecare săptămână",
+          "published_at": "10.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "10.12.2026",
+          "summary": "BIPA, brandul de drogherii al grupului REWE, lansează pe 10 decembrie prima sa aplicație mobilă în România, disponibilă pentru iOS și Android. Lansarea are loc în cadrul campaniei „Dăruiește un Crăciun roz” și aduce clienților o nouă modali...",
+          "url": "https://www.retail-fmcg.ro/retail/bipa-aplicatia-mobila-romania-reduceri-exclusive.html",
+          "source": "Retail-FMCG"
+        },
+        {
+          "id": "retailfmcg-37bf57ff",
+          "title": "Kaufland deschide un magazin în complexul Family Market din comuna Tomești, județul Iași",
+          "published_at": "10.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "10.12.2026",
+          "summary": "Kaufland România își extinde prezența la nivel național și deschide un magazin în comuna Tomești, județul Iași. Prin această investiție, compania creează 70 de noi locuri de muncă. Situat pe strada Profesor Petru Olteanu nr. 51, noul Kaufla...",
+          "url": "https://www.retail-fmcg.ro/retail/kaufland-magazin-complexul-family-market-tomesti-iasi.html",
+          "source": "Retail-FMCG"
+        },
+        {
+          "id": "retailfmcg-05d99a7e",
+          "title": "Daniel Costache, director Achiziții Food, și Monica Șerban, director Achiziții Non-Food la PENNY România: De la furnizor la partener strategic de marcă proprie",
+          "published_at": "09.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "PENNY le propune furnizorilor de marcă proprie cu potențial ridicat planuri de dezvoltare de 6–12 luni, cu sprijin tehnic și etape clare. Retailerul are achizitori dedicați mărcilor proprii, iar pentru categoriile importante lucrează cu mai...",
+          "url": "https://www.retail-fmcg.ro/retail/penny-romania-de-la-furnizor-la-partener-strategic-de-marca-proprie.html",
+          "source": "Retail-FMCG"
+        },
+        {
+          "id": "retailfmcg-20a9f2ec",
+          "title": "Popeyes inaugurează al doilea restaurant al său din județul Ilfov în Jilava, la Sud Retail Park, cu format Drive Thru",
+          "published_at": "09.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "Popeyes inaugurează pe 11 decembrie al doilea restaurant din Ilfov mergând mai departe cu expansiunea în țară, astfel că Jilava este a șaptea localitate din România unde Popeyes își extinde prezența în 2026, după deschiderile de la Suceava,...",
+          "url": "https://www.retail-fmcg.ro/food-service/popeyes-restaurant-jilava-sud-retail-park.html",
+          "source": "Retail-FMCG"
+        },
+        {
+          "id": "retailfmcg-67e36163",
+          "title": "Oana Barna, Director Managementul Calității PENNY România: „Parteneriatul pentru calitate înseamnă responsabilitate pentru fiecare lot livrat”",
+          "published_at": "09.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "Pentru furnizorii de marcă proprie ai PENNY, fiecare lot livrat trebuie să respecte specificația aprobată, iar orice schimbare de rețetă, materii prime sau ambalaj necesită acordul retailerului. Evaluările senzoriale, analizele și audituril...",
+          "url": "https://www.retail-fmcg.ro/retail/oana-barna-penny-romania-parteneriatul-pentru-calitate.html",
+          "source": "Retail-FMCG"
+        },
+        {
+          "id": "retailfmcg-571d30e0",
+          "title": "Lidl România redeschide pe 10 decembrie magazinul din Onești",
+          "published_at": "09.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "Lidl România continuă investițiile în modernizarea rețelei sale de magazine și redeschide joi, 10 decembrie, un magazin din Onești, județul Bacău. Cu această ocazie, retailerul le pregătește clienților oferte speciale la o selecție variată ...",
+          "url": "https://www.retail-fmcg.ro/retail/lidl-romania-magazin-onesti.html",
+          "source": "Retail-FMCG"
+        },
+        {
+          "id": "retailfmcg-759ef5c8",
+          "title": "PENNY inaugurează un nou magazin în Drobeta-Turnu Severin și ajunge la 487 de unități la nivel național",
+          "published_at": "09.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "PENNY continuă extinderea rețelei la nivel național și inaugurează un nou magazin în Drobeta-Turnu Severin, județul Mehedinți. Odată cu această deschidere, rețeaua PENNY ajunge la 487 de unități la nivel național. Magazinul din municipiul D...",
+          "url": "https://www.retail-fmcg.ro/retail/penny-magazin-drobeta-turnu-severin-487.html",
+          "source": "Retail-FMCG"
+        },
+        {
+          "id": "retailfmcg-b35369f6",
+          "title": "One United Properties preia controlul MK Discount, dezvoltator de spații comerciale pentru retaileri",
+          "published_at": "09.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "One United Properties (BVB: ONE), unul dintre principalii investitori și dezvoltatori de proprietăți imobiliare rezidențiale, de birouri și cu funcțiuni mixte din România, anunță intrarea pe segmentul comerţului de proximitate din România p...",
+          "url": "https://www.retail-fmcg.ro/retail/one-united-properties-preia-controlul-mk-discount.html",
+          "source": "Retail-FMCG"
+        }
+      ]
+    },
+    {
+      "id": "meatmilk",
+      "name": "Meat.Milk",
+      "country": "România",
+      "category": "retail_fmcg",
+      "website": "https://www.meat-milk.ro/",
+      "articles": [
+        {
+          "id": "meatmilk-01ef00ac",
+          "title": "Prețul laptelui crește în România, dar rămâne sub media UE. Untul și laptele praf merg în direcții diferite",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "Untul scade, laptele praf degresat rezistă",
+          "url": "https://www.meat-milk.ro/article/pretul-laptelui-creste-in-romania-dar-ramane-sub-media-ue-untul-si-laptele-praf-merg-in-directii-diferite-ZKZo4nxu",
+          "source": "Meat.Milk"
+        },
+        {
+          "id": "meatmilk-f2ff498b",
+          "title": "Prețul porcului: România recuperează săptămânal, dar rămâne sub nivelul de anul trecut",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "Stabilitate săptămânală, presiune pe termen mai lung",
+          "url": "https://www.meat-milk.ro/article/pretul-porcului-romania-recupereaza-saptamanal-dar-ramane-sub-nivelul-de-anul-trecut-wHb2QMR3",
+          "source": "Meat.Milk"
+        },
+        {
+          "id": "meatmilk-8edba8bc",
+          "title": "Gripa aviară crește în Europa: prevenția din ferme devine esențială pentru continuitatea producției",
+          "published_at": "10.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "10.12.2026",
+          "summary": "Păsările sălbatice pot purta virusul fără semne vizibile",
+          "url": "https://www.meat-milk.ro/article/gripa-aviara-creste-in-europa-preventia-din-ferme-devine-esentiala-pentru-continuitatea-productiei-8AoPHDGy",
+          "source": "Meat.Milk"
+        },
+        {
+          "id": "meatmilk-e5681138",
+          "title": "Ferme avicole fără cuști: Copa-Cogeca cere finanțare și termene adaptate investițiilor",
+          "published_at": "10.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "10.12.2026",
+          "summary": "Autorizațiile pot condiționa calendarul lucrărilor",
+          "url": "https://www.meat-milk.ro/article/ferme-avicole-fara-custi-copa-cogeca-cere-finantare-si-termene-adaptate-investitiilor-xpfdoPKJ",
+          "source": "Meat.Milk"
+        },
+        {
+          "id": "meatmilk-6e0924f3",
+          "title": "De la lapte crud la ingrediente: DN AGRAR începe livrările comerciale de la Straja",
+          "published_at": "09.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "Logistica, parte a proiectului",
+          "url": "https://www.meat-milk.ro/article/de-la-lapte-crud-la-ingrediente-dn-agrar-incepe-livrarile-comerciale-de-la-straja-XsNgU95Y",
+          "source": "Meat.Milk"
+        },
+        {
+          "id": "meatmilk-04299fed",
+          "title": "Iaurt și brânzeturi moi în carton: ce schimbă noul format Tetra Reva",
+          "published_at": "09.12.2026",
+          "collected_at": "09.12.2026, 19:04",
+          "verified_at": "09.12.2026, 19:04",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "Ce indică datele pentru umplere",
+          "url": "https://www.meat-milk.ro/article/iaurt-si-branzeturi-moi-in-carton-ce-schimba-noul-format-tetra-reva-zpinDq6P",
+          "source": "Meat.Milk"
+        },
+        {
+          "id": "meatmilk-5fc79691",
+          "title": "Înainte de tranșare și ambalare: roboții preiau o etapă mai puțin vizibilă din procesarea cărnii",
+          "published_at": "08.12.2026",
+          "collected_at": "09.12.2026, 19:04",
+          "verified_at": "09.12.2026, 19:04",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "O soluție distinctă pentru lăzile reutilizabile",
+          "url": "https://www.meat-milk.ro/article/inainte-de-transare-si-ambalare-robotii-preiau-o-etapa-mai-putin-vizibila-din-procesarea-carnii-th3dGm6G",
+          "source": "Meat.Milk"
+        },
+        {
+          "id": "meatmilk-e61dac5b",
+          "title": "Costuri mai mici în ferme: ce arată evaluările europene despre consiliere și inovare",
+          "published_at": "08.12.2026",
+          "collected_at": "08.12.2026, 18:10",
+          "verified_at": "08.12.2026, 18:10",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "Rezultate raportate de beneficiari",
+          "url": "https://www.meat-milk.ro/article/costuri-mai-mici-in-ferme-ce-arata-evaluarile-europene-despre-consiliere-si-inovare-gm47ek00",
+          "source": "Meat.Milk"
+        },
+        {
+          "id": "meatmilk-53bdc058",
+          "title": "România, printre cele mai mari creșteri ale producției de carne de pasăre din UE",
+          "published_at": "07.12.2026",
+          "collected_at": "08.12.2026, 18:10",
+          "verified_at": "08.12.2026, 18:10",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "07.12.2026",
+          "summary": "Prețul european crește săptămânal, dar rămâne sub nivelul anual",
+          "url": "https://www.meat-milk.ro/article/romania-printre-cele-mai-mari-cresteri-ale-productiei-de-carne-de-pasare-din-ue-9HW2rgX0",
+          "source": "Meat.Milk"
+        },
+        {
+          "id": "meatmilk-ce1968c6",
+          "title": "Brânzeturile și proteinele lactate susțin exporturile UE. Ce indică prognoza Comisiei Europene",
+          "published_at": "07.12.2026",
+          "collected_at": "07.12.2026, 18:24",
+          "verified_at": "07.12.2026, 18:24",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "07.12.2026",
+          "summary": "Mai mult lapte, direcții diferite de procesare",
+          "url": "https://www.meat-milk.ro/article/branzeturile-si-proteinele-lactate-sustin-exporturile-ue-ce-indica-prognoza-comisiei-europene-uZgvcoRY",
+          "source": "Meat.Milk"
+        }
+      ]
+    },
+    {
+      "id": "retailro",
+      "name": "Retail.ro",
+      "country": "România",
+      "category": "retail_fmcg",
+      "website": "https://www.retail.ro/",
+      "articles": []
+    },
+    {
+      "id": "retailarena",
+      "name": "RetailArena.ro",
+      "country": "România",
+      "category": "retail_fmcg",
+      "website": "https://retailarena.ro/",
+      "articles": []
+    },
+    {
+      "id": "pigprogress",
+      "name": "Pig Progress",
+      "country": "Olanda / Global",
+      "category": "pork_industry",
+      "website": "https://www.foodagribusiness.world/pigs/",
+      "articles": []
+    },
+    {
+      "id": "pig333",
+      "name": "pig333",
+      "country": "Spania / Global",
+      "category": "pork_industry",
+      "website": "https://www.3tres3.com/en",
+      "articles": []
+    },
+    {
+      "id": "euromeatnews",
+      "name": "EuroMeatNews",
+      "country": "Spania / Global",
+      "category": "pork_industry",
+      "website": "https://euromeatnews.com",
+      "articles": []
+    },
+    {
+      "id": "meatmanagement",
+      "name": "Meat Management",
+      "country": "Marea Britanie",
+      "category": "pork_industry",
+      "website": "https://meatmanagement.com",
+      "articles": []
+    },
+    {
+      "id": "eurocarne",
+      "name": "Eurocarne",
+      "country": "Spania / UE",
+      "category": "pork_industry",
+      "website": "https://eurocarne.com",
+      "articles": [
+        {
+          "id": "eurocarne-dae09263",
+          "title": "ElPozo, Ganados Nestares y Costa Food Meat ganan los premios PronosPorc 2026 de Mercolleida Pedro Olivares, de ElPozo Alimentación (Murcia), Javier Nestares, de Ganados Nestares (La Rioja), y Pere Riera, de Costa Food... Más información",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/73048/kw/ElPozo%2C+Ganados+Nestares+y+Costa+Food+Meat+ganan+los+premios+PronosPorc+2026+de+Mercolleida",
+          "source": "Eurocarne"
+        },
+        {
+          "id": "eurocarne-539fd24f",
+          "title": "Federico Beltrán, presidente de Famadesa, gana el PronosPorc de Plata de Mercolleida en cerdo blanco",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/73061/kw/Federico+Beltr%C3%A1n%2C+presidente+de+Famadesa%2C+gana+el+PronosPorc+de+Plata+de+Mercolleida+en+cerdo+blanco",
+          "source": "Eurocarne"
+        },
+        {
+          "id": "eurocarne-3e659f9c",
+          "title": "UE-India: el Consejo autoriza la firma de un histórico acuerdo de libre comercio",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/73056/kw/UE-India%3A+el+Consejo+autoriza+la+firma+de+un+hist%C3%B3rico+acuerdo+de+libre+comercio",
+          "source": "Eurocarne"
+        },
+        {
+          "id": "eurocarne-06bed21b",
+          "title": "La CE prevé menos vacuno, porcino y ovino y más carne de ave de cara a 2035 La Comisión Europea prevé que la producción de carne de vacuno, porcino y ovino y caprino de la UE siga cayendo hasta 2035. Solo... Más información",
+          "published_at": "10.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "10.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/73007/kw/La+CE+prev%C3%A9+menos+vacuno%2C+porcino+y+ovino+y+m%C3%A1s+carne+de+ave+de+cara+a%26nbsp%3B2035",
+          "source": "Eurocarne"
+        },
+        {
+          "id": "eurocarne-82b32687",
+          "title": "Celebrar la Navidad con Foie Gras español: qué comprar y cómo servirlo",
+          "published_at": "10.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "10.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/73021/kw/Celebrar+la+Navidad+con+Foie+Gras+espa%C3%B1ol%3A+qu%C3%A9+comprar+y+c%C3%B3mo+servirlo",
+          "source": "Eurocarne"
+        },
+        {
+          "id": "eurocarne-370c6342",
+          "title": "La industria de alimentación y bebidas supera el medio millón de afiliados, reforzando la creación de empleo",
+          "published_at": "10.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "10.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/73019/kw/La+industria+de+alimentaci%C3%B3n+y+bebidas+supera+el+medio+mill%C3%B3n+de+afiliados%2C%26nbsp%3Breforzando+la+creaci%C3%B3n+de+empleo%26nbsp%3B",
+          "source": "Eurocarne"
+        },
+        {
+          "id": "eurocarne-b1691906",
+          "title": "CharcutExpo 2027 dibujará el futuro de una charcutería más innovadora, rentable y competitiva",
+          "published_at": "09.12.2026",
+          "collected_at": "09.12.2026, 19:04",
+          "verified_at": "09.12.2026, 19:04",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/73020/kw/CharcutExpo+2027+dibujar%C3%A1+el+futuro+de+una+charcuter%C3%ADa+m%C3%A1s+innovadora%2C+rentable+y+competitiva",
+          "source": "Eurocarne"
+        },
+        {
+          "id": "eurocarne-cf0b6513",
+          "title": "El 90 % de los consumidores ha incorporado nuevos productos a su compra recientemente",
+          "published_at": "09.12.2026",
+          "collected_at": "09.12.2026, 19:04",
+          "verified_at": "09.12.2026, 19:04",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/73010/kw/El+90+%25+de+los+consumidores+ha+incorporado+nuevos+productos+a+su+compra+recientemente",
+          "source": "Eurocarne"
+        },
+        {
+          "id": "eurocarne-1f093885",
+          "title": "Perú permitirá importar productos porcinos de zonas libres de PPA de España e Italia El Servicio Nacional de Sanidad Agraria (Senasa) de Perú ha modificado la prohibición que mantenía desde 2019 sobre la... Más información",
+          "published_at": "08.12.2026",
+          "collected_at": "08.12.2026, 18:10",
+          "verified_at": "08.12.2026, 18:10",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/72994/kw/Per%C3%BA+permitir%C3%A1+importar+productos+porcinos+de+zonas+libres+de+PPA+de+Espa%C3%B1a+e+Italia",
+          "source": "Eurocarne"
+        },
+        {
+          "id": "eurocarne-bb241c4a",
+          "title": "Castilla y León reduce en torno a un 30 % los coeficientes de producción de purines en porcino",
+          "published_at": "08.12.2026",
+          "collected_at": "08.12.2026, 18:10",
+          "verified_at": "08.12.2026, 18:10",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/73004/kw/Castilla+y+Le%C3%B3n+reduce+en+torno+a+un+30+%25+los+coeficientes+de+producci%C3%B3n+de+purines+en+porcino",
+          "source": "Eurocarne"
+        },
+        {
+          "id": "eurocarne-1b600faf",
+          "title": "Una tesis doctoral aporta nuevas herramientas para mejorar la producción del cerdo ibérico en extensivo",
+          "published_at": "08.12.2026",
+          "collected_at": "08.12.2026, 18:10",
+          "verified_at": "08.12.2026, 18:10",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "08.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/72999/kw/Una+tesis+doctoral+aporta+nuevas+herramientas+para+mejorar+la+producci%C3%B3n+del+cerdo+ib%C3%A9rico+en+extensivo",
+          "source": "Eurocarne"
+        },
+        {
+          "id": "eurocarne-62503000",
+          "title": "El reto solidario patrocinado por Incarlopsa recauda más de 12.000 euros contra el cáncer infantil",
+          "published_at": "07.12.2026",
+          "collected_at": "07.12.2026, 18:24",
+          "verified_at": "07.12.2026, 18:24",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "07.12.2026",
+          "summary": "Noutăți și reglementări din sectorul european al cărnii și procesării.",
+          "url": "https://eurocarne.com/noticias/codigo/72997/kw/El+reto+solidario+patrocinado+por+Incarlopsa+recauda+m%C3%A1s+de+12.000+euros+contra+el+c%C3%A1ncer+infantil",
+          "source": "Eurocarne"
+        }
+      ]
+    },
+    {
+      "id": "frs",
+      "name": "FRS – Food Retail & Service",
+      "country": "Spania / UE",
+      "category": "pork_industry",
+      "website": "https://www.foodretail.es/",
+      "articles": [
+        {
+          "id": "frs-504afda9",
+          "title": "Los repartidores de delivery amenazan con una huelga general en toda España",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "Evoluția retailului alimentar și a formatelor de proximitate în Europa.",
+          "url": "https://www.foodretail.es/retailers/los-repartidores-de-delivery-amenazan-con-una-huelga-general-en-toda-espana.html",
+          "source": "FRS – Food Retail & Service"
+        },
+        {
+          "id": "frs-0e4c40e4",
+          "title": "Grupo Cuevas reabre su Spar de El Entrego (Asturias) tras invertir un millón de euros",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "Evoluția retailului alimentar și a formatelor de proximitate în Europa.",
+          "url": "https://www.foodretail.es/retailers/grupo-cuevas-reabre-su-spar-de-el-entrego-asturias-tras-invertir-un-millon-de-euros.html",
+          "source": "FRS – Food Retail & Service"
+        },
+        {
+          "id": "frs-317020fb",
+          "title": "4 La Sirena busca ubicaciones en Zaragoza para proseguir su expansión en Aragón",
+          "published_at": "11.12.2026",
+          "collected_at": "11.12.2026, 18:36",
+          "verified_at": "11.12.2026, 18:36",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "11.12.2026",
+          "summary": "Evoluția retailului alimentar și a formatelor de proximitate în Europa.",
+          "url": "https://www.foodretail.es/retailers/la-sirena-busca-ubicaciones-en-zaragoza-para-proseguir-su-expansion-en-aragon.html",
+          "source": "FRS – Food Retail & Service"
+        },
+        {
+          "id": "frs-007d9973",
+          "title": "El Corte Inglés presenta su campaña de platos preparados para esta Navidad",
+          "published_at": "09.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "Evoluția retailului alimentar și a formatelor de proximitate în Europa.",
+          "url": "https://www.foodretail.es/retailers/el-corte-ingles-presenta-su-campana-de-platos-preparados-para-esta-navidad.html",
+          "source": "FRS – Food Retail & Service"
+        },
+        {
+          "id": "frs-2e124172",
+          "title": "Pepco factura 4.558 millones en 2026, un 8,9% más",
+          "published_at": "09.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "Evoluția retailului alimentar și a formatelor de proximitate în Europa.",
+          "url": "https://www.foodretail.es/retailers/pepco-factura-4558-millones-en-2026-un-89-mas.html",
+          "source": "FRS – Food Retail & Service"
+        },
+        {
+          "id": "frs-3275e0ec",
+          "title": "Grupo Upper renueva su supermercado Eurospar de la calle Trafalgar en Cartagena (Murcia)",
+          "published_at": "09.12.2026",
+          "collected_at": "10.12.2026, 09:00",
+          "verified_at": "10.12.2026, 09:00",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "09.12.2026",
+          "summary": "Evoluția retailului alimentar și a formatelor de proximitate în Europa.",
+          "url": "https://www.foodretail.es/retailers/grupo-upper-renueva-su-supermercado-eurospar-de-la-calle-trafalgar-en-cartagena-murcia.html",
+          "source": "FRS – Food Retail & Service"
+        },
+        {
+          "id": "frs-b8de5a6d",
+          "title": "4 Bruselas quiere limitar el uso del precio recomendado en la publicidad de descuentos",
+          "published_at": "05.12.2026",
+          "collected_at": "08.12.2026, 18:10",
+          "verified_at": "08.12.2026, 18:10",
+          "updated_at": "11.12.2026, 18:36",
+          "verification_status": "VERIFIED",
+          "confirmation_level": "CONFIRMAT SECUNDAR",
+          "source_hierarchy": "NIVEL_2_SECUNDAR",
+          "fallback_active": false,
+          "date": "05.12.2026",
+          "summary": "Evoluția retailului alimentar și a formatelor de proximitate în Europa.",
+          "url": "https://www.foodretail.es/retailers/bruselas-quiere-limitar-el-uso-del-precio-recomendado-en-la-publicidad-de-descuentos.html",
+          "source": "FRS – Food Retail & Service"
+        }
+      ]
+    }
+  ],
+  "competitive_intelligence": {
+    "release_id": "2026/WK50_29941421",
+    "promo_week": "WK50",
+    "promo_year": 2026,
+    "promo_period": "07–13 DEC 2026",
+    "active_offers_only": true,
+    "synchronized_at_utc": "2026-12-11T16:36:44.252978+00:00",
+    "executive_summary": "WK50 2026 (07–13 DEC 2026): 3 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Spată porc f.o. 13,99 lei/kg; Kaufland: Piept pui dezosat 27,90 lei/kg; Lidl: Piept pui dezosat 27,90 lei/kg (card) / 33,50 lei/kg (std)",
+    "top_signals": [
+      {
+        "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+        "date": "2026-12-10",
+        "type": "PRICE_LEADERSHIP",
+        "signal": "Kaufland: Spată porc f.o. 13,99 lei/kg",
+        "impact": "Minim intre ofertele verificate pentru acest KVI; reducere catalog"
+      },
+      {
+        "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+        "date": "2026-12-10",
+        "type": "PRICE_LEADERSHIP",
+        "signal": "Kaufland: Piept pui dezosat 27,90 lei/kg",
+        "impact": "Minim intre ofertele verificate pentru acest KVI; reducere catalog"
+      },
+      {
+        "source": "https://www.lidl.ro/p/piept-de-pui-dezosat-fara-piele/p11595625",
+        "date": "2026-12-10",
+        "type": "PRICE_LEADERSHIP",
+        "signal": "Lidl: Piept pui dezosat 27,90 lei/kg (card) / 33,50 lei/kg (std)",
+        "impact": "Minim intre ofertele verificate pentru acest KVI; pret cu card Lidl Plus"
+      }
+    ],
+    "retailer_dashboard": [
+      {
+        "retailer": "Lidl",
+        "aggressiveness": "N/V",
+        "primary_mechanic": "pret cu card Lidl Plus",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat 27,90 lei/kg (card) / 33,50 lei/kg (std)",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "1 oferte verificate in WK50; diferentele de card si valabilitate raman distincte."
+      },
+      {
+        "retailer": "Kaufland",
+        "aggressiveness": "N/V",
+        "primary_mechanic": "reducere catalog",
+        "lead_kvi_price": "Spată porc f.o. 13,99 lei/kg | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat 27,90 lei/kg",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "2 oferte verificate in WK50; diferentele de card si valabilitate raman distincte."
+      },
+      {
+        "retailer": "Penny",
+        "aggressiveness": "N/V",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "0 oferte verificate in WK50; diferentele de card si valabilitate raman distincte."
+      },
+      {
+        "retailer": "Carrefour",
+        "aggressiveness": "N/V",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "0 oferte verificate in WK50; diferentele de card si valabilitate raman distincte."
+      },
+      {
+        "retailer": "Profi",
+        "aggressiveness": "N/V",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Neinclus în matricea promoțională 5×5",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "0 oferte verificate in WK50; diferentele de card si valabilitate raman distincte."
+      },
+      {
+        "retailer": "Auchan",
+        "aggressiveness": "N/V",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "0 oferte verificate in WK50; diferentele de card si valabilitate raman distincte."
+      },
+      {
+        "retailer": "Mega Image",
+        "aggressiveness": "N/V",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Neinclus în matricea promoțională 5×5",
+        "private_brand_share": "N/V — fara date validate",
+        "positioning_note": "0 oferte verificate in WK50; diferentele de card si valabilitate raman distincte."
+      }
+    ],
+    "viral_alerts": [],
+    "strategic_insights": [
+      {
+        "id": "price-intelligence",
+        "title": "PRICE INTELLIGENCE",
+        "domain": "Preturi verificate",
+        "insight": "WK50 2026 (07–13 DEC 2026): 3 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Spată porc f.o. 13,99 lei/kg; Kaufland: Piept pui dezosat 27,90 lei/kg; Lidl: Piept pui dezosat 27,90 lei/kg (card) / 33,50 lei/kg (std)",
+        "business_implication": "Comparati preturile numai pentru produse si conditii echivalente.",
+        "tactical_opportunity": "Verificati disponibilitatea si marja inainte de o reactie de pret.",
+        "recommended_action": "Folositi ofertele verificate; pastrati N/V pentru restul.",
+        "source_and_date": "Promo Weekly WK50/2026 · 2026/WK50_29941421"
+      }
+    ]
+  },
+  "dataset_sha256": "62d85492ad71741de2a3c5ff156bce26928d2f6724f68d208d1eac8a65a0e4a1"
+}
