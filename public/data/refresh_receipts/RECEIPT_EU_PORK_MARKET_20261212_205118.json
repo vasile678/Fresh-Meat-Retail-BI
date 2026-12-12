@@ -1,0 +1,74 @@
+{
+  "schema_version": "2.0-refresh-audit-receipt",
+  "execution_id": "EXEC_EU_PORK_MARKET_20261212_205118_24df61",
+  "module": "eu_pork_market",
+  "module_title": "EU Pork Market",
+  "started_at_bucharest": "12.12.2026 20:51:15",
+  "completed_at_bucharest": "12.12.2026 20:51:18",
+  "started_at_iso": "2026-12-12T20:51:15.541618+02:00",
+  "completed_at_iso": "2026-12-12T20:51:18.236601+02:00",
+  "duration_seconds": 2.69,
+  "sources_checked": [
+    "schweine.net",
+    "3tres3"
+  ],
+  "sources_unavailable": [
+    "ISN / Internet Pig Auction",
+    "Netherlands Vion",
+    "Denmark Danish Crown",
+    "Poland (ZMI) Class E",
+    "ISN / Internet Pig Auction: No validated auction series"
+  ],
+  "primary_sources": [
+    "schweine.net"
+  ],
+  "secondary_sources": [
+    "3tres3"
+  ],
+  "classification_counts": {
+    "confirmat_primar": 0,
+    "confirmat_secundar": 4,
+    "neconfirmat": 4,
+    "indisponibil": 0
+  },
+  "fallback_events": [
+    {
+      "entity": "Germany VEZG",
+      "primary": "Germany - VEZG",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    },
+    {
+      "entity": "Spain Mercolleida",
+      "primary": "Mercolleida",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    },
+    {
+      "entity": "Italy CUN 156–200 kg",
+      "primary": "CUN - 156/200 kg",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    },
+    {
+      "entity": "France MPB",
+      "primary": "France - MPF",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    }
+  ],
+  "is_fallback_engaged": true,
+  "new_or_modified_items_count": 5,
+  "status": "ACTUALIZAT",
+  "status_label": "Noutăți Confirmate",
+  "last_check_bucharest": "12.12.2026 20:51:18",
+  "last_data_update_bucharest": "12.12.2026 20:51:18",
+  "dataset_sha256": "f26701e416fea14b6f16749e5ffadbc6777aba38af35b3ecbdeeb4fc79d6458e",
+  "errors": [],
+  "metadata": {
+    "week": "WK50",
+    "year": 2026,
+    "benchmarks_count": 8,
+    "is_fallback_engaged": true
+  }
+}

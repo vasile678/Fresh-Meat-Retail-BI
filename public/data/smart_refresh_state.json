@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "12.12.2026 10:52:06",
+  "last_updated_at": "12.12.2026 20:51:18",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
@@ -54,22 +54,22 @@
     },
     "eu_pork_market": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_EU_PORK_MARKET_20261204_225943_7630e0",
+      "execution_id": "EXEC_EU_PORK_MARKET_20261212_205118_24df61",
       "module": "eu_pork_market",
       "module_title": "EU Pork Market",
-      "started_at_bucharest": "04.12.2026 22:59:40",
-      "completed_at_bucharest": "04.12.2026 22:59:43",
-      "started_at_iso": "2026-12-04T22:59:40.740701+02:00",
-      "completed_at_iso": "2026-12-04T22:59:43.347564+02:00",
-      "duration_seconds": 2.61,
+      "started_at_bucharest": "12.12.2026 20:51:15",
+      "completed_at_bucharest": "12.12.2026 20:51:18",
+      "started_at_iso": "2026-12-12T20:51:15.541618+02:00",
+      "completed_at_iso": "2026-12-12T20:51:18.236601+02:00",
+      "duration_seconds": 2.69,
       "sources_checked": [
         "schweine.net",
         "3tres3"
       ],
       "sources_unavailable": [
         "ISN / Internet Pig Auction",
-        "Italy CUN 156–200 kg",
         "Netherlands Vion",
+        "Denmark Danish Crown",
         "Poland (ZMI) Class E",
         "ISN / Internet Pig Auction: No validated auction series"
       ],
@@ -99,8 +99,8 @@
           "reason": "Dated secondary quotation"
         },
         {
-          "entity": "Denmark Danish Crown",
-          "primary": "Danish Crown",
+          "entity": "Italy CUN 156–200 kg",
+          "primary": "CUN - 156/200 kg",
           "secondary": "3tres3",
           "reason": "Dated secondary quotation"
         },
@@ -112,15 +112,15 @@
         }
       ],
       "is_fallback_engaged": true,
-      "new_or_modified_items_count": 8,
+      "new_or_modified_items_count": 5,
       "status": "ACTUALIZAT",
       "status_label": "Noutăți Confirmate",
-      "last_check_bucharest": "04.12.2026 22:59:43",
-      "last_data_update_bucharest": "04.12.2026 22:59:43",
-      "dataset_sha256": "c0d8cbadf583f477dfb2019edf928818b703e63b39bdd5ee7036c853bdd8e519",
+      "last_check_bucharest": "12.12.2026 20:51:18",
+      "last_data_update_bucharest": "12.12.2026 20:51:18",
+      "dataset_sha256": "f26701e416fea14b6f16749e5ffadbc6777aba38af35b3ecbdeeb4fc79d6458e",
       "errors": [],
       "metadata": {
-        "week": "WK49",
+        "week": "WK50",
         "year": 2026,
         "benchmarks_count": 8,
         "is_fallback_engaged": true
