@@ -10,6 +10,8 @@ on:
     # cu sesiunile de închidere ale burselor (inclusiv Mercolleida ~13:00 CET și CUN ~11:00 CET).
     - cron: '0 6,7,11,12,13,14 * * 4'
     - cron: '37 7-21 * * 4'
+    # Recovery runs on Friday and Saturday if Thursday execution was delayed.
+    - cron: '17 8,14 * * 5,6'
   workflow_dispatch:
   repository_dispatch:
     types: [on_demand_eu_pork, on_demand_eu_pork_market]
@@ -53,7 +55,7 @@ jobs:
           if is_forced:
               print('Execuție manuală solicitată (workflow_dispatch). Se continuă verificarea.')
               should_run = True
-          elif hour >= 9:
+          elif now.weekday() in (3, 4, 5):
               print(f'Fereastra programată {hour}:00 Europe/Bucharest confirmată (colectare sesiune bursă).')
               should_run = True
           else:
