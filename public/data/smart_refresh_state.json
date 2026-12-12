@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "11.12.2026 18:36:44",
+  "last_updated_at": "12.12.2026 10:52:06",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
@@ -128,14 +128,14 @@
     },
     "retail_media_monitor": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20261211_183644_833448",
+      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20261212_105206_17bedd",
       "module": "retail_media_monitor",
       "module_title": "Retail Media Monitor",
-      "started_at_bucharest": "11.12.2026 18:36:31",
-      "completed_at_bucharest": "11.12.2026 18:36:44",
-      "started_at_iso": "2026-12-11T18:36:31.381127+02:00",
-      "completed_at_iso": "2026-12-11T18:36:44.277631+02:00",
-      "duration_seconds": 12.9,
+      "started_at_bucharest": "12.12.2026 10:51:55",
+      "completed_at_bucharest": "12.12.2026 10:52:06",
+      "started_at_iso": "2026-12-12T10:51:55.319717+02:00",
+      "completed_at_iso": "2026-12-12T10:52:06.109854+02:00",
+      "duration_seconds": 10.79,
       "sources_checked": [
         "Revista Progresiv",
         "Revista Piața",
@@ -202,16 +202,16 @@
       },
       "fallback_events": [],
       "is_fallback_engaged": true,
-      "new_or_modified_items_count": 21,
+      "new_or_modified_items_count": 1,
       "status": "ACTUALIZAT",
       "status_label": "Noutăți Confirmate",
-      "last_check_bucharest": "11.12.2026 18:36:44",
-      "last_data_update_bucharest": "11.12.2026 18:36:44",
-      "dataset_sha256": "62d85492ad71741de2a3c5ff156bce26928d2f6724f68d208d1eac8a65a0e4a1",
+      "last_check_bucharest": "12.12.2026 10:52:06",
+      "last_data_update_bucharest": "12.12.2026 10:52:06",
+      "dataset_sha256": "cbe66c80df5be71788c943b3a2b67120a266db977549f40e8819c5b08a378c21",
       "errors": [],
       "metadata": {
-        "edition_date": "11.12.2026",
-        "edition_time": "18:36",
+        "edition_date": "12.12.2026",
+        "edition_time": "10:51",
         "total_verified_articles": 56,
         "is_fallback_engaged": false
       }

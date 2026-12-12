@@ -1,12 +1,12 @@
 {
-  "execution_date": "11.12.2026",
-  "start_time_bucharest": "2026-12-11 18:36:31",
-  "end_time_bucharest": "2026-12-11 18:36:42",
-  "start_time_iso": "2026-12-11T18:36:31.381127+02:00",
-  "end_time_iso": "2026-12-11T18:36:42.015454+02:00",
-  "duration_seconds": 10.63,
+  "execution_date": "12.12.2026",
+  "start_time_bucharest": "2026-12-12 10:51:55",
+  "end_time_bucharest": "2026-12-12 10:52:04",
+  "start_time_iso": "2026-12-12T10:51:55.319717+02:00",
+  "end_time_iso": "2026-12-12T10:52:04.239057+02:00",
+  "duration_seconds": 8.92,
   "total_publications": 14,
-  "total_new_articles_accepted": 18,
+  "total_new_articles_accepted": 1,
   "total_verified_articles": 56,
   "publications_audit": [
     {
@@ -54,29 +54,8 @@
       "website": "https://modernbuyer.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 4,
-      "new_accepted": [
-        {
-          "title": "Viorica Lăudescu, Carrefour: “Am pregătit pentru finalul de an un mix de campanii ingenioase și experiențe care aduc oamenii împreună”",
-          "published_at": "11.12.2026",
-          "url": "https://modernbuyer.ro/viorica-laudescu-carrefour-am-pregatit-pentru-finalul-de-an-un-mix-de-campanii-ingenioase-si-experiente-care-aduc-oamenii-impreuna/"
-        },
-        {
-          "title": "CIRIO împlinește 170 de ani, iar povestea sa continuă în România printr-un parteneriat de peste trei decenii cu Nordic",
-          "published_at": "11.12.2026",
-          "url": "https://modernbuyer.ro/cirio-implineste-170-de-ani-iar-povestea-sa-continua-in-romania-printr-un-parteneriat-de-peste-trei-decenii-cu-nordic/"
-        },
-        {
-          "title": "Construcția TRANSAVIA Pet Food este finalizată. Ce urmează pentru cea mai mare fabrică de hrană pentru animale din România?",
-          "published_at": "11.12.2026",
-          "url": "https://modernbuyer.ro/cosntructia-transavia-pet-food-este-finalizata-ce-urmeaza-pentru-cea-mai-mare-fabrica-de-hrana-pentru-animale-din-romania/"
-        },
-        {
-          "title": "Loialitate dincolo de preț: Ce este relevant pentru cei 4,2 milioane de utilizatori PENNY Card",
-          "published_at": "10.12.2026",
-          "url": "https://modernbuyer.ro/loializare-prin-penny-card/"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 9,
@@ -88,43 +67,18 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 6,
+      "new_articles_count": 1,
       "new_accepted": [
         {
-          "title": "Diana Supermarket aduce la Potcoava, în județul Olt, confortul unui supermarket modern",
-          "published_at": "11.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/diana-supermarket-potcoava-supermarket.html"
-        },
-        {
-          "title": "McDonald’s continuă expansiunea la nivel național cu un nou restaurant în Constanța",
-          "published_at": "11.12.2026",
-          "url": "https://www.retail-fmcg.ro/food-service/mcdonalds-restaurant-constanta.html"
-        },
-        {
-          "title": "TRANSAVIA finalizează construcția și echiparea celei mai mari fabrici de hrană pentru animale de companie din România, după o investiție de peste 200 de milioane de euro",
-          "published_at": "11.12.2026",
-          "url": "https://www.retail-fmcg.ro/fmcg/transavia-fabrica-de-hrana-pentru-animale-de-companie.html"
-        },
-        {
-          "title": "Alimentation Couche-Tard preia controlul Żabka Group, proprietarul Froo România. Rețeaua locală intră într-o nouă etapă de dezvoltare",
-          "published_at": "10.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/alimentation-couche-tard-preia-controlul-zabka-group-proprietarul-froo.html"
-        },
-        {
-          "title": "BIPA lansează aplicația mobilă în România, cu reduceri exclusive în fiecare săptămână",
-          "published_at": "10.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/bipa-aplicatia-mobila-romania-reduceri-exclusive.html"
-        },
-        {
-          "title": "Kaufland deschide un magazin în complexul Family Market din comuna Tomești, județul Iași",
-          "published_at": "10.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/kaufland-magazin-complexul-family-market-tomesti-iasi.html"
+          "title": "Retail & FMCG – Sinteza Săptămânii 7 – 11 decembrie 2026",
+          "published_at": "12.12.2026",
+          "url": "https://www.retail-fmcg.ro/analize/retail-fmcg-retail-fmcg-sinteza-11-decembrie-2026.html"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "11.12.2026"
+      "latest_published_at": "12.12.2026"
     },
     {
       "pub_id": "meatmilk",
@@ -132,19 +86,8 @@
       "website": "https://www.meat-milk.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 2,
-      "new_accepted": [
-        {
-          "title": "Prețul laptelui crește în România, dar rămâne sub media UE. Untul și laptele praf merg în direcții diferite",
-          "published_at": "11.12.2026",
-          "url": "https://www.meat-milk.ro/article/pretul-laptelui-creste-in-romania-dar-ramane-sub-media-ue-untul-si-laptele-praf-merg-in-directii-diferite-ZKZo4nxu"
-        },
-        {
-          "title": "Prețul porcului: România recuperează săptămânal, dar rămâne sub nivelul de anul trecut",
-          "published_at": "11.12.2026",
-          "url": "https://www.meat-milk.ro/article/pretul-porcului-romania-recupereaza-saptamanal-dar-ramane-sub-nivelul-de-anul-trecut-wHb2QMR3"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 10,
@@ -234,28 +177,12 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
-      "new_accepted": [
-        {
-          "title": "ElPozo, Ganados Nestares y Costa Food Meat ganan los premios PronosPorc 2026 de Mercolleida Pedro Olivares, de ElPozo Alimentación (Murcia), Javier Nestares, de Ganados Nestares (La Rioja), y Pere Riera, de Costa Food... Más información",
-          "published_at": "11.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73048/kw/ElPozo%2C+Ganados+Nestares+y+Costa+Food+Meat+ganan+los+premios+PronosPorc+2026+de+Mercolleida"
-        },
-        {
-          "title": "Federico Beltrán, presidente de Famadesa, gana el PronosPorc de Plata de Mercolleida en cerdo blanco",
-          "published_at": "11.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73061/kw/Federico+Beltr%C3%A1n%2C+presidente+de+Famadesa%2C+gana+el+PronosPorc+de+Plata+de+Mercolleida+en+cerdo+blanco"
-        },
-        {
-          "title": "UE-India: el Consejo autoriza la firma de un histórico acuerdo de libre comercio",
-          "published_at": "11.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73056/kw/UE-India%3A+el+Consejo+autoriza+la+firma+de+un+hist%C3%B3rico+acuerdo+de+libre+comercio"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "11.12.2026"
+      "latest_published_at": "12.12.2026"
     },
     {
       "pub_id": "frs",
@@ -263,24 +190,8 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
-      "new_accepted": [
-        {
-          "title": "Los repartidores de delivery amenazan con una huelga general en toda España",
-          "published_at": "11.12.2026",
-          "url": "https://www.foodretail.es/retailers/los-repartidores-de-delivery-amenazan-con-una-huelga-general-en-toda-espana.html"
-        },
-        {
-          "title": "Grupo Cuevas reabre su Spar de El Entrego (Asturias) tras invertir un millón de euros",
-          "published_at": "11.12.2026",
-          "url": "https://www.foodretail.es/retailers/grupo-cuevas-reabre-su-spar-de-el-entrego-asturias-tras-invertir-un-millon-de-euros.html"
-        },
-        {
-          "title": "4 La Sirena busca ubicaciones en Zaragoza para proseguir su expansión en Aragón",
-          "published_at": "11.12.2026",
-          "url": "https://www.foodretail.es/retailers/la-sirena-busca-ubicaciones-en-zaragoza-para-proseguir-su-expansion-en-aragon.html"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 7,
