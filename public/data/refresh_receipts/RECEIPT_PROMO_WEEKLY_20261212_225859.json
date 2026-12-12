@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0-refresh-audit-receipt",
+  "execution_id": "EXEC_PROMO_WEEKLY_20261212_225859_f25c5a",
+  "module": "promo_weekly",
+  "module_title": "Promo Weekly",
+  "started_at_bucharest": "12.12.2026 22:58:53",
+  "completed_at_bucharest": "12.12.2026 22:58:59",
+  "started_at_iso": "2026-12-12T22:58:53.800175+02:00",
+  "completed_at_iso": "2026-12-12T22:58:59.178351+02:00",
+  "duration_seconds": 5.38,
+  "sources_checked": [
+    "Lidl Schwarz Digital Leaflets API",
+    "Kaufland Embedded Meat Offers",
+    "PENNY Nuxt SSR & Tile Extractor",
+    "Carrefour Campaign Payload Ingestion",
+    "Auchan VTEX Schema.org Extractor"
+  ],
+  "sources_unavailable": [],
+  "primary_sources": [
+    "Auchan România (Oficial)",
+    "Carrefour România (Oficial)",
+    "Kaufland România (Oficial)",
+    "Lidl România (Oficial)",
+    "PENNY România (Oficial)"
+  ],
+  "secondary_sources": [],
+  "classification_counts": {
+    "confirmat_primar": 3,
+    "confirmat_secundar": 0,
+    "neconfirmat": 0,
+    "indisponibil": 22
+  },
+  "fallback_events": [],
+  "is_fallback_engaged": false,
+  "new_or_modified_items_count": 3,
+  "status": "NOUTATI_CONFIRMATE",
+  "status_label": "Noutăți Confirmate",
+  "last_check_bucharest": "12.12.2026 22:58:59",
+  "last_data_update_bucharest": "12.12.2026 22:58:59",
+  "dataset_sha256": "f3d2742087af087c6890be57507f4f216f8c33775b6eccc46e99e2db07e88f56",
+  "errors": [],
+  "metadata": {
+    "target_week": "WK50",
+    "target_year": 2026,
+    "verified_count": 3,
+    "coverage": "25/25",
+    "is_fallback_engaged": false
+  }
+}
