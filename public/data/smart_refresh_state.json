@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "13.12.2026 16:45:48",
+  "last_updated_at": "13.12.2026 22:14:46",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_PROMO_WEEKLY_20261212_225859_f25c5a",
+      "execution_id": "EXEC_PROMO_WEEKLY_20261213_221446_180fa2",
       "module": "promo_weekly",
       "module_title": "Promo Weekly",
-      "started_at_bucharest": "12.12.2026 22:58:53",
-      "completed_at_bucharest": "12.12.2026 22:58:59",
-      "started_at_iso": "2026-12-12T22:58:53.800175+02:00",
-      "completed_at_iso": "2026-12-12T22:58:59.178351+02:00",
-      "duration_seconds": 5.38,
+      "started_at_bucharest": "13.12.2026 22:14:40",
+      "completed_at_bucharest": "13.12.2026 22:14:46",
+      "started_at_iso": "2026-12-13T22:14:40.543191+02:00",
+      "completed_at_iso": "2026-12-13T22:14:46.845280+02:00",
+      "duration_seconds": 6.3,
       "sources_checked": [
         "Lidl Schwarz Digital Leaflets API",
         "Kaufland Embedded Meat Offers",
@@ -40,9 +40,9 @@
       "new_or_modified_items_count": 3,
       "status": "NOUTATI_CONFIRMATE",
       "status_label": "Noutăți Confirmate",
-      "last_check_bucharest": "12.12.2026 22:58:59",
-      "last_data_update_bucharest": "12.12.2026 22:58:59",
-      "dataset_sha256": "f3d2742087af087c6890be57507f4f216f8c33775b6eccc46e99e2db07e88f56",
+      "last_check_bucharest": "13.12.2026 22:14:46",
+      "last_data_update_bucharest": "13.12.2026 22:14:46",
+      "dataset_sha256": "4380ebaf164c6fc1e54e23f9f4a6768eef6bf652b0131cb3ad3070666b9e077b",
       "errors": [],
       "metadata": {
         "target_week": "WK50",

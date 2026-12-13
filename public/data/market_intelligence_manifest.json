@@ -1,16 +1,16 @@
 {
   "schema_version": "2.0-market-intelligence-manifest",
   "platform_policy": "ALWAYS_SHOW_LATEST_VERIFIED_MARKET_INTELLIGENCE",
-  "generated_at_utc": "2026-12-13T16:45:48.425802+02:00",
+  "generated_at_utc": "2026-12-13T22:14:46.839122+02:00",
   "execution_timezone": "Europe/Bucharest",
   "modules": {
     "promo_weekly": {
       "module_id": "promo_weekly",
       "title": "Promo Weekly",
       "schedule": "Luni, 09:00 Europe/Bucharest",
-      "last_verified_update": "12.12.2026 22:58:59",
-      "last_check_bucharest": "12.12.2026 22:58:59",
-      "last_data_update_bucharest": "12.12.2026 22:58:59",
+      "last_verified_update": "13.12.2026 22:14:46",
+      "last_check_bucharest": "13.12.2026 22:14:46",
+      "last_data_update_bucharest": "13.12.2026 22:14:46",
       "refresh_status": "NOUTATI_CONFIRMATE",
       "refresh_status_label": "Noutăți Confirmate",
       "updated_date": "12.12.2026",
@@ -21,7 +21,7 @@
       "status": "RELEASE_PASS",
       "data_file": "/data/bi_dashboard_export.json",
       "active_release_file": "/data/active_release.json",
-      "dataset_sha256": "f3d2742087af087c6890be57507f4f216f8c33775b6eccc46e99e2db07e88f56",
+      "dataset_sha256": "4380ebaf164c6fc1e54e23f9f4a6768eef6bf652b0131cb3ad3070666b9e077b",
       "verified_cells_count": 25,
       "verified_retailers_count": 5,
       "classification_counts": {
@@ -65,7 +65,7 @@
       "period": "06.12.2026 – 13.12.2026 (Ultimele 7 zile)",
       "status": "ACTIVE_MONITORED",
       "data_file": "/data/retail_media_export.json",
-      "dataset_sha256": "a1589ac4d5084515d026986b87a2a759017f7770fb68905e955912e875f3332b",
+      "dataset_sha256": "0a05ce235b8b80d1b5917ff0ccf7692807ad34af3100ab185dbb2ed3dd965317",
       "verified_publications_count": 14,
       "verified_articles_count": 56
     },
