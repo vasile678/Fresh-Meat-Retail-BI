@@ -1,10 +1,10 @@
 {
-  "execution_date": "12.12.2026",
-  "start_time_bucharest": "2026-12-12 10:51:55",
-  "end_time_bucharest": "2026-12-12 10:52:04",
-  "start_time_iso": "2026-12-12T10:51:55.319717+02:00",
-  "end_time_iso": "2026-12-12T10:52:04.239057+02:00",
-  "duration_seconds": 8.92,
+  "execution_date": "13.12.2026",
+  "start_time_bucharest": "2026-12-13 16:45:39",
+  "end_time_bucharest": "2026-12-13 16:45:46",
+  "start_time_iso": "2026-12-13T16:45:39.099740+02:00",
+  "end_time_iso": "2026-12-13T16:45:46.524940+02:00",
+  "duration_seconds": 7.43,
   "total_publications": 14,
   "total_new_articles_accepted": 1,
   "total_verified_articles": 56,
@@ -67,14 +67,8 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 1,
-      "new_accepted": [
-        {
-          "title": "Retail & FMCG – Sinteza Săptămânii 7 – 11 decembrie 2026",
-          "published_at": "12.12.2026",
-          "url": "https://www.retail-fmcg.ro/analize/retail-fmcg-retail-fmcg-sinteza-11-decembrie-2026.html"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
@@ -182,7 +176,7 @@
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "12.12.2026"
+      "latest_published_at": "13.12.2026"
     },
     {
       "pub_id": "frs",
@@ -190,12 +184,18 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 1,
+      "new_accepted": [
+        {
+          "title": "3 El euro digital prepara su llegada al comercio mientras Europa refuerza la protección del efectivo",
+          "published_at": "12.12.2026",
+          "url": "https://www.foodretail.es/retailers/el-euro-digital-prepara-su-llegada-al-comercio-mientras-europa-refuerza-la-proteccion-del-efectivo.html"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 7,
-      "latest_published_at": "11.12.2026"
+      "latest_published_at": "12.12.2026"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "12.12.2026 22:58:59",
+  "last_updated_at": "13.12.2026 16:45:48",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
@@ -128,14 +128,14 @@
     },
     "retail_media_monitor": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20261212_105206_17bedd",
+      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20261213_164548_9e4f6f",
       "module": "retail_media_monitor",
       "module_title": "Retail Media Monitor",
-      "started_at_bucharest": "12.12.2026 10:51:55",
-      "completed_at_bucharest": "12.12.2026 10:52:06",
-      "started_at_iso": "2026-12-12T10:51:55.319717+02:00",
-      "completed_at_iso": "2026-12-12T10:52:06.109854+02:00",
-      "duration_seconds": 10.79,
+      "started_at_bucharest": "13.12.2026 16:45:39",
+      "completed_at_bucharest": "13.12.2026 16:45:48",
+      "started_at_iso": "2026-12-13T16:45:39.099740+02:00",
+      "completed_at_iso": "2026-12-13T16:45:48.377276+02:00",
+      "duration_seconds": 9.28,
       "sources_checked": [
         "Revista Progresiv",
         "Revista Piața",
@@ -198,20 +198,20 @@
         "confirmat_primar": 0,
         "confirmat_secundar": 56,
         "neconfirmat": 0,
-        "indisponibil": 29
+        "indisponibil": 30
       },
       "fallback_events": [],
       "is_fallback_engaged": true,
       "new_or_modified_items_count": 1,
       "status": "ACTUALIZAT",
       "status_label": "Noutăți Confirmate",
-      "last_check_bucharest": "12.12.2026 10:52:06",
-      "last_data_update_bucharest": "12.12.2026 10:52:06",
-      "dataset_sha256": "cbe66c80df5be71788c943b3a2b67120a266db977549f40e8819c5b08a378c21",
+      "last_check_bucharest": "13.12.2026 16:45:48",
+      "last_data_update_bucharest": "13.12.2026 16:45:48",
+      "dataset_sha256": "6e71955502530426e8d6f7000a61a88f98ad7253d14c475a9e8536b41d84eb88",
       "errors": [],
       "metadata": {
-        "edition_date": "12.12.2026",
-        "edition_time": "10:51",
+        "edition_date": "13.12.2026",
+        "edition_time": "16:45",
         "total_verified_articles": 56,
         "is_fallback_engaged": false
       }
