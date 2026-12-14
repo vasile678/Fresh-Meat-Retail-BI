@@ -8,7 +8,8 @@ on:
     # Rulează marți–duminică la 05:30 UTC (vară, EEST = UTC+3) și 06:30 UTC (iarnă, EET = UTC+2).
     # Pasul de verificare a orei locale asigură execuția exact la 08:30 Europe/Bucharest.
     - cron: '30 5,6 * * 0,2-6'
-    - cron: '11 8,12,16 * * *'
+    - cron: '11,41 * * * *'
+    - cron: '45 5,6 * * 1'
   workflow_dispatch:
     inputs:
       force_run:
@@ -75,7 +76,7 @@ jobs:
           if is_forced:
               print('Execuție forțată / manuală (workflow_dispatch). Se continuă verificarea.')
               should_run = True
-          elif (hour, minute) >= (8, 30):
+          elif (hour, minute) >= ((8, 45) if now.weekday() == 0 else (8, 30)):
               print(f'Fereastra de rulare 08:30 Europe/Bucharest confirmată ({hour}:{minute:02d}). Se continuă execuția.')
               should_run = True
           else:
@@ -94,6 +95,7 @@ jobs:
       - name: Validate Pipeline Control & Commercial Conclusions Suite
         if: env.SHOULD_RUN == 'true'
         run: |
+          python3 fresh_meat_bi/test_live_promo_sources.py
           python3 fresh_meat_bi/test_weekly_pipeline.py
           python3 fresh_meat_bi/test_commercial_conclusions.py
           python3 fresh_meat_bi/test_strategic_category_intelligence.py
