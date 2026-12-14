@@ -1,13 +1,13 @@
 {
-  "execution_date": "13.12.2026",
-  "start_time_bucharest": "2026-12-13 16:45:39",
-  "end_time_bucharest": "2026-12-13 16:45:46",
-  "start_time_iso": "2026-12-13T16:45:39.099740+02:00",
-  "end_time_iso": "2026-12-13T16:45:46.524940+02:00",
-  "duration_seconds": 7.43,
+  "execution_date": "14.12.2026",
+  "start_time_bucharest": "2026-12-14 21:53:27",
+  "end_time_bucharest": "2026-12-14 21:53:37",
+  "start_time_iso": "2026-12-14T21:53:27.799539+02:00",
+  "end_time_iso": "2026-12-14T21:53:37.106081+02:00",
+  "duration_seconds": 9.31,
   "total_publications": 14,
-  "total_new_articles_accepted": 1,
-  "total_verified_articles": 56,
+  "total_new_articles_accepted": 19,
+  "total_verified_articles": 65,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -41,12 +41,38 @@
       "website": "https://www.trendshrb.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 5,
+      "new_accepted": [
+        {
+          "title": "Paralela45 a deschis anul acesta 12 agenții, investiția ridicându-se la aproape 1,5 milioane de euro",
+          "published_at": "14.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/paralela45-a-deschis-anul-acesta-12-agentii-investitia-ridicandu-se-la-aproape-15-milioane-de-euro/"
+        },
+        {
+          "title": "Popeyes a ajuns la o rețea de 30 de restaurante, în 17 localități",
+          "published_at": "14.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/popeyes-a-ajuns-la-o-retea-de-30-de-restaurante-in-17-localitati/"
+        },
+        {
+          "title": "De la tehnică la propria viziune gastronomică: experiența S.Pellegrino Young Chef Academy de la București",
+          "published_at": "14.12.2026",
+          "url": "https://www.trendshrb.ro/actual/de-la-tehnica-la-propria-viziune-gastronomica-experienta-s-pellegrino-young-chef-academy-de-la-bucuresti/"
+        },
+        {
+          "title": "Wolt lansează și în România Raportul de transparență algoritmică",
+          "published_at": "14.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/wolt-lanseaza-si-in-romania-raportul-de-transparenta-algoritmica/"
+        },
+        {
+          "title": "FreyaPOS marchează 20 de ani de activitate și prezintă un bilanț al evoluției pieței HoReCa",
+          "published_at": "14.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/freyapos-marcheaza-20-de-ani-de-activitate-si-prezinta-un-bilant-al-evolutiei-pietei-horeca/"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 6,
-      "latest_published_at": "08.12.2026"
+      "final_top3_count": 10,
+      "latest_published_at": "14.12.2026"
     },
     {
       "pub_id": "modernbuyer",
@@ -54,12 +80,28 @@
       "website": "https://modernbuyer.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "Glovo retrospectivă 2026: tendințe și particularități de consum în marile orașe ale României",
+          "published_at": "14.12.2026",
+          "url": "https://modernbuyer.ro/glovo-retrospectiva-226-tendinte-si-particularitati-de-consum-in-marile-orase-ale-romaniei/"
+        },
+        {
+          "title": "Lidl marchează 15 ani printr-un proiect artistic dedicat relației cu românii",
+          "published_at": "14.12.2026",
+          "url": "https://modernbuyer.ro/lidl-marcheaza-15-ani-printr-un-proiect-artistic-dedicat-relatiei-cu-romanii/"
+        },
+        {
+          "title": "Balkanica accelerează dezvoltarea pe piața din România",
+          "published_at": "14.12.2026",
+          "url": "https://modernbuyer.ro/balkanica-distral-accelereaza-dezvoltarea-pe-piata-din-romania/"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 9,
-      "latest_published_at": "11.12.2026"
+      "final_top3_count": 11,
+      "latest_published_at": "14.12.2026"
     },
     {
       "pub_id": "retailfmcg",
@@ -67,12 +109,28 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "Martin Gaber, CEO of BIPA Romania: 20–25 new stores in 2027 and a long-term target of 250 locations",
+          "published_at": "14.12.2026",
+          "url": "https://www.retail-fmcg.ro/english/martin-gaber-ceo-of-bipa-romania-20-25-new-stores-in-2027.html"
+        },
+        {
+          "title": "Piața de pet food din România ar putea ajunge la aproximativ 1,4 miliarde euro în 2031. Oportunități pentru producători și distribuitori",
+          "published_at": "14.12.2026",
+          "url": "https://www.retail-fmcg.ro/fmcg/pet-food/piata-de-pet-food-din-romania-14-miliarde-euro-in-2031.html"
+        },
+        {
+          "title": "BCR și METRO lansează plățile instant RoPay la casele de marcat",
+          "published_at": "14.12.2026",
+          "url": "https://www.retail-fmcg.ro/servicii/bcr-metro-platile-instant-ropay-casele-de-marcat.html"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "12.12.2026"
+      "latest_published_at": "14.12.2026"
     },
     {
       "pub_id": "meatmilk",
@@ -80,12 +138,23 @@
       "website": "https://www.meat-milk.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 2,
+      "new_accepted": [
+        {
+          "title": "Deșeurile alimentare din fabrici: ținta UE pentru 2030 și miza pentru industria cărnii și a laptelui",
+          "published_at": "14.12.2026",
+          "url": "https://www.meat-milk.ro/article/deseurile-alimentare-din-fabrici-tinta-ue-pentru-2030-si-miza-pentru-industria-carnii-si-a-laptelui-be8WM3YJ"
+        },
+        {
+          "title": "Piața bovinelor: vițeii de carne din România, cu 62% peste media UE. Carcasele urmează altă direcție",
+          "published_at": "14.12.2026",
+          "url": "https://www.meat-milk.ro/article/piata-bovinelor-viteii-de-carne-din-romania-cu-62-peste-media-ue-carcasele-urmeaza-alta-directie-XVjVcLTb"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 10,
-      "latest_published_at": "11.12.2026"
+      "latest_published_at": "14.12.2026"
     },
     {
       "pub_id": "retailro",
@@ -171,12 +240,28 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "3Claveles : tres gamas de cuchillería profesional para la industria cárnica La oferta se articula en tres planteamientos diferenciados que permiten elegir los cuchillos en función de las necesidades de... Más información",
+          "published_at": "14.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73022/kw/3Claveles%3A+tres+gamas+de+cuchiller%C3%ADa+profesional+para+la+industria+c%C3%A1rnica"
+        },
+        {
+          "title": "Pedro Olivares, director de Veterinaria de ElPozo Alimentación, logra el oro en los premios PronosPorc",
+          "published_at": "14.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73074/kw/Pedro+Olivares%2C+director+de+Veterinaria+de+ElPozo+Alimentaci%C3%B3n%2C+logra+el+oro+en+los+premios+PronosPorc"
+        },
+        {
+          "title": "Pamplonica lanza una nueva gama de platos preparados con tres recetas tradicionales",
+          "published_at": "14.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73073/kw/Pamplonica+lanza+una+nueva+gama+de+platos+preparados+con+tres+recetas+tradicionales"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "13.12.2026"
+      "latest_published_at": "14.12.2026"
     },
     {
       "pub_id": "frs",
@@ -184,18 +269,28 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 1,
+      "new_articles_count": 3,
       "new_accepted": [
         {
-          "title": "3 El euro digital prepara su llegada al comercio mientras Europa refuerza la protección del efectivo",
-          "published_at": "12.12.2026",
-          "url": "https://www.foodretail.es/retailers/el-euro-digital-prepara-su-llegada-al-comercio-mientras-europa-refuerza-la-proteccion-del-efectivo.html"
+          "title": "3 Spar Sureste abre una nueva tienda en Librilla (Murcia) junto a su socio Cárnicas Antonio Ruiz Sánchez",
+          "published_at": "14.12.2026",
+          "url": "https://www.foodretail.es/retailers/spar-sureste-abre-una-nueva-tienda-en-librilla-murcia-junto-a-su-socio-carnicas-antonio-ruiz-sanchez.html"
+        },
+        {
+          "title": "2 Lindt abre un boutique en el Mercado San Martín de San Sebastián (Guipúzcoa)",
+          "published_at": "14.12.2026",
+          "url": "https://www.foodretail.es/retailers/lindt-abre-un-boutique-en-el-mercado-san-martin-de-san-sebastian-guipuzcoa.html"
+        },
+        {
+          "title": "Ametller Origen vende 1,17 millones de canelones en el último año",
+          "published_at": "14.12.2026",
+          "url": "https://www.foodretail.es/retailers/ametller-origen-vende-117-millones-de-canelones-en-el-ultimo-ano.html"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 7,
-      "latest_published_at": "12.12.2026"
+      "final_top3_count": 10,
+      "latest_published_at": "14.12.2026"
     }
   ]
 }
