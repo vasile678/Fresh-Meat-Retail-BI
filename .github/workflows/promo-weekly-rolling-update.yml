@@ -1,10 +1,14 @@
 name: Promo Weekly - Rolling Update (Mid-Week Catalogs)
 
 on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/promo-weekly-rolling-update.yml]
   schedule:
     # Rulează marți–duminică la 05:30 UTC (vară, EEST = UTC+3) și 06:30 UTC (iarnă, EET = UTC+2).
     # Pasul de verificare a orei locale asigură execuția exact la 08:30 Europe/Bucharest.
     - cron: '30 5,6 * * 0,2-6'
+    - cron: '11 8,12,16 * * *'
   workflow_dispatch:
     inputs:
       force_run:
@@ -64,7 +68,7 @@ jobs:
           now = datetime.datetime.now(tz)
           hour = now.hour
           minute = now.minute
-          is_forced = '${{ github.event_name }}' in ['workflow_dispatch', 'repository_dispatch'] or '${{ github.event.inputs.force_run }}' == 'true'
+          is_forced = '${{ github.event_name }}' in ['workflow_dispatch', 'repository_dispatch', 'push'] or '${{ github.event.inputs.force_run }}' == 'true'
           print(f'Ora locală în Europe/Bucharest: {now.strftime(\"%Y-%m-%d %H:%M:%S\")} (ora: {hour}, minut: {minute})')
 
           should_run = False
@@ -105,7 +109,6 @@ jobs:
           git add public/data/active_release.json
           git add public/data/bi_dashboard_export.json
           git add public/data/market_intelligence_manifest.json
-          git add public/data/retail_media_export.json
           git add public/releases/
           git add public/TOP5_PREȚURI_COMPETITORI_*.png
           git add fresh_meat_bi/PROMO_WEEKLY_CANONICAL_LOCK_*.json
