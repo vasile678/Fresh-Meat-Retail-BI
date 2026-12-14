@@ -67,7 +67,7 @@ def generate_manifest():
     promo_module = {
         "module_id": "promo_weekly",
         "title": "Promo Weekly",
-        "schedule": "Luni, 09:00 Europe/Bucharest",
+        "schedule": "Luni, 08:45 Europe/Bucharest",
         "last_verified_update": last_check_promo,
         "last_check_bucharest": last_check_promo,
         "last_data_update_bucharest": last_data_promo,
@@ -112,7 +112,7 @@ def generate_manifest():
     eu_module = {
         "module_id": "eu_pork_market",
         "title": "EU Pork Market",
-        "schedule": "Joi, 09:00 & 16:00 Europe/Bucharest (sesiune completă)",
+        "schedule": "Joi, 09:30 & 16:00 Europe/Bucharest (sesiune completă)",
         "last_verified_update": last_check_eu,
         "last_check_bucharest": last_check_eu,
         "last_data_update_bucharest": last_data_eu,
