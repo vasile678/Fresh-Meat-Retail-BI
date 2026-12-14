@@ -1,13 +1,13 @@
 {
-  "release_id": "2026/WK50_4380ebaf",
-  "week": "WK50",
+  "release_id": "2026/WK51_935d326b",
+  "week": "WK51",
   "year": 2026,
-  "published_at_utc": "2026-12-13T20:14:46.770585+00:00",
-  "export_path": "/releases/2026/WK50_4380ebaf/bi_dashboard_export.json",
-  "image_path": "/releases/2026/WK50_4380ebaf/TOP5_PREȚURI_COMPETITORI_WK50_2026.png",
-  "release_receipt_path": "/releases/2026/WK50_4380ebaf/release_receipt.json",
-  "dataset_sha256": "4380ebaf164c6fc1e54e23f9f4a6768eef6bf652b0131cb3ad3070666b9e077b",
-  "output_sha256": "a96282bba8a565da288086441cfbc3a7064dff03992e61d7bc0e13b87e6c50af",
+  "published_at_utc": "2026-12-14T20:17:30.430547+00:00",
+  "export_path": "/releases/2026/WK51_935d326b/bi_dashboard_export.json",
+  "image_path": "/releases/2026/WK51_935d326b/TOP5_PREȚURI_COMPETITORI_WK51_2026.png",
+  "release_receipt_path": "/releases/2026/WK51_935d326b/release_receipt.json",
+  "dataset_sha256": "935d326b81ccdb84b9c6d14988f032eba0a7768cb4cf49d51574a1152da3da50",
+  "output_sha256": "14db44acf2dd2dfb60bbdd8f415d5648d29ccc2c22c56d6911e065c5121d3fe4",
   "release_receipt_sha256": "379c8ae3c9d62c3bd5e2cb51a80c08e588b8eecaa5d90be1a3f9ef848b5f5ee5",
   "release_status": "RELEASE_PASS"
 }

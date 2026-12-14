@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "dataset_sha256": "935d326b81ccdb84b9c6d14988f032eba0a7768cb4cf49d51574a1152da3da50",
+  "week": "WK51",
+  "year": 2026,
+  "reconciled_at": "2026-12-14T20:17:29.795595+00:00",
+  "conflict_count": 0,
+  "classification_counts": {
+    "confirmat_primar": 3,
+    "confirmat_secundar": 0,
+    "neconfirmat": 0,
+    "indisponibil": 22
+  },
+  "resolution": "ALL_CELLS_RECONCILED"
+}
