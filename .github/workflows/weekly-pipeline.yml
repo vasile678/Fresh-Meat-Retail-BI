@@ -1,15 +1,6 @@
 name: Fresh Meat BI - Weekly Controlled Pipeline
 
 on:
-  push:
-    branches: [main]
-    paths: [fresh_meat_bi/promo_weekly_scheduler.py]
-  schedule:
-    # Rulează în fiecare luni la 06:00, 07:00, 08:00, 09:00, 10:00, 12:00, 14:00 UTC (EET / EEST).
-    # Acoperă 08:00, 09:00, 10:00, 11:00, 12:00, 14:00, 16:00 Europe/Bucharest cu recuperare automată a întârzierilor.
-    # Include de asemenea verificări zilnice de recuperare marți–vineri la 07:00 UTC dacă săptămâna activă este în urmă.
-    - cron: '45 5,6 * * 1'
-    - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
       week:
@@ -41,7 +32,7 @@ on:
     types: [on_demand_promo_weekly, on_demand_weekly_pipeline]
 
 concurrency:
-  group: "pages"
+  group: "promo-collection"
   cancel-in-progress: false
 
 permissions:
@@ -221,6 +212,9 @@ jobs:
     if: needs.weekly-pipeline.outputs.has_changes == 'true' || (github.event_name == 'workflow_dispatch' && inputs.publish)
     timeout-minutes: 30
     runs-on: ubuntu-24.04
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
