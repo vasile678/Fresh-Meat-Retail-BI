@@ -8,7 +8,8 @@ on:
     # Rulează joi pentru colectare automată la 09:00, 14:00 și 16:00 Europe/Bucharest.
     # Acoperă atât ora de vară (UTC+3) cât și ora de iarnă (UTC+2) pentru a asigura sincronizarea
     # cu sesiunile de închidere ale burselor (inclusiv Mercolleida ~13:00 CET și CUN ~11:00 CET).
-    - cron: '0 6,7,11,12,13,14 * * 4'
+    - cron: '30 6,7 * * 4'
+    - cron: '0 11,12,13,14 * * 4'
     - cron: '37 7-21 * * 4'
     # Recovery runs on Friday and Saturday if Thursday execution was delayed.
     - cron: '17 8,14 * * 5,6'
@@ -55,7 +56,7 @@ jobs:
           if is_forced:
               print('Execuție manuală solicitată (workflow_dispatch). Se continuă verificarea.')
               should_run = True
-          elif now.weekday() in (3, 4, 5):
+          elif (now.weekday() == 3 and (hour, minute) >= (9, 30)) or now.weekday() in (4, 5):
               print(f'Fereastra programată {hour}:00 Europe/Bucharest confirmată (colectare sesiune bursă).')
               should_run = True
           else:
@@ -146,7 +147,7 @@ jobs:
   deploy-pages:
     name: Build & Deploy Updated Release to GitHub Pages
     needs: [eu-pork-weekly]
-    if: needs.eu-pork-weekly.outputs.has_changes == 'true'
+    if: needs.eu-pork-weekly.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch'
     timeout-minutes: 30
     runs-on: ubuntu-24.04
     environment:
