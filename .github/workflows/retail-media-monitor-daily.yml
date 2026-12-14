@@ -5,11 +5,9 @@ on:
     branches: [main]
     paths: [fresh_meat_bi/refresh_markets.py, .github/workflows/retail-media-monitor-daily.yml]
   schedule:
-    # Rulează la 05:00 UTC și 06:00 UTC în fiecare zi (inclusiv sâmbătă și duminică).
-    # Gestionează automat ora de vară (EEST = UTC+3, 05:00 UTC) și ora de iarnă (EET = UTC+2, 06:00 UTC)
-    # pentru a asigura execuția zilnică la 08:00 Europe/Bucharest.
-    - cron: '0 5,6 * * *'
-    - cron: '23 * * * *'
+    # Daily 09:00 Bucharest (summer/winter), plus recovery every 30 minutes.
+    - cron: '0 6,7 * * *'
+    - cron: '13,43 * * * *'
   workflow_dispatch:
     inputs:
       force_run:
@@ -26,7 +24,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "retail-media-collector"
+  group: "pages"
   cancel-in-progress: false
 
 jobs:
@@ -48,7 +46,7 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Check Europe/Bucharest Time & Idempotency (08:00)
+      - name: Check Europe/Bucharest Time & Idempotency (09:00)
         id: time_check
         run: |
           python3 -c "
@@ -74,16 +72,16 @@ jobs:
           if is_forced:
               print('Execuție forțată solicitată (workflow_dispatch).')
               should_run = True
-          elif hour == 8 and not already_updated_today:
-              print('Fereastra exactă de rulare 08:00 Europe/Bucharest confirmată.')
+          elif hour == 9 and not already_updated_today:
+              print('Fereastra exactă de rulare 09:00 Europe/Bucharest confirmată.')
               should_run = True
-          elif hour > 8 and not already_updated_today:
-              print('Recuperare execuție întârziată: actualizarea de 08:00 nu a rulat încă astăzi.')
+          elif hour > 9 and not already_updated_today:
+              print('Recuperare execuție întârziată: actualizarea de 09:00 nu a rulat încă astăzi.')
               should_run = True
           elif already_updated_today:
               print(f'Idempotență: Actualizarea a fost deja efectuată pentru astăzi ({today_str}). Se omite rularea redundantă.')
           else:
-              print(f'În afara ferestrei programate (ora curentă {hour}:00 != 08:00). Se omite declanșarea.')
+              print(f'În afara ferestrei programate (ora curentă {hour}:00 != 09:00). Se omite declanșarea.')
 
           with open(os.environ['GITHUB_ENV'], 'a') as f:
               f.write(f'SHOULD_RUN={\"true\" if should_run else \"false\"}\n')
@@ -109,15 +107,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add public/data/smart_refresh_state.json public/data/retail_media_history public/data/refresh_receipts
-          if [ "$GITHUB_EVENT_NAME" = push ]; then
-            git add public/releases public/EU_PORK_MARKET_*.png public/data/eu_pork_market_export.json fresh_meat_bi/EU_*WK*.json
-          fi
           git add public/data/retail_media_export.json fresh_meat_bi/verified_publications.json public/data/market_intelligence_manifest.json fresh_meat_bi/daily_collector_audit_receipt.json
           if git diff --staged --quiet; then
             echo "Nicio modificare nouă detectată în dataset. Datele sunt la zi."
             echo "has_changes=false" >> $GITHUB_OUTPUT
           else
-            git commit -m "chore(retail-media): Daily 08:00 Europe/Bucharest competitive intelligence update [skip ci]"
+            git commit -m "chore(retail-media): Daily 09:00 Europe/Bucharest competitive intelligence update [skip ci]"
             git pull --rebase origin main
             git push origin main
             echo "Modificările au fost publicate în main."
@@ -125,9 +120,6 @@ jobs:
           fi
 
   deploy-pages:
-    concurrency:
-      group: pages
-      cancel-in-progress: false
     name: Build and Deploy to GitHub Pages
     needs: [daily-retail-media-monitor]
     if: needs.daily-retail-media-monitor.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch' || github.event_name == 'repository_dispatch'
