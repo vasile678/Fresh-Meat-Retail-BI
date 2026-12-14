@@ -203,8 +203,8 @@ def validate_offer(offer, target_week, target_year):
     start, end = source_date(offer.get('start')), source_date(offer.get('end'))
     monday = dt.date.fromisocalendar(target_year, int(target_week.removeprefix('WK')), 1)
     sunday = monday + dt.timedelta(days=6)
-    if end < start or end < monday - dt.timedelta(days=3) or start > sunday + dt.timedelta(days=3):
-        raise ValueError('Offer validity does not overlap target ISO week +/- 3 days')
+    if end < start or end < monday or start > sunday:
+        raise ValueError('Offer validity does not overlap target ISO week')
     price = price_per_kg(offer.get('price'), offer.get('unit'))
     return kvi, price, start, end
 
