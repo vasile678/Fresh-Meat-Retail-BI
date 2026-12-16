@@ -3,7 +3,7 @@ name: Promo Weekly - Rolling Update (Mid-Week Catalogs)
 on:
   push:
     branches: [main]
-    paths: [.github/workflows/promo-weekly-rolling-update.yml]
+    paths: [.github/workflows/promo-weekly-rolling-update.yml, fresh_meat_bi/live_promo_sources.py, fresh_meat_bi/reviewed_catalog_offers.json]
   schedule:
     # Rulează marți–duminică la 05:30 UTC (vară, EEST = UTC+3) și 06:30 UTC (iarnă, EET = UTC+2).
     # Pasul de verificare a orei locale asigură execuția exact la 08:30 Europe/Bucharest.
@@ -29,7 +29,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "promo-collection"
+  group: fresh-meat-production
   cancel-in-progress: false
 
 jobs:
@@ -45,6 +45,7 @@ jobs:
         uses: actions/checkout@v5
         with:
           fetch-depth: 0
+          ref: main
 
       - name: Setup Python
         uses: actions/setup-python@v6
@@ -91,7 +92,7 @@ jobs:
         if: env.SHOULD_RUN == 'true'
         run: |
           # Reuse live collection, never the WK45 historical migration helper.
-          python3 fresh_meat_bi/promo_weekly_scheduler.py --run-autonomous --force
+          python3 fresh_meat_bi/promo_weekly_scheduler.py --run-autonomous --force --result-file /tmp/promo-result.json
 
       - name: Validate Pipeline Control & Commercial Conclusions Suite
         if: env.SHOULD_RUN == 'true'
@@ -130,6 +131,11 @@ jobs:
             echo "Modificările au fost publicate în main."
             echo "has_changes=true" >> $GITHUB_OUTPUT
           fi
+
+      - name: Enforce actual collection outcome
+        if: env.SHOULD_RUN == 'true'
+        run: |
+          python3 -c 'import json,sys; r=json.load(open("/tmp/promo-result.json")); print(r.get("result_code")); sys.exit(0 if r.get("status")=="UP_TO_DATE" else 1)'
 
   deploy-pages:
     name: Build & Deploy Updated Release to GitHub Pages
@@ -193,3 +199,20 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Verify published release and module manifest
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for attempt in $(seq 1 12); do
+            if curl -fsSL --max-time 15 "${PAGE_URL%/}/data/active_release.json?run=${GITHUB_RUN_ID}-${attempt}" -o /tmp/live-active.json &&
+               curl -fsSL --max-time 15 "${PAGE_URL%/}/data/market_intelligence_manifest.json?run=${GITHUB_RUN_ID}-${attempt}" -o /tmp/live-manifest.json &&
+               cmp -s dist/data/active_release.json /tmp/live-active.json &&
+               cmp -s dist/data/market_intelligence_manifest.json /tmp/live-manifest.json; then
+              echo "Published content matches the release and module manifest."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Production content did not converge to this deployment."
+          exit 1
