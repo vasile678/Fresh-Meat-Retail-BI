@@ -147,6 +147,13 @@ def update_strategic_category_intelligence():
     comp_intel = recalculate_competitive_intelligence()
 
     rm_data["competitive_intelligence"] = comp_intel
+    # Catalog card price positioning uses the same validated release as intelligence;
+    # remove obsolete static commercial claims from the persisted JSON too.
+    rows = {r["retailer"].casefold(): r for r in comp_intel["retailer_dashboard"]}
+    for retailer in rm_data.get("retailers", []):
+        row = rows.get(retailer.get("name", "").casefold())
+        if row:
+            retailer["meat_price_position"] = row["lead_kvi_price"]
     
     # Write atomically
     tmp_file = PUBLIC_DATA_DIR / f".tmp_retail_media_{os.getpid()}.json"
