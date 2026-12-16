@@ -6,6 +6,10 @@ A renderer receipt or a dataset field can never independently grant RELEASE_PASS
 """
 import json, hashlib, sys
 from pathlib import Path
+try:
+    from live_promo_sources import excluded_product
+except ImportError:
+    from fresh_meat_bi.live_promo_sources import excluded_product
 
 PROMO_RETAILERS = ["Kaufland", "Lidl", "PENNY", "Carrefour", "Auchan"]
 PROMO_KVI = [
@@ -71,6 +75,9 @@ def validate_promo(d, render_receipt=None, expected_master_sha=None, research_re
             required=("price_lei_kg","validity","source","source_date","exact_product")
             if any(x.get(k) in (None,"") for k in required):
                 source_ok=False
+    comparable=all(not excluded_product(x.get("exact_product", "")) for x in cells if x.get("status")=="VERIFIED")
+    c["fresh_product_identity"]=comparable
+    if not comparable: e.append("PROMO_NON_FRESH_OR_NON_COMPARABLE_PRODUCT")
     c["source_integrity"]=source_ok
     if not source_ok: e.append("PROMO_VERIFIED_SOURCE_FIELDS_MISSING")
 
