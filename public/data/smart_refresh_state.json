@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "16.12.2026 09:22:40",
+  "last_updated_at": "16.12.2026 18:15:15",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_PROMO_WEEKLY_20261214_221930_e09ca7",
+      "execution_id": "EXEC_PROMO_WEEKLY_20261216_181515_fafd81",
       "module": "promo_weekly",
       "module_title": "Promo Weekly",
-      "started_at_bucharest": "14.12.2026 22:19:23",
-      "completed_at_bucharest": "14.12.2026 22:19:30",
-      "started_at_iso": "2026-12-14T22:19:23.888514+02:00",
-      "completed_at_iso": "2026-12-14T22:19:30.452011+02:00",
-      "duration_seconds": 6.56,
+      "started_at_bucharest": "16.12.2026 18:15:08",
+      "completed_at_bucharest": "16.12.2026 18:15:15",
+      "started_at_iso": "2026-12-16T18:15:08.774572+02:00",
+      "completed_at_iso": "2026-12-16T18:15:15.081366+02:00",
+      "duration_seconds": 6.31,
       "sources_checked": [
         "Lidl Schwarz Digital Leaflets API",
         "Kaufland Embedded Meat Offers",
@@ -30,24 +30,24 @@
       ],
       "secondary_sources": [],
       "classification_counts": {
-        "confirmat_primar": 3,
+        "confirmat_primar": 4,
         "confirmat_secundar": 0,
         "neconfirmat": 0,
-        "indisponibil": 22
+        "indisponibil": 21
       },
       "fallback_events": [],
       "is_fallback_engaged": false,
-      "new_or_modified_items_count": 3,
+      "new_or_modified_items_count": 4,
       "status": "NOUTATI_CONFIRMATE",
       "status_label": "Noutăți Confirmate",
-      "last_check_bucharest": "14.12.2026 22:19:30",
-      "last_data_update_bucharest": "14.12.2026 22:19:30",
-      "dataset_sha256": "3193384bd00680ed6caef6b9e22bffd6dae57f029f1b2f352522a4519428026f",
+      "last_check_bucharest": "16.12.2026 18:15:15",
+      "last_data_update_bucharest": "16.12.2026 18:15:15",
+      "dataset_sha256": "ffa5341d897089a9e205155bfbb0a55bd26dcca79dd850f7bff65591af3628a0",
       "errors": [],
       "metadata": {
         "target_week": "WK51",
         "target_year": 2026,
-        "verified_count": 3,
+        "verified_count": 4,
         "coverage": "25/25",
         "is_fallback_engaged": false
       }

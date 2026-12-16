@@ -1982,26 +1982,33 @@
     }
   ],
   "competitive_intelligence": {
-    "release_id": "2026/WK51_3193384b",
+    "release_id": "2026/WK51_ffa5341d",
     "promo_week": "WK51",
     "promo_year": 2026,
     "promo_period": "14–20 DEC 2026",
     "active_offers_only": true,
-    "synchronized_at_utc": "2026-12-16T07:22:40.684278+00:00",
-    "executive_summary": "WK51 2026 (14–20 DEC 2026): 3 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Spată porc f.o. 13,99 lei/kg; Lidl: Piept pui dezosat 26,90 lei/kg",
+    "synchronized_at_utc": "2026-12-16T16:15:15.018762+00:00",
+    "executive_summary": "WK51 2026 (14–20 DEC 2026): 4 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Pulpă porc f.o. 15,99 lei/kg; Kaufland: Cotlet porc f.o. 31,90 lei/kg; Lidl: Piept pui dezosat 24,50 lei/kg",
     "top_signals": [
       {
         "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
-        "date": "2026-12-14",
+        "date": "2026-12-16",
         "type": "PRICE_LEADERSHIP",
-        "signal": "Kaufland: Spată porc f.o. 13,99 lei/kg",
+        "signal": "Kaufland: Pulpă porc f.o. 15,99 lei/kg",
+        "impact": "Minim intre ofertele verificate pentru acest KVI; reducere catalog"
+      },
+      {
+        "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+        "date": "2026-12-16",
+        "type": "PRICE_LEADERSHIP",
+        "signal": "Kaufland: Cotlet porc f.o. 31,90 lei/kg",
         "impact": "Minim intre ofertele verificate pentru acest KVI; reducere catalog"
       },
       {
         "source": "https://www.lidl.ro/p/piept-de-pui-dezosat/p11602152",
-        "date": "2026-12-14",
+        "date": "2026-12-16",
         "type": "PRICE_LEADERSHIP",
-        "signal": "Lidl: Piept pui dezosat 26,90 lei/kg",
+        "signal": "Lidl: Piept pui dezosat 24,50 lei/kg",
         "impact": "Minim intre ofertele verificate pentru acest KVI; pret catalog standard"
       }
     ],
@@ -2010,7 +2017,7 @@
         "retailer": "Lidl",
         "aggressiveness": "N/V",
         "primary_mechanic": "pret catalog standard",
-        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat 26,90 lei/kg",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat 24,50 lei/kg",
         "private_brand_share": "N/V — fara date validate",
         "positioning_note": "1 oferte verificate in WK51; diferentele de card si valabilitate raman distincte."
       },
@@ -2018,9 +2025,9 @@
         "retailer": "Kaufland",
         "aggressiveness": "N/V",
         "primary_mechanic": "reducere catalog",
-        "lead_kvi_price": "Spată porc f.o. 13,99 lei/kg | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat 27,90 lei/kg",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. 15,99 lei/kg | Cotlet porc f.o. 31,90 lei/kg | Ceafă porc f.o. N/V | Piept pui dezosat 27,99 lei/kg",
         "private_brand_share": "N/V — fara date validate",
-        "positioning_note": "2 oferte verificate in WK51; diferentele de card si valabilitate raman distincte."
+        "positioning_note": "3 oferte verificate in WK51; diferentele de card si valabilitate raman distincte."
       },
       {
         "retailer": "Penny",
@@ -2069,11 +2076,11 @@
         "id": "price-intelligence",
         "title": "PRICE INTELLIGENCE",
         "domain": "Preturi verificate",
-        "insight": "WK51 2026 (14–20 DEC 2026): 3 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Spată porc f.o. 13,99 lei/kg; Lidl: Piept pui dezosat 26,90 lei/kg",
+        "insight": "WK51 2026 (14–20 DEC 2026): 4 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Pulpă porc f.o. 15,99 lei/kg; Kaufland: Cotlet porc f.o. 31,90 lei/kg; Lidl: Piept pui dezosat 24,50 lei/kg",
         "business_implication": "Comparati preturile numai pentru produse si conditii echivalente.",
         "tactical_opportunity": "Verificati disponibilitatea si marja inainte de o reactie de pret.",
         "recommended_action": "Folositi ofertele verificate; pastrati N/V pentru restul.",
-        "source_and_date": "Promo Weekly WK51/2026 · 2026/WK51_3193384b"
+        "source_and_date": "Promo Weekly WK51/2026 · 2026/WK51_ffa5341d"
       }
     ]
   },

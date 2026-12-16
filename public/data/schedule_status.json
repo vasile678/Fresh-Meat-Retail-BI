@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-scheduler-diagnosis",
-  "evaluated_at_bucharest": "14.12.2026 22:19:23 EET",
-  "evaluated_at_utc": "2026-12-14T20:19:23.888514+00:00",
+  "evaluated_at_bucharest": "16.12.2026 18:15:08 EET",
+  "evaluated_at_utc": "2026-12-16T16:15:08.774572+00:00",
   "timezone": "Europe/Bucharest",
   "schedule_rule": "Every Monday at 08:45 Europe/Bucharest",
   "target_release": {
@@ -12,27 +12,27 @@
   "active_release": {
     "week": "WK51",
     "year": 2026,
-    "release_id": "2026/WK51_935d326b",
+    "release_id": "2026/WK51_3193384b",
     "release_status": "RELEASE_PASS",
-    "published_at_utc": "2026-12-14T20:17:30.430547+00:00",
-    "dataset_sha256": "935d326b81ccdb84b9c6d14988f032eba0a7768cb4cf49d51574a1152da3da50"
+    "published_at_utc": "2026-12-14T20:19:30.364727+00:00",
+    "dataset_sha256": "3193384bd00680ed6caef6b9e22bffd6dae57f029f1b2f352522a4519428026f"
   },
   "is_overdue": false,
   "status": "UP_TO_DATE",
   "detail": "Raportul curent (WK51) este conform cu calendarul de publicare.",
   "collector_audit": {
     "coverage": "25/25",
-    "verified_count": 3,
-    "nv_count": 22,
+    "verified_count": 4,
+    "nv_count": 21,
     "nc_count": 0,
     "release_eligible": true,
-    "dataset_sha256": "3193384bd00680ed6caef6b9e22bffd6dae57f029f1b2f352522a4519428026f"
+    "dataset_sha256": "ffa5341d897089a9e205155bfbb0a55bd26dcca79dd850f7bff65591af3628a0"
   },
   "result_code": "RELEASE_PUBLISHED",
   "recovery_action": "PUBLISHED_SUCCESSFULLY",
   "action_result": {
     "status": "RELEASE_PASS",
     "published_week": "WK51",
-    "stdout": "ces:\n  Release ID: 2026/WK51_3193384b\n  Săptămână Promo: WK51\n  Preturi si semnale calculate exclusiv din release-ul activ\n  Fișier actualizat atomic: /home/runner/work/Fresh-Meat-Retail-BI/Fresh-Meat-Retail-BI/public/data/retail_media_export.json\n        Strategic Category Intelligence sincronizat automat cu noul release.\n\n=======================================================\n [SUCCES] WEEKLY PIPELINE FINALIZAT: RELEASE_PASS (PUBLICAT)\n=======================================================\n\n"
+    "stdout": "ces:\n  Release ID: 2026/WK51_ffa5341d\n  Săptămână Promo: WK51\n  Preturi si semnale calculate exclusiv din release-ul activ\n  Fișier actualizat atomic: /home/runner/work/Fresh-Meat-Retail-BI/Fresh-Meat-Retail-BI/public/data/retail_media_export.json\n        Strategic Category Intelligence sincronizat automat cu noul release.\n\n=======================================================\n [SUCCES] WEEKLY PIPELINE FINALIZAT: RELEASE_PASS (PUBLICAT)\n=======================================================\n\n"
   }
 }
