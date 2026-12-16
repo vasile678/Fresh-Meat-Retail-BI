@@ -15,7 +15,8 @@ KVI = ['Spată porc fără os', 'Pulpă porc fără os', 'Cotlet porc fără os'
        'Ceafă porc fără os', 'Piept pui dezosat']
 PRIMARY = {
     'Kaufland': ['https://www.kaufland.ro/oferte/oferte-saptamanale.html'],
-    'Lidl': ['https://www.lidl.ro/h/carne-proaspata/h10095752'],
+    'Lidl': ['https://www.lidl.ro/h/carne-proaspata/h10095752',
+             'https://www.lidl.ro/c/cataloage-online/s10019911'],
     'PENNY': ['https://www.penny.ro/produse/carne-proaspata',
               'https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642',
               'https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641'],
@@ -127,10 +128,92 @@ def objects(value):
             yield from objects(item)
 
 
+class PennyTiles(HTMLParser):
+    """Capture each product tile separately; never pair values across products."""
+    VOID = {'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.depth = 0
+        self.tile = None
+        self.tiles = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if self.tile is None and attrs.get('data-test') == 'product-tile':
+            self.tile = {'name': attrs.get('data-teaser-name'), 'path': None, 'text': []}
+            self.depth = 0
+        if self.tile is not None:
+            self.tile['name'] = self.tile['name'] or attrs.get('data-teaser-name')
+            if tag == 'a' and (attrs.get('href') or '').startswith('/products/'):
+                self.tile['path'] = attrs['href']
+            if tag not in self.VOID:
+                self.depth += 1
+
+    def handle_startendtag(self, tag, attrs):
+        if tag in self.VOID:
+            self.handle_starttag(tag, attrs)
+
+    def handle_data(self, data):
+        if self.tile is not None:
+            self.tile['text'].append(data)
+
+    def handle_endtag(self, tag):
+        if self.tile is not None and tag not in self.VOID:
+            self.depth -= 1
+            if self.depth <= 0:
+                self.tiles.append(self.tile)
+                self.tile = None
+
+
+def extract_penny_tiles(body):
+    parser = PennyTiles()
+    parser.feed(body)
+    for tile in parser.tiles:
+        name = tile['name'] or ''
+        # A product path and named item must both be present in the same tile.
+        if not tile['path'] or not match_kvi(name):
+            continue
+        text = ' '.join(normalized(' '.join(tile['text'])).split())
+        dates = re.search(r'\bde\s+(?:[a-z]{2}\s+)?(\d{2}\.\d{2}\.\d{4})\s+pana\s+(?:[a-z]{2}\s+)?(\d{2}\.\d{2}\.\d{4})\b', text)
+        if not dates:
+            continue
+        try:
+            start, end = [dt.datetime.strptime(d, '%d.%m.%Y').date().isoformat() for d in dates.groups()]
+        except ValueError:
+            continue
+        # Card labels are explicit. Do not infer the cheapest of arbitrary prices is a card offer.
+        labels = list(re.finditer(r'pret\s+(fara|cu)\s+penny\s+card\b', text))
+        unit_price = r'\b1\s*kg\s*[=:]?\s*(\d+[.,]\d{2})\s*lei\b'
+        common = dict(name=name, unit='kg', start=start, end=end, currency='RON',
+                      offer_id=tile['path'].rsplit('/', 1)[-1], path=tile['path'])
+        if labels:
+            values = {}
+            for i, label in enumerate(labels):
+                segment = text[label.end():labels[i+1].start() if i+1<len(labels) else len(text)]
+                prices = re.findall(unit_price, segment)
+                if len(prices) == 1:
+                    values[label[1]] = float(prices[0].replace(',', '.'))
+            if set(values) == {'cu', 'fara'} and 0 < values['cu'] <= values['fara']:
+                yield dict(common, price=values['cu'], card=True, mechanic='reducere cu PENNY card',
+                           standard_price=[str(values['fara'])], conditions='cu PENNY card')
+        else:
+            prices = re.findall(unit_price, text)
+            if len(prices) == 1:
+                yield dict(common, price=prices[0], card=False, mechanic='pret catalog standard',
+                           conditions='pret catalog verificat')
+
+
 def extract_offers(retailer, body):
     """Yield source-derived records; validate all of them separately before use."""
+    if retailer == "PENNY":
+        yield from extract_penny_tiles(body)
     parser = Payloads()
     parser.feed(body)
+    try:
+        parser.roots.append(json.loads(body))
+    except (ValueError, TypeError):
+        pass
     for root in parser.roots:
         for item in objects(root):
             if retailer == 'Kaufland' and item.get('offerId') and 'dateFrom' in item:
@@ -225,6 +308,12 @@ def collect_live(retailer, target_week, target_year, fetch, secondary=(), simula
         reachable.append(url)
         sha = hashlib.sha256(body.encode('utf-8')).hexdigest()
         captures.append(dict(url=url, status=code, payload_sha256=sha, checked_at=now))
+        # Discover official flyer API identifiers, not dates/prices embedded in code.
+        if retailer == 'Lidl' and not fallback and url.startswith('https://www.lidl.ro/'):
+            for slug in sorted(set(re.findall(r'catalogul-saptamanal-[a-zA-Z0-9-]+', body)))[:12]:
+                entry = ('https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=' + slug, False)
+                if entry not in sources:
+                    sources.append(entry)
         try:
             offers = list(extract_offers(retailer if not fallback else 'Secondary', body))
         except (ValueError, KeyError, TypeError, OverflowError) as error:
@@ -255,7 +344,7 @@ def collect_live(retailer, target_week, target_year, fetch, secondary=(), simula
                           conditions=offer.get('conditions', ''))
             if offer.get('card'):
                 record['price_card_lei_kg'] = price
-                record['mechanic_type'] = 'LIDL_PLUS_CARD'
+                record['mechanic_type'] = 'LIDL_PLUS_CARD' if retailer == 'Lidl' else 'PENNY_CARD' if retailer == 'PENNY' else 'LOYALTY_CARD'
                 if offer.get('standard_price'):
                     record['price_standard_lei_kg'] = price_per_kg(offer['standard_price'][0], offer['unit'])
             else:
