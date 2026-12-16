@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "renderer": "v2.2",
+  "master_sha256": "5c272afc25f7813c5060d6204128ac75964eaadb1d8d708378db7c59e396966c",
+  "lock_hash": "a4cb47640bf153c75639107542be3e76f75dca224272422873ea801c26db579c",
+  "dataset_sha256": "3e50af009da54c744dbde14f894ffca07344f897688a3da12aba3851b569a372",
+  "week": "WK51",
+  "year": "2026",
+  "calendar_period": "14–20 DEC 2026",
+  "coverage_checked": "25/25",
+  "retailers": [
+    "Kaufland",
+    "Lidl",
+    "PENNY",
+    "Carrefour",
+    "Auchan"
+  ],
+  "kvi": [
+    "Spată porc fără os",
+    "Pulpă porc fără os",
+    "Cotlet porc fără os",
+    "Ceafă porc fără os",
+    "Piept pui dezosat"
+  ],
+  "cell_count": 25,
+  "output_sha256": "b2b6259d1758eac6ea5af235272660b4af24f91e235b910f7a3403baf21331f8",
+  "checks": [
+    "master_hash",
+    "schema_5x5",
+    "no_Profi",
+    "coverage_25/25",
+    "verified_and_user_reported_required_fields",
+    "price_only_verified_or_user_reported",
+    "dynamic_week_badge",
+    "4:3"
+  ]
+}
