@@ -28,8 +28,16 @@ import Footer from './Footer';
 import SmartRefreshButton from './SmartRefreshButton';
 import { useMarketIntelligence } from '../hooks/useMarketIntelligence';
 
+interface PromoPriceData {
+  week: string;
+  year: number;
+  retailers: string[];
+  cells: { retailer: string; kvi: string; status: string; price_lei_kg: number | null; mechanic: string | null }[];
+}
+
 interface RetailMediaClippingModuleProps {
   onBack: () => void;
+  promoData: PromoPriceData | null;
 }
 
 export interface RetailerPillarItem {
@@ -179,7 +187,7 @@ const BASELINE_DATA: RetailMediaData = {
       private_brand: "Cămara Noastră & Pikok",
       focus_meat_kvi: ["Spată porc f.o.", "Pulpă porc f.o.", "Cotlet porc f.o.", "Piept pui dezosat"],
       active_mechanics: "Cupon Lidl Plus (-20% la -25%), Promoții XXL, Super Weekend",
-      meat_price_position: "Lider de preț pe spata de porc (13,90 lei/kg cu cupon digital)"
+      meat_price_position: "Prețuri conform release-ului Promo Weekly activ."
     },
     {
       id: "kaufland",
@@ -191,7 +199,7 @@ const BASELINE_DATA: RetailMediaData = {
       private_brand: "K-Purland & Vreau din România",
       focus_meat_kvi: ["Spată porc f.o.", "Pulpă porc f.o.", "Cotlet porc f.o.", "Ceafă porc f.o."],
       active_mechanics: "Reducere directă catalog (-21% la -33%), Steaua Zilei, Weekend Kaufland",
-      meat_price_position: "Agresivitate directă: pulpă porc 15,99 lei/kg și cotlet întreg 16,99 lei/kg"
+      meat_price_position: "Prețuri conform release-ului Promo Weekly activ."
     },
     {
       id: "carrefour",
@@ -215,7 +223,7 @@ const BASELINE_DATA: RetailMediaData = {
       private_brand: "Hanul Boieresc (Carne cu origine România)",
       focus_meat_kvi: ["Pulpă porc f.o.", "Spată porc f.o.", "Cotlet porc feliat", "Piept pui dezosat"],
       active_mechanics: "Preț redus cu scanare PENNY Card (-30%), Reduceri de volum (3 bucăți)",
-      meat_price_position: "Paritate competitivă cu Kaufland la pulpa de porc f.o. Hanul Boieresc (15,99 lei/kg)"
+      meat_price_position: "Prețuri conform release-ului Promo Weekly activ."
     },
     {
       id: "profi",
@@ -997,7 +1005,18 @@ const BASELINE_DATA: RetailMediaData = {
   }
 };
 
-export default function RetailMediaClippingModule({ onBack }: RetailMediaClippingModuleProps) {
+export default function RetailMediaClippingModule({ onBack, promoData }: RetailMediaClippingModuleProps) {
+  const getPricePosition = (retailer: RetailerCatalogInfo): string => {
+    if (['profi', 'mega-image'].includes(retailer.id)) return 'Neinclus în matricea Promo Weekly.';
+    if (!promoData) return 'Date Promo momentan indisponibile.';
+    const verified = promoData.cells.filter(c => c.retailer.toLowerCase() === retailer.name.toLowerCase() &&
+      c.status === 'VERIFIED' && typeof c.price_lei_kg === 'number' && Number.isFinite(c.price_lei_kg));
+    const week = `${promoData.week} ${promoData.year}`;
+    return verified.length === 0 ? `${week}: N/V — niciun preț verificat.` :
+      `${week}: ` + verified.map(c =>
+        `${c.kvi}: ${c.price_lei_kg!.toFixed(2).replace('.', ',')} lei/kg${c.mechanic ? ' (' + c.mechanic + ')' : ''}`
+      ).join('; ');
+  };
   const [selectedTab, setSelectedTab] = useState<'catalogs' | 'press' | 'intelligence'>('catalogs');
   const [data, setData] = useState<RetailMediaData>(BASELINE_DATA);
   const [isReportModalOpen, setIsReportModalOpen] = useState<boolean>(false);
@@ -1343,7 +1362,7 @@ export default function RetailMediaClippingModule({ onBack }: RetailMediaClippin
                       <div className="space-y-2.5 text-xs text-slate-300 mb-4">
                         <div className="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800">
                           <span className="text-slate-500 text-[11px] block font-medium">Poziționare carne KVI</span>
-                          <span className="font-semibold text-slate-200">{ret.meat_price_position}</span>
+                          <span className="font-semibold text-slate-200">{getPricePosition(ret)}</span>
                         </div>
 
                         <div className="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800">
@@ -1972,7 +1991,7 @@ export default function RetailMediaClippingModule({ onBack }: RetailMediaClippin
                           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] bg-slate-900/60 p-2.5 rounded-lg border border-slate-800/60">
                             <div>
                               <span className="text-slate-500 block font-medium">Poziționare preț KVI:</span>
-                              <span className="text-slate-200">{r.meat_price_position}</span>
+                              <span className="text-slate-200">{getPricePosition(r)}</span>
                             </div>
                             <div>
                               <span className="text-slate-500 block font-medium">Mecanisme active:</span>
