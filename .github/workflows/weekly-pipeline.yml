@@ -32,11 +32,12 @@ on:
     types: [on_demand_promo_weekly, on_demand_weekly_pipeline]
 
 concurrency:
-  group: "promo-collection"
+  group: fresh-meat-production
   cancel-in-progress: false
 
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 
@@ -53,6 +54,7 @@ jobs:
         uses: actions/checkout@v5
         with:
           fetch-depth: 0
+          ref: main
 
       - name: Record Job & Correlation Context
         run: |
@@ -113,13 +115,14 @@ jobs:
         if: env.SHOULD_RUN == 'true' && (github.event_name != 'workflow_dispatch' || inputs.week == '')
         run: |
           echo "Executing end-to-end autonomous collection, 25/25 audit, validation and atomic release..."
-          python3 fresh_meat_bi/promo_weekly_scheduler.py --run-autonomous
+          python3 fresh_meat_bi/promo_weekly_scheduler.py --run-autonomous --force
 
       - name: Execute Controlled Pipeline (Manual Explicit Inputs)
         if: github.event_name == 'workflow_dispatch' && inputs.week != ''
         run: |
           WEEK="${{ inputs.week }}"
-          YEAR="${{ inputs.year || '2026' }}"
+          YEAR="${{ inputs.year }}"
+          YEAR="${YEAR:-$(date +%G)}"
           DOMAIN="${{ inputs.domain || 'PROMO' }}"
           DATASET="${{ inputs.dataset_path || format('fresh_meat_bi/PROMO_WEEKLY_CANONICAL_LOCK_{0}.json', inputs.week) }}"
           ARGS="--week $WEEK --year $YEAR --domain $DOMAIN --dataset $DATASET"
@@ -129,7 +132,11 @@ jobs:
           fi
 
           echo "Running controlled pipeline with manual inputs: $ARGS"
-          python3 fresh_meat_bi/weekly_pipeline.py $ARGS
+          if [ "$DOMAIN" = PROMO ]; then
+            python3 fresh_meat_bi/weekly_pipeline.py $ARGS --research "fresh_meat_bi/RESEARCH_RECEIPT_${WEEK}.json" --reconciliation "fresh_meat_bi/RECONCILIATION_RECEIPT_${WEEK}.json"
+          else
+            python3 fresh_meat_bi/weekly_pipeline.py $ARGS --source "fresh_meat_bi/EU_SOURCE_RECEIPT_${WEEK}.json" --visual "fresh_meat_bi/EU_VISUAL_RECEIPT_${WEEK}.json"
+          fi
           python3 fresh_meat_bi/update_market_intelligence_manifest.py
 
       - name: Verify Observability & Published Status
@@ -252,6 +259,17 @@ jobs:
         with:
           path: ./dist
 
+      - name: Wait for Pages artifact visibility
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 30); do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" --jq '.artifacts[] | select(.name == "github-pages" and .expired == false) | .id' | grep -q .; then exit 0; fi
+            sleep 10
+          done
+          echo "Pages artifact not visible after 300 seconds"
+          exit 1
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
@@ -260,3 +278,21 @@ jobs:
         run: |
           echo "GitHub Pages publication URL: ${{ steps.deployment.outputs.page_url }}"
           echo "Release successfully published to GitHub Pages."
+
+
+      - name: Verify published release and module manifest
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for attempt in $(seq 1 12); do
+            if curl -fsSL --max-time 15 "${PAGE_URL%/}/data/active_release.json?run=${GITHUB_RUN_ID}-${attempt}" -o /tmp/live-active.json &&
+               curl -fsSL --max-time 15 "${PAGE_URL%/}/data/market_intelligence_manifest.json?run=${GITHUB_RUN_ID}-${attempt}" -o /tmp/live-manifest.json &&
+               cmp -s dist/data/active_release.json /tmp/live-active.json &&
+               cmp -s dist/data/market_intelligence_manifest.json /tmp/live-manifest.json; then
+              echo "Published content matches the release and module manifest."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Production content did not converge to this deployment."
+          exit 1
