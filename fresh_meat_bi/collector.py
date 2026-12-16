@@ -136,12 +136,64 @@ def get_week_date_bounds(target_week: str, target_year: int = None):
     return mon, sun, f"{mon:%d.%m.%Y}–{sun:%d.%m.%Y}", f"{mid_start:%d.%m.%Y}–{mid_end:%d.%m.%Y}"
 
 
+def merge_reviewed_offers(retailer, target_week, year, result, reviews, as_of):
+    from live_promo_sources import validate_offer, price_per_kg
+    for review in reviews:
+        if review.get("retailer") != retailer:
+            continue
+        try:
+            offer = review["offer"]
+            kvi, price, start, end = validate_offer(offer, target_week, year)
+            reviewed = datetime.datetime.fromisoformat(review["reviewed_at"])
+            if not (start <= as_of <= end and reviewed.date() <= as_of):
+                continue
+            url = review["source"]
+            host = urllib.parse.urlparse(url).hostname
+            allowed = {"Lidl": {"www.lidl.ro", "imgproxy.leaflets.schwarz"}, "PENNY": {"www.penny.ro"}}
+            if urllib.parse.urlparse(url).scheme != "https" or host not in allowed.get(retailer, set()):
+                continue
+            if review.get("review_method") not in {"DIRECT_VISUAL_REVIEW_OF_OFFICIAL_CATALOG_PAGE", "DIRECT_REVIEW_OF_OFFICIAL_PRODUCT_TILE"}:
+                continue
+            current = result[kvi]
+            if current.get("status") == "VERIFIED" and current["price_lei_kg"] <= price:
+                continue
+            record = dict(current, status="VERIFIED", exact_product=offer["name"], price_lei_kg=price,
+                          validity=f"{start:%d.%m.%Y}–{end:%d.%m.%Y}", source=url,
+                          source_date=reviewed.date().isoformat(), checked_at=review["reviewed_at"],
+                          sources_checked=list(dict.fromkeys(current.get("sources_checked", []) + [url, review["publication_source"]])),
+                          result=f"VERIFIED: {price} lei/kg; direct catalog review; {start}/{end}",
+                          confirmation_level="CONFIRMAT PRIMAR", source_hierarchy="NIVEL_1_PRIMAR",
+                          fallback_used=False, conditions=offer["conditions"], mechanic=offer["mechanic"],
+                          discount=offer.get("discount") or "—", evidence={"offer": offer, "source_url": url,
+                          "publication_source": review["publication_source"], "review_method": review["review_method"],
+                          "checked_at": review["reviewed_at"]})
+            for key in ("price_card_lei_kg", "price_standard_lei_kg", "mechanic_type", "catalog_page", "catalog_id", "note", "fallback_source", "fallback_details"):
+                record.pop(key, None)
+            standard = offer.get("standard_price")
+            record["price_standard_lei_kg"] = price_per_kg(standard, offer["unit"]) if standard is not None else price
+            if offer.get("card"):
+                record["price_card_lei_kg"] = price
+                record["mechanic_type"] = "LIDL_PLUS_CARD" if retailer == "Lidl" else "PENNY_CARD"
+            for key in ("catalog_page", "catalog_id"):
+                if offer.get(key):
+                    record[key] = offer[key]
+            result[kvi] = record
+        except (ValueError, TypeError, KeyError, OverflowError):
+            continue
+    return result
+
+
 def _collect_live_retailer(retailer, target_week, period_str, simulate_primary_down=False, target_year=None):
     from live_promo_sources import collect_live
     years = re.findall(r"\b(20\d{2})\b", period_str)
     year = target_year if target_year is not None else int(years[-1]) if years else datetime.datetime.now(ZoneInfo("Europe/Bucharest")).isocalendar().year
-    return collect_live(retailer, target_week, year, lambda url: fetch_http(url, timeout=5),
+    result = collect_live(retailer, target_week, year, lambda url: fetch_http(url, timeout=5),
                         SECONDARY_PROMO_SOURCES.get(retailer, [])[:2], simulate_primary_down)
+    review_path = BASE_DIR / "reviewed_catalog_offers.json"
+    if review_path.exists() and not simulate_primary_down:
+        reviews = json.loads(review_path.read_text(encoding="utf-8")).get("offers", [])
+        result = merge_reviewed_offers(retailer, target_week, year, result, reviews, datetime.datetime.now(ZoneInfo("Europe/Bucharest")).date())
+    return result
 
 
 def collect_lidl(target_week, period_str, simulate_primary_down=False, target_year=None):

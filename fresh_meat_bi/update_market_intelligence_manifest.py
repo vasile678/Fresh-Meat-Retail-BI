@@ -59,11 +59,12 @@ def generate_manifest():
             pass
 
     promo_rf = refresh_state.get("promo_weekly", {})
-    last_check_promo = promo_rf.get("last_check_bucharest", now_bucharest.strftime("%d.%m.%Y %H:%M:%S"))
-    last_data_promo = promo_rf.get("last_data_update_bucharest", "09.11.2026 09:00:00")
-    status_promo = promo_rf.get("status", "ACTUALIZAT")
-    label_promo = promo_rf.get("status_label", "Actualizat")
+    last_check_promo = promo_rf.get("last_check_bucharest") or "N/V"
+    last_data_promo = promo_rf.get("last_data_update_bucharest") or "N/V"
+    status_promo = promo_rf.get("status", "NEVERIFICAT")
+    label_promo = promo_rf.get("status_label", "Neverificat")
 
+    verified_promo = [c for c in promo_data.get("cells", []) if c.get("status") == "VERIFIED"]
     promo_module = {
         "module_id": "promo_weekly",
         "title": "Promo Weekly",
@@ -73,23 +74,18 @@ def generate_manifest():
         "last_data_update_bucharest": last_data_promo,
         "refresh_status": status_promo,
         "refresh_status_label": label_promo,
-        "updated_date": last_check_promo.split(" ")[0] if " " in last_check_promo else "14.11.2026",
-        "updated_time": last_check_promo.split(" ")[1] if " " in last_check_promo else "09:00:00",
-        "week": promo_data.get("week", "WK46"),
-        "year": promo_data.get("year", 2026),
-        "period": promo_data.get("calendar_period", "09–15 NOI 2026"),
-        "status": promo_data.get("release_status", "RELEASE_PASS"),
+        "updated_date": last_check_promo.split(" ")[0] if " " in last_check_promo else "N/V",
+        "updated_time": last_check_promo.split(" ")[1] if " " in last_check_promo else "N/V",
+        "week": promo_data.get("week", "N/V"),
+        "year": promo_data.get("year"),
+        "period": promo_data.get("calendar_period", "N/V"),
+        "status": promo_data.get("release_status", "NEVERIFICAT"),
         "data_file": "/data/bi_dashboard_export.json",
         "active_release_file": "/data/active_release.json",
-        "dataset_sha256": promo_rf.get("dataset_sha256") or promo_data.get("hashes", {}).get("dataset_sha256") or promo_sha,
-        "verified_cells_count": len(promo_data.get("cells", [])),
-        "verified_retailers_count": len(promo_data.get("retailers", [])),
-        "classification_counts": promo_rf.get("classification_counts", {
-            "confirmat_primar": 8,
-            "confirmat_secundar": 0,
-            "neconfirmat": 0,
-            "indisponibil": 17
-        }),
+        "dataset_sha256": active_release_data.get("dataset_sha256") or promo_data.get("hashes", {}).get("dataset_sha256") or promo_sha,
+        "verified_cells_count": len(verified_promo),
+        "verified_retailers_count": len({c.get("retailer") for c in verified_promo}),
+        "classification_counts": promo_data.get("classification_counts", {}),
         "is_fallback_engaged": promo_rf.get("is_fallback_engaged", False)
     }
 
@@ -104,10 +100,10 @@ def generate_manifest():
             print(f"Warning: Could not parse {eu_export_path}: {e}")
 
     eu_rf = refresh_state.get("eu_pork_market", {})
-    last_check_eu = eu_rf.get("last_check_bucharest", now_bucharest.strftime("%d.%m.%Y %H:%M:%S"))
-    last_data_eu = eu_rf.get("last_data_update_bucharest", "12.11.2026 16:00:00")
-    status_eu = eu_rf.get("status", "ACTUALIZAT")
-    label_eu = eu_rf.get("status_label", "Actualizat")
+    last_check_eu = eu_rf.get("last_check_bucharest") or "N/V"
+    last_data_eu = eu_rf.get("last_data_update_bucharest") or "N/V"
+    status_eu = eu_rf.get("status", "NEVERIFICAT")
+    label_eu = eu_rf.get("status_label", "Neverificat")
 
     eu_module = {
         "module_id": "eu_pork_market",
@@ -118,15 +114,15 @@ def generate_manifest():
         "last_data_update_bucharest": last_data_eu,
         "refresh_status": status_eu,
         "refresh_status_label": label_eu,
-        "updated_date": last_check_eu.split(" ")[0] if " " in last_check_eu else "14.11.2026",
-        "updated_time": last_check_eu.split(" ")[1] if " " in last_check_eu else "16:00:00",
-        "week": eu_data.get("week", "WK46"),
-        "year": eu_data.get("year", 2026),
-        "period": eu_data.get("period", "09.11–15.11.2026"),
-        "status": eu_data.get("release_status", "RELEASE_PASS"),
+        "updated_date": last_check_eu.split(" ")[0] if " " in last_check_eu else "N/V",
+        "updated_time": last_check_eu.split(" ")[1] if " " in last_check_eu else "N/V",
+        "week": eu_data.get("week", "N/V"),
+        "year": eu_data.get("year"),
+        "period": eu_data.get("period", "N/V"),
+        "status": eu_data.get("release_status", "NEVERIFICAT"),
         "data_file": "/data/eu_pork_market_export.json",
         "dataset_sha256": eu_sha,
-        "verified_benchmarks_count": len(eu_data.get("rows", []))
+        "verified_benchmarks_count": sum(r.get("status") == "VERIFIED" for r in eu_data.get("rows", []))
     }
 
     # 3. Retail Media Monitor (Presă Specializată)
@@ -140,10 +136,10 @@ def generate_manifest():
             print(f"Warning: Could not parse {retail_media_export_path}: {e}")
 
     rm_rf = refresh_state.get("retail_media_monitor", {})
-    last_check_rm = rm_rf.get("last_check_bucharest", now_bucharest.strftime("%d.%m.%Y %H:%M:%S"))
-    last_data_rm = rm_rf.get("last_data_update_bucharest", "14.11.2026 08:00:00")
-    status_rm = rm_rf.get("status", "ACTUALIZAT")
-    label_rm = rm_rf.get("status_label", "Actualizat")
+    last_check_rm = rm_rf.get("last_check_bucharest") or "N/V"
+    last_data_rm = rm_rf.get("last_data_update_bucharest") or "N/V"
+    status_rm = rm_rf.get("status", "NEVERIFICAT")
+    label_rm = rm_rf.get("status_label", "Neverificat")
 
     total_articles = sum(len(p.get("articles", [])) for p in rm_data.get("publications", []))
 
@@ -156,10 +152,10 @@ def generate_manifest():
         "last_data_update_bucharest": last_data_rm,
         "refresh_status": status_rm,
         "refresh_status_label": label_rm,
-        "updated_date": last_check_rm.split(" ")[0] if " " in last_check_rm else "14.11.2026",
+        "updated_date": last_check_rm.split(" ")[0] if " " in last_check_rm else "N/V",
         "updated_time": last_check_rm.split(" ")[1] if " " in last_check_rm else "08:00:00",
         "period": rm_data.get("period_analyzed", "07.11.2026 – 14.11.2026 (Ultimele 7 zile)"),
-        "status": rm_data.get("status", "ACTIVE_MONITORED"),
+        "status": rm_data.get("status", "NEVERIFICAT"),
         "data_file": "/data/retail_media_export.json",
         "dataset_sha256": rm_sha,
         "verified_publications_count": len(rm_data.get("publications", [])),
@@ -173,7 +169,7 @@ def generate_manifest():
         "title": "Strategic Category Insights",
         "schedule": "Zilnic, după sincronizarea surselor relevante de piață",
         "last_verified_update": sci_updated,
-        "updated_date": last_check_rm.split(" ")[0] if " " in last_check_rm else "14.11.2026",
+        "updated_date": last_check_rm.split(" ")[0] if " " in last_check_rm else "N/V",
         "updated_time": last_check_rm.split(" ")[1] if " " in last_check_rm else "08:00:00",
         "status": "SYNCHRONIZED",
         "sources": [

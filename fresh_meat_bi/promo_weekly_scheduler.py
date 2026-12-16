@@ -212,47 +212,7 @@ def run_autonomous_cycle(now_dt: datetime.datetime = None, force: bool = False, 
         diag["detail"] = f"Raportul {target_week} este deja publicat și activ."
         SCHEDULE_STATUS_PATH.write_text(json.dumps(diag, indent=2, ensure_ascii=False), encoding="utf-8")
         
-        try:
-            record_refresh_execution(
-                module_key="promo_weekly",
-                sources_checked=[
-                    "Lidl Schwarz Digital Leaflets API",
-                    "Kaufland Embedded Meat Offers",
-                    "PENNY Nuxt SSR & Tile Extractor",
-                    "Carrefour Campaign Payload Ingestion",
-                    "Auchan VTEX Schema.org Extractor"
-                ],
-                sources_unavailable=[],
-                new_or_modified_items_count=0,
-                status="ACTUALIZAT",
-                errors=[],
-                dataset_sha256=active.get("dataset_sha256", ""),
-                duration_seconds=0.4,
-                started_at_dt=dt,
-                primary_sources=[
-                    "Auchan România (Oficial)",
-                    "Carrefour România (Oficial)",
-                    "Kaufland România (Oficial)",
-                    "Lidl România (Oficial)",
-                    "PENNY România (Oficial)"
-                ],
-                secondary_sources=[],
-                classification_counts={
-                    "confirmat_primar": 8,
-                    "confirmat_secundar": 0,
-                    "neconfirmat": 0,
-                    "indisponibil": 17
-                },
-                extra_metadata={
-                    "target_week": target_week,
-                    "target_year": target_year,
-                    "verified_count": 8,
-                    "coverage": "25/25",
-                    "is_fallback_engaged": False
-                }
-            )
-        except Exception as e:
-            print(f"[AUDIT TRAIL] Warning recording idempotent check for Promo Weekly: {e}")
+        # No network research was performed; do not fabricate a new verification receipt.
 
         return diag
 
@@ -286,8 +246,25 @@ def run_autonomous_cycle(now_dt: datetime.datetime = None, force: bool = False, 
         "dataset_sha256": collector_summary["dataset_sha256"]
     }
     
+    # Ignore evidence collection timestamps when deciding whether commercial data changed.
+    same_market_data = False
+    if collector_summary.get("release_eligible") and active.get("release_status") == "RELEASE_PASS" and active.get("week") == target_week and active.get("year") == target_year:
+        try:
+            previous = json.loads((PUBLIC_DATA_DIR / "bi_dashboard_export.json").read_text(encoding="utf-8"))
+            fields = ("retailer", "kvi", "status", "price_lei_kg", "validity", "exact_product", "mechanic", "price_standard_lei_kg", "price_card_lei_kg", "price_cupon_lei_kg", "conditions", "discount", "confirmation_level")
+            def commercial_signature(cells):
+                return sorted(tuple(str(c.get(k, "")) for k in fields) for c in cells)
+            same_market_data = commercial_signature(previous["cells"]) == commercial_signature(collector_summary["canonical_lock"]["cells"])
+        except (OSError, ValueError, KeyError, TypeError):
+            same_market_data = False
+
     # 3. Decision Gate
-    if collector_summary["release_eligible"]:
+    if same_market_data:
+        diag["status"] = "UP_TO_DATE"
+        diag["result_code"] = "ALREADY_CURRENT"
+        diag["recovery_action"] = "CHECKED_NO_COMMERCIAL_CHANGE"
+        diag["action_result"] = {"status": "RELEASE_PASS", "retained_active_release_id": active.get("release_id")}
+    elif collector_summary["release_eligible"]:
         print(f"[AUTONOMOUS CYCLE] Colectarea a trecut verificările (25/25 celule, {collector_summary['verified_count']} verified). Se inițiază publicarea...")
         
         lock_file = BASE_DIR / f"PROMO_WEEKLY_CANONICAL_LOCK_{target_week}.json"
@@ -354,6 +331,7 @@ def run_autonomous_cycle(now_dt: datetime.datetime = None, force: bool = False, 
     SCHEDULE_STATUS_PATH.write_text(json.dumps(diag, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # Audit Trail Execution Recording
+    is_success = False
     try:
         sources_checked = [
             "Lidl Schwarz Digital Leaflets API",
@@ -368,7 +346,7 @@ def run_autonomous_cycle(now_dt: datetime.datetime = None, force: bool = False, 
 
         is_success = (diag.get("result_code") == "RELEASE_PUBLISHED") or (diag.get("status") == "UP_TO_DATE")
         # Check if dataset SHA-256 is different from previously active dataset SHA-256 or if a release was published
-        is_genuinely_new = (diag.get("result_code") == "RELEASE_PUBLISHED") or (is_success and (collector_summary.get("dataset_sha256") != active.get("dataset_sha256")))
+        is_genuinely_new = diag.get("result_code") == "RELEASE_PUBLISHED"
 
         if is_genuinely_new:
             audit_status = "NOUTATI_CONFIRMATE"
@@ -390,7 +368,7 @@ def run_autonomous_cycle(now_dt: datetime.datetime = None, force: bool = False, 
             new_or_modified_items_count=new_items_count,
             status=audit_status,
             errors=[diag.get("action_result", {}).get("stderr")] if diag.get("action_result", {}).get("stderr") else [],
-            dataset_sha256=collector_summary.get("dataset_sha256", active.get("dataset_sha256", "")),
+            dataset_sha256=collector_summary.get("dataset_sha256") if is_genuinely_new else active.get("dataset_sha256", ""),
             duration_seconds=(datetime.datetime.now(TIMEZONE) - dt).total_seconds(),
             started_at_dt=dt,
             primary_sources=collector_summary.get("primary_sources"),
@@ -407,6 +385,9 @@ def run_autonomous_cycle(now_dt: datetime.datetime = None, force: bool = False, 
         )
     except Exception as e:
         print(f"[AUDIT TRAIL] Warning recording execution for Promo Weekly: {e}")
+    if is_success:
+        from update_market_intelligence_manifest import generate_manifest
+        generate_manifest()
 
     return diag
 

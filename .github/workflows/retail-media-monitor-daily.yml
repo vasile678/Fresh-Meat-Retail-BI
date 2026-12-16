@@ -1,9 +1,6 @@
 name: Retail Media Monitor - Daily Competitive Intelligence
 
 on:
-  push:
-    branches: [main]
-    paths: [fresh_meat_bi/refresh_markets.py, .github/workflows/retail-media-monitor-daily.yml]
   schedule:
     # Daily 09:00 Bucharest (summer/winter), plus recovery every 30 minutes.
     - cron: '0 6,7 * * *'
@@ -20,11 +17,12 @@ on:
 
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: fresh-meat-production
   cancel-in-progress: false
 
 jobs:
@@ -40,6 +38,7 @@ jobs:
         uses: actions/checkout@v5
         with:
           fetch-depth: 0
+          ref: main
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
@@ -55,7 +54,7 @@ jobs:
           now = datetime.datetime.now(tz)
           today_str = now.strftime('%d.%m.%Y')
           hour = now.hour
-          is_forced = '${{ github.event_name }}' in ['workflow_dispatch', 'repository_dispatch', 'push'] or '${{ github.event.inputs.force_run }}' == 'true'
+          is_forced = '${{ github.event_name }}' in ['workflow_dispatch', 'repository_dispatch'] or '${{ github.event.inputs.force_run }}' == 'true'
           print(f'Ora locală în Europe/Bucharest: {now.strftime(\"%Y-%m-%d %H:%M:%S\")} (ora: {hour})')
 
           export_file = 'public/data/retail_media_export.json'
@@ -163,8 +162,37 @@ jobs:
           path: ./dist
           name: media-pages-${{ github.run_attempt }}
 
+      - name: Wait for Pages artifact visibility
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 30); do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" --jq '.artifacts[] | select(.name == "github-pages" and .expired == false) | .id' | grep -q .; then exit 0; fi
+            sleep 10
+          done
+          echo "Pages artifact not visible after 300 seconds"
+          exit 1
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
         with:
           artifact_name: media-pages-${{ github.run_attempt }}
+
+
+      - name: Verify published release and module manifest
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for attempt in $(seq 1 12); do
+            if curl -fsSL --max-time 15 "${PAGE_URL%/}/data/active_release.json?run=${GITHUB_RUN_ID}-${attempt}" -o /tmp/live-active.json &&
+               curl -fsSL --max-time 15 "${PAGE_URL%/}/data/market_intelligence_manifest.json?run=${GITHUB_RUN_ID}-${attempt}" -o /tmp/live-manifest.json &&
+               cmp -s dist/data/active_release.json /tmp/live-active.json &&
+               cmp -s dist/data/market_intelligence_manifest.json /tmp/live-manifest.json; then
+              echo "Published content matches the release and module manifest."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Production content did not converge to this deployment."
+          exit 1

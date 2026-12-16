@@ -110,6 +110,29 @@ class LiveEvidenceTests(unittest.TestCase):
         self.assertEqual(current['price_standard_lei_kg'], 31.90)
         self.assertNotIn('price_cupon_lei_kg', current)
 
+    def test_penny_price_card_is_explicit_and_from_same_tile(self):
+        def tile(price, start, end):
+            return f'<article data-test="product-tile" data-teaser-name="HB PULPA DE PORC FARA OS KG"><a href="/products/test-one">Produs</a><div>de mi {start}</div><div>până ma {end}</div><div>preț fără PENNY card</div><div>19,99 LEI</div><div>1 KG 19,99 LEI</div><div>preț cu PENNY card</div><div>{price} LEI</div><div>1 KG {price} LEI</div></article>'
+        fetch = lambda url: (200, "OK", tile("14,99","16.12.2026","22.12.2026"))
+        r = collect_live("PENNY","WK51",2026,fetch)["Pulpă porc fără os"]
+        self.assertEqual(r["price_lei_kg"], 14.99)
+        self.assertEqual(r["price_standard_lei_kg"], 19.99)
+        self.assertEqual(r["mechanic_type"], "PENNY_CARD")
+        self.assertEqual(collect_live("PENNY","WK49",2026,fetch)["Pulpă porc fără os"]["status"],"N/V")
+        changed = lambda url: (200, "OK", tile("15,49","16.12.2026","22.12.2026"))
+        self.assertEqual(collect_live("PENNY","WK51",2026,changed)["Pulpă porc fără os"]["price_lei_kg"],15.49)
+
+    def test_reviewed_catalog_does_not_carry_prices_into_later_weeks(self):
+        from collector import merge_reviewed_offers
+        from pathlib import Path
+        reviews = json.loads((Path(__file__).parent / "reviewed_catalog_offers.json").read_text())["offers"]
+        result = {k: {"status": "N/V", "sources_checked": []} for k in __import__("live_promo_sources").KVI}
+        r = merge_reviewed_offers("Lidl","WK51",2026,copy.deepcopy(result),reviews,dt.date(2026,12,16))
+        self.assertEqual(r["Cotlet porc fără os"]["price_lei_kg"],19.90)
+        self.assertIn("nu este promoție",r["Cotlet porc fără os"]["conditions"])
+        r = merge_reviewed_offers("Lidl","WK52",2026,copy.deepcopy(result),reviews,dt.date(2026,12,21))
+        self.assertTrue(all(c["status"]=="N/V" for c in r.values()))
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "policy": "Verified direct source observations, valid only within the cited offer interval; not inferred from OCR or a successful HTTP response.",
+  "offers": [
+    {
+      "retailer": "Lidl",
+      "reviewed_at": "2026-12-16T21:24:22.924580+00:00",
+      "review_method": "DIRECT_VISUAL_REVIEW_OF_OFFICIAL_CATALOG_PAGE",
+      "source": "https://imgproxy.leaflets.schwarz/f7oupp-ayDAOre5lY2K5JJ1aHFrOZ52gCIFjX-G4Lb8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQwNjItMzRkMi03ZjljLTgzODYtOTg0MjM2YzI0MjI4L3BhZ2UtMDFfOTFiOGRmNTZlYmQ2MmI1NDI1YWFlNTJmZGEzMjRkNTYucG5n.jpg",
+      "publication_source": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-de-luni-14-12-pana-duminica-20-12",
+      "offer": {
+        "name": "Spată de porc fără os",
+        "price": 1.29,
+        "unit": "100 g",
+        "start": "2026-12-14",
+        "end": "2026-12-20",
+        "currency": "RON",
+        "mechanic": "reducere cupon Lidl Plus",
+        "conditions": "Cu activarea cuponului Lidl Plus; cantitate XXL cca 2,5 kg; catalog pag. 1/84",
+        "standard_price": 1.79,
+        "card": true,
+        "discount": "-27%",
+        "catalog_page": "1/84",
+        "catalog_id": "01a24062-34d2-7f9c-8386-984236c24228"
+      }
+    },
+    {
+      "retailer": "Lidl",
+      "reviewed_at": "2026-12-16T21:24:22.924580+00:00",
+      "review_method": "DIRECT_VISUAL_REVIEW_OF_OFFICIAL_CATALOG_PAGE",
+      "source": "https://imgproxy.leaflets.schwarz/0Vm7FDfYjA2ERBKNdHA3y7ZAtdEHN9EhVMBli9vie98/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQwNjItMzRkMi03ZjljLTgzODYtOTg0MjM2YzI0MjI4L3BhZ2UtMDZfODM0YmQwMzE0MWZjYzYwNjU4ZDcxZjJkYmVlMjM5MWIucG5n.jpg",
+      "publication_source": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-de-luni-14-12-pana-duminica-20-12",
+      "offer": {
+        "name": "Pulpă de porc fără os",
+        "price": 1.99,
+        "unit": "100 g",
+        "start": "2026-12-14",
+        "end": "2026-12-20",
+        "currency": "RON",
+        "mechanic": "preț catalog standard",
+        "conditions": "Noul preț standard; nu este promoție; catalog pag. 6/84",
+        "standard_price": null,
+        "card": false,
+        "discount": null,
+        "catalog_page": "6/84",
+        "catalog_id": "01a24062-34d2-7f9c-8386-984236c24228"
+      }
+    },
+    {
+      "retailer": "Lidl",
+      "reviewed_at": "2026-12-16T21:24:22.924580+00:00",
+      "review_method": "DIRECT_VISUAL_REVIEW_OF_OFFICIAL_CATALOG_PAGE",
+      "source": "https://imgproxy.leaflets.schwarz/0Vm7FDfYjA2ERBKNdHA3y7ZAtdEHN9EhVMBli9vie98/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQwNjItMzRkMi03ZjljLTgzODYtOTg0MjM2YzI0MjI4L3BhZ2UtMDZfODM0YmQwMzE0MWZjYzYwNjU4ZDcxZjJkYmVlMjM5MWIucG5n.jpg",
+      "publication_source": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-de-luni-14-12-pana-duminica-20-12",
+      "offer": {
+        "name": "Cotlet de porc fără os",
+        "price": 1.99,
+        "unit": "100 g",
+        "start": "2026-12-14",
+        "end": "2026-12-20",
+        "currency": "RON",
+        "mechanic": "preț catalog standard",
+        "conditions": "Noul preț standard; nu este promoție; catalog pag. 6/84",
+        "standard_price": null,
+        "card": false,
+        "discount": null,
+        "catalog_page": "6/84",
+        "catalog_id": "01a24062-34d2-7f9c-8386-984236c24228"
+      }
+    },
+    {
+      "retailer": "Lidl",
+      "reviewed_at": "2026-12-16T21:24:22.924580+00:00",
+      "review_method": "DIRECT_VISUAL_REVIEW_OF_OFFICIAL_CATALOG_PAGE",
+      "source": "https://imgproxy.leaflets.schwarz/0Vm7FDfYjA2ERBKNdHA3y7ZAtdEHN9EhVMBli9vie98/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQwNjItMzRkMi03ZjljLTgzODYtOTg0MjM2YzI0MjI4L3BhZ2UtMDZfODM0YmQwMzE0MWZjYzYwNjU4ZDcxZjJkYmVlMjM5MWIucG5n.jpg",
+      "publication_source": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-de-luni-14-12-pana-duminica-20-12",
+      "offer": {
+        "name": "Ceafă de porc fără os",
+        "price": 2.39,
+        "unit": "100 g",
+        "start": "2026-12-14",
+        "end": "2026-12-20",
+        "currency": "RON",
+        "mechanic": "preț catalog standard",
+        "conditions": "Noul preț standard; nu este promoție; catalog pag. 6/84",
+        "standard_price": null,
+        "card": false,
+        "discount": null,
+        "catalog_page": "6/84",
+        "catalog_id": "01a24062-34d2-7f9c-8386-984236c24228"
+      }
+    },
+    {
+      "retailer": "PENNY",
+      "reviewed_at": "2026-12-16T21:24:22.924580+00:00",
+      "review_method": "DIRECT_REVIEW_OF_OFFICIAL_PRODUCT_TILE",
+      "source": "https://www.penny.ro/produse/carne-proaspata",
+      "publication_source": "https://www.penny.ro/products/hb-pulpa-de-porc-fara-os-kg-rr953821",
+      "offer": {
+        "name": "HB PULPA DE PORC FARA OS KG",
+        "price": 14.99,
+        "unit": "kg",
+        "start": "2026-12-16",
+        "end": "2026-12-22",
+        "currency": "RON",
+        "mechanic": "reducere cu PENNY card",
+        "conditions": "cu PENNY card; prețul pe kg este afișat explicit",
+        "standard_price": 19.99,
+        "card": true
+      }
+    },
+    {
+      "retailer": "PENNY",
+      "reviewed_at": "2026-12-16T21:24:22.924580+00:00",
+      "review_method": "DIRECT_REVIEW_OF_OFFICIAL_PRODUCT_TILE",
+      "source": "https://www.penny.ro/produse/carne-proaspata",
+      "publication_source": "https://www.penny.ro/products/hanul-boieresc-piept-de-pui-dezosat-rr914063",
+      "offer": {
+        "name": "HANUL BOIERESC PIEPT DE PUI DEZOSAT",
+        "price": 24.6,
+        "unit": "kg",
+        "start": "2026-12-16",
+        "end": "2026-12-22",
+        "currency": "RON",
+        "mechanic": "reducere cu PENNY card",
+        "conditions": "cu PENNY card; prețul pe kg este afișat explicit",
+        "standard_price": 33.06,
+        "card": true
+      }
+    }
+  ]
+}
