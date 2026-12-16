@@ -1,34 +1,34 @@
 {
   "schema_version": "2.0-market-intelligence-manifest",
   "platform_policy": "ALWAYS_SHOW_LATEST_VERIFIED_MARKET_INTELLIGENCE",
-  "generated_at_utc": "2026-12-16T23:27:55.234027+02:00",
+  "generated_at_utc": "2026-12-16T23:37:49.359819+02:00",
   "execution_timezone": "Europe/Bucharest",
   "modules": {
     "promo_weekly": {
       "module_id": "promo_weekly",
       "title": "Promo Weekly",
       "schedule": "Luni, 08:45 Europe/Bucharest",
-      "last_verified_update": "16.12.2026 23:27:55",
-      "last_check_bucharest": "16.12.2026 23:27:55",
-      "last_data_update_bucharest": "16.12.2026 23:27:55",
+      "last_verified_update": "16.12.2026 23:37:49",
+      "last_check_bucharest": "16.12.2026 23:37:49",
+      "last_data_update_bucharest": "16.12.2026 23:37:49",
       "refresh_status": "NOUTATI_CONFIRMATE",
       "refresh_status_label": "Noutăți Confirmate",
       "updated_date": "16.12.2026",
-      "updated_time": "23:27:55",
+      "updated_time": "23:37:49",
       "week": "WK51",
       "year": 2026,
       "period": "14–20 DEC 2026",
       "status": "RELEASE_PASS",
       "data_file": "/data/bi_dashboard_export.json",
       "active_release_file": "/data/active_release.json",
-      "dataset_sha256": "3e50af009da54c744dbde14f894ffca07344f897688a3da12aba3851b569a372",
-      "verified_cells_count": 10,
+      "dataset_sha256": "fc79a5acb33de40edf26ee3931acf9fa817e6a46df53760d7f4c5f4617a25fb9",
+      "verified_cells_count": 9,
       "verified_retailers_count": 3,
       "classification_counts": {
-        "confirmat_primar": 10,
+        "confirmat_primar": 9,
         "confirmat_secundar": 0,
         "neconfirmat": 0,
-        "indisponibil": 15
+        "indisponibil": 16
       },
       "is_fallback_engaged": false
     },
@@ -65,7 +65,7 @@
       "period": "09.12.2026 – 16.12.2026 (Ultimele 7 zile)",
       "status": "ACTIVE_MONITORED",
       "data_file": "/data/retail_media_export.json",
-      "dataset_sha256": "0aacf3215abec3c194d269e8d7987aeacb41d72e26133c030e203e3535d5feeb",
+      "dataset_sha256": "c3c1f741951694539fe2fbf590749137d9f3e2ccd2132f712fd8dd833a95bb0e",
       "verified_publications_count": 14,
       "verified_articles_count": 65
     },
