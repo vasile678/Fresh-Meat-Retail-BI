@@ -7,7 +7,7 @@
     "fresh_meat_domain": "LUMI_FRESH_MEAT_RETAIL_BI_v2.6_PRODUCTION.md",
     "runtime": "fresh_meat_bi_runtime_v2.py",
     "release_authority": "FRESH_MEAT_BI_GATE_v1.py",
-    "release_authority_version": "1.5-hardening-wired",
+    "release_authority_version": "1.6-fresh-product-gate",
     "fail_mode": "CLOSED",
     "change_policy": "version bump + manifest compatibility test + full regression required",
     "runtime_version": "2.9-asset-resolution",
@@ -61,8 +61,8 @@
   },
   "release_gate": {
     "file": "FRESH_MEAT_BI_GATE_v1.py",
-    "version": "1.5-hardening-wired",
-    "sha256": "31ccace9ac07e64dc778819a5b304c323c471ce0f0b62047bca71daa8e898183",
+    "version": "1.6-fresh-product-gate",
+    "sha256": "6135b1e3571ceaa1fc6371a3c54ad1ae4bd45b520d6186a54e38039f4bf84552",
     "final_pass_token": "RELEASE_PASS"
   },
   "regression_baseline": {
@@ -94,7 +94,7 @@
   },
   "compatibility": {
     "runtime": "2.9-asset-resolution",
-    "release_gate": "1.5-hardening-wired",
+    "release_gate": "1.6-fresh-product-gate",
     "promo_release_requires": [
       "renderer_receipt",
       "research_receipt",

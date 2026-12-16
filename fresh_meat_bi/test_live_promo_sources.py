@@ -57,9 +57,14 @@ class LiveEvidenceTests(unittest.TestCase):
     def test_bone_species_processing_and_premium_identity(self):
         for name in ['Spată de porc cu os', 'Piept de curcan dezosat',
                      'Ceafă porc fără os marinată', 'Cotlet porc fără os afumat',
-                     'Ceafă porc iberico fără os', 'Gulaş porc din pulpă fără os']:
+                     'Cotlet de porc fără os semiafumat', 'Cotlet porc fără os semi-afumat', 'Ceafă porc iberico fără os', 'Gulaş porc din pulpă fără os']:
             self.assertIsNone(match_kvi(name), name)
         self.assertEqual(match_kvi('Piept de pui dezosat, fara piele'), 'Piept pui dezosat')
+
+    def test_release_gate_rejects_smoked_product_even_if_marked_verified(self):
+        from FRESH_MEAT_BI_GATE_v1 import validate_promo
+        result = validate_promo({'cells': [{'status': 'VERIFIED', 'exact_product': 'Cotlet de porc fără os semiafumat'}]})
+        self.assertIn('PROMO_NON_FRESH_OR_NON_COMPARABLE_PRODUCT', result['errors'])
 
     def test_explicit_units_only(self):
         self.assertEqual(price_per_kg('1,79', 'per 100 g'), 17.90)

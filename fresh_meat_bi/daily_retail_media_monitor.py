@@ -124,7 +124,7 @@ RETAILERS_META = [
         "private_brand": "Cămara Noastră & Pikok",
         "focus_meat_kvi": ["Spată porc f.o.", "Pulpă porc f.o.", "Cotlet porc f.o.", "Piept pui dezosat"],
         "active_mechanics": "Cupon Lidl Plus (-20% la -25%), Promoții XXL, Super Weekend",
-        "meat_price_position": "Lider de preț pe spata de porc (cupon digital / catalog)",
+        "meat_price_position": "Prețuri conform release-ului Promo Weekly activ.",
         "search_slug": "lidl",
         "search_terms": ["lidl", "lidl plus", "camara noastra", "cămara noastră"]
     },
@@ -138,7 +138,7 @@ RETAILERS_META = [
         "private_brand": "K-Purland & Vreau din România",
         "focus_meat_kvi": ["Spată porc f.o.", "Pulpă porc f.o.", "Cotlet porc f.o.", "Ceafă porc f.o."],
         "active_mechanics": "Reducere directă de catalog (-21% la -33%), Steaua Zilei, Weekend Kaufland",
-        "meat_price_position": "Agresivitate directă: pulpă porc la 15,99 lei/kg și cotlet întreg la 16,99 lei/kg",
+        "meat_price_position": "Prețuri conform release-ului Promo Weekly activ.",
         "search_slug": "kaufland",
         "search_terms": ["kaufland", "kaufland card", "k-purland", "purland", "vreau din romania"]
     },
@@ -152,7 +152,7 @@ RETAILERS_META = [
         "private_brand": "Filiera Calității Carrefour & Drag de România",
         "focus_meat_kvi": ["Pulpă porc f.o.", "Cotlet porc f.o.", "Piept pui dezosat", "Carne tocată"],
         "active_mechanics": "Cupoane în aplicație, Reduceri 2+1 la preț special, Promoții ActForFood",
-        "meat_price_position": "Focus pe trasabilitate și filieră de calitate românească, preț mediu KVI",
+        "meat_price_position": "Prețuri conform release-ului Promo Weekly activ.",
         "search_slug": "carrefour",
         "search_terms": ["carrefour", "actforfood", "filiera calitatii", "drag de romania"]
     },
@@ -166,7 +166,7 @@ RETAILERS_META = [
         "private_brand": "Hanul Boieresc (Carne cu origine România)",
         "focus_meat_kvi": ["Pulpă porc f.o.", "Spată porc f.o.", "Cotlet porc feliat", "Piept pui dezosat"],
         "active_mechanics": "Preț redus cu scanare PENNY Card (-30%), Reduceri de volum (3 bucăți)",
-        "meat_price_position": "Paritate competitivă la pulpa de porc f.o. Hanul Boieresc (15,99 lei/kg)",
+        "meat_price_position": "Prețuri conform release-ului Promo Weekly activ.",
         "search_slug": "penny",
         "search_terms": ["penny", "rewe", "penny card", "hanul boieresc"]
     },
@@ -194,7 +194,7 @@ RETAILERS_META = [
         "private_brand": "Filiera Auchan & Pouce",
         "focus_meat_kvi": ["Pulpă porc f.o.", "Cotlet porc f.o.", "Piept pui dezosat"],
         "active_mechanics": "Cashback pe card MyClub (5-10% bani înapoi), Preț redus direct la casă",
-        "meat_price_position": "Pondere ridicată a ambalajelor mari și caserolelor economice de familie",
+        "meat_price_position": "Prețuri conform release-ului Promo Weekly activ.",
         "search_slug": "auchan",
         "search_terms": ["auchan", "myclub auchan", "filiera auchan", "pouce"]
     },
