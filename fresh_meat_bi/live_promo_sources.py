@@ -32,11 +32,17 @@ def normalized(value):
                    if not unicodedata.combining(c))
 
 
+def excluded_product(name):
+    """Exclude processed and non-comparable cuts at ingestion and release gates."""
+    text = normalized(name)
+    return bool(re.search(r'\b((?:semi)?afumat\w*|marinat\w*|tocat\w*|congelat\w*|gatit[aei]|gata gatit|'
+                 r'semipreparat\w*|iberico|rulada|gulas|salam|carnati|carnaciori)\b', text))
+
+
 def match_kvi(name):
     """Require species, cut and explicit boneless state; reject processed/premium cuts."""
     text = normalized(name)
-    if re.search(r'\b(afumat\w*|marinat\w*|tocat\w*|congelat\w*|gatit[aei]|gata gatit|'
-                 r'semipreparat\w*|iberico|rulada|gulas|salam|carnati|carnaciori)\b', text):
+    if excluded_product(name):
         return None
     if re.search(r'\bcu\s+os\b', text) or not re.search(r'\bfara\s+os\b|\bdezosat\w*', text):
         return None
