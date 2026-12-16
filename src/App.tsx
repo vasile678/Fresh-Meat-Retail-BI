@@ -55,7 +55,7 @@ interface CellData {
   source: string | null;
   source_date: string | null;
   exact_product: string | null;
-  discount: string | null;
+  discount: string | number | null;
   mechanic: string | null;
   isBest?: boolean;
   offer_history?: CellHistoryItem[];
@@ -498,7 +498,7 @@ export default function App() {
 
   // When user navigates directly to promo module, ensure fresh data is retrieved
   useEffect(() => {
-    if (activeModule === 'promo') {
+    if (activeModule === 'promo' || activeModule === 'clipping') {
       loadDashboardData();
     }
   }, [activeModule]);
@@ -616,7 +616,7 @@ export default function App() {
   if (activeModule === 'clipping') {
     return (
       <>
-        <RetailMediaClippingModule onBack={() => navigateToModule('home')} />
+        <RetailMediaClippingModule promoData={fetchError ? null : data} onBack={() => navigateToModule('home')} />
         {downloadToast && (
           <div 
             className="fixed bottom-6 right-6 z-50 max-w-sm bg-slate-900/95 backdrop-blur border border-slate-700 text-slate-100 px-4 py-3 rounded-lg shadow-2xl flex items-center gap-3 transition-all"
@@ -927,7 +927,7 @@ export default function App() {
                     Cele mai bune prețuri per produs
                   </span>
                   <span className="text-[11px] font-normal text-slate-400 normal-case">
-                    Top oferte active KVI
+                    Prețuri verificate KVI
                   </span>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-xs text-slate-300">
@@ -941,7 +941,7 @@ export default function App() {
                             {best.toFixed(2).replace('.', ',')} <span className="text-[10px] font-medium text-slate-400">lei/kg</span>
                           </span>
                         ) : (
-                          <span className="text-slate-400 font-semibold text-xs">N/V (Fără ofertă)</span>
+                          <span className="text-slate-400 font-semibold text-xs">N/V (Neverificat)</span>
                         )}
                       </div>
                     );
@@ -1018,14 +1018,14 @@ export default function App() {
                                     )}
                                   </div>
                                   <div className="text-[10px] font-semibold text-emerald-300">
-                                    {c.discount || c.mechanic}
+                                    {typeof c.discount === 'number' ? `-${Math.abs(c.discount)}%` : c.discount && c.discount !== '—' ? c.discount : c.mechanic || '—'}
                                   </div>
                                   {c.price_cupon_lei_kg && (
                                     <div className="text-[10px] font-semibold text-amber-300 bg-amber-950/40 px-1 py-0.5 rounded border border-amber-500/30">
                                       cu cupon: {c.price_cupon_lei_kg.toFixed(2).replace('.', ',')} lei
                                     </div>
                                   )}
-                                  {c.price_card_lei_kg && c.retailer === 'PENNY' && (
+                                  {c.price_card_lei_kg && !c.price_cupon_lei_kg && (
                                     <div className="text-[10px] font-semibold text-sky-300 bg-sky-950/40 px-1 py-0.5 rounded border border-sky-500/30">
                                       cu card: {c.price_card_lei_kg.toFixed(2).replace('.', ',')} lei
                                     </div>
@@ -1092,7 +1092,7 @@ export default function App() {
                   <div className="bg-slate-950 p-3 rounded-lg border border-slate-800">
                     <span className="text-slate-500 block">Preț normalizat activ</span>
                     <span className="text-lg font-bold text-emerald-400">
-                      {selectedCell.price_lei_kg ? `${selectedCell.price_lei_kg.toFixed(2)} lei/kg` : 'N/V (Fără ofertă activă)'}
+                      {selectedCell.price_lei_kg ? `${selectedCell.price_lei_kg.toFixed(2)} lei/kg` : 'N/V (Neverificat)'}
                     </span>
                   </div>
                   <div className="bg-slate-950 p-3 rounded-lg border border-slate-800">
