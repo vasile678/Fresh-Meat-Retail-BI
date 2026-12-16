@@ -9,12 +9,13 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
 concurrency:
-  group: "build-check-${{ github.ref }}"
-  cancel-in-progress: true
+  group: ${{ github.ref == 'refs/heads/main' && 'fresh-meat-production' || format('build-check-{0}', github.ref) }}
+  cancel-in-progress: false
 
 jobs:
   build-frontend:
@@ -118,6 +119,39 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
+      - name: Wait for Pages artifact visibility
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 30); do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" --jq '.artifacts[] | select(.name == "github-pages" and .expired == false) | .id' | grep -q .; then exit 0; fi
+            sleep 10
+          done
+          echo "Pages artifact not visible after 300 seconds"
+          exit 1
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Checkout release for production comparison
+        uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Verify published release and module manifest
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for attempt in $(seq 1 12); do
+            if curl -fsSL --max-time 15 "${PAGE_URL%/}/data/active_release.json?run=${GITHUB_RUN_ID}-${attempt}" -o /tmp/live-active.json &&
+               curl -fsSL --max-time 15 "${PAGE_URL%/}/data/market_intelligence_manifest.json?run=${GITHUB_RUN_ID}-${attempt}" -o /tmp/live-manifest.json &&
+               cmp -s public/data/active_release.json /tmp/live-active.json &&
+               cmp -s public/data/market_intelligence_manifest.json /tmp/live-manifest.json; then
+              echo "Published content matches the release and module manifest."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Production content did not converge to this deployment."
+          exit 1
