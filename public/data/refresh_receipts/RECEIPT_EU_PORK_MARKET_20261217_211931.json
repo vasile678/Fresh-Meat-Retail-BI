@@ -1,0 +1,74 @@
+{
+  "schema_version": "2.0-refresh-audit-receipt",
+  "execution_id": "EXEC_EU_PORK_MARKET_20261217_211931_13e79b",
+  "module": "eu_pork_market",
+  "module_title": "EU Pork Market",
+  "started_at_bucharest": "17.12.2026 21:19:28",
+  "completed_at_bucharest": "17.12.2026 21:19:31",
+  "started_at_iso": "2026-12-17T21:19:28.695907+02:00",
+  "completed_at_iso": "2026-12-17T21:19:31.188125+02:00",
+  "duration_seconds": 2.49,
+  "sources_checked": [
+    "schweine.net",
+    "3tres3"
+  ],
+  "sources_unavailable": [
+    "ISN / Internet Pig Auction",
+    "Spain Mercolleida",
+    "Denmark Danish Crown",
+    "Poland (ZMI) Class E",
+    "ISN / Internet Pig Auction: No validated auction series"
+  ],
+  "primary_sources": [
+    "schweine.net"
+  ],
+  "secondary_sources": [
+    "3tres3"
+  ],
+  "classification_counts": {
+    "confirmat_primar": 0,
+    "confirmat_secundar": 4,
+    "neconfirmat": 4,
+    "indisponibil": 0
+  },
+  "fallback_events": [
+    {
+      "entity": "Germany VEZG",
+      "primary": "Germany - VEZG",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    },
+    {
+      "entity": "Italy CUN 156–200 kg",
+      "primary": "CUN - 156/200 kg",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    },
+    {
+      "entity": "Netherlands Vion",
+      "primary": "Netherlands - Vion",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    },
+    {
+      "entity": "France MPB",
+      "primary": "France - MPF",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    }
+  ],
+  "is_fallback_engaged": true,
+  "new_or_modified_items_count": 0,
+  "status": "FARA_NOUTATI",
+  "status_label": "Fără Modificări Confirmate",
+  "last_check_bucharest": "17.12.2026 21:19:31",
+  "last_data_update_bucharest": "17.12.2026 15:38:28",
+  "dataset_sha256": "dd3db11b37148b1c42328691cefdd4e2e84fe35f2340792a9e93d503f1c95342",
+  "errors": [],
+  "metadata": {
+    "week": "WK51",
+    "year": 2026,
+    "benchmarks_count": 8,
+    "is_fallback_engaged": true
+  }
+}
