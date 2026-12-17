@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-scheduler-diagnosis",
-  "evaluated_at_bucharest": "17.12.2026 15:47:07 EET",
-  "evaluated_at_utc": "2026-12-17T13:47:07.372672+00:00",
+  "evaluated_at_bucharest": "17.12.2026 20:59:17 EET",
+  "evaluated_at_utc": "2026-12-17T18:59:17.537673+00:00",
   "timezone": "Europe/Bucharest",
   "schedule_rule": "Every Monday at 08:45 Europe/Bucharest",
   "target_release": {
@@ -26,12 +26,13 @@
     "nv_count": 16,
     "nc_count": 0,
     "release_eligible": true,
-    "dataset_sha256": "ab749d9a0094a8a900c64af2cc02aac1a6d2eb4cb623699ef58684f1ecdd2978"
+    "dataset_sha256": "a27d0f55aca014898048d0254855f8a8720c8c1d2a029c3e102843443b7a6222"
   },
-  "result_code": "ALREADY_CURRENT",
-  "recovery_action": "CHECKED_NO_COMMERCIAL_CHANGE",
+  "result_code": "RELEASE_PUBLISHED",
+  "recovery_action": "PUBLISHED_SUCCESSFULLY",
   "action_result": {
     "status": "RELEASE_PASS",
-    "retained_active_release_id": "2026/WK51_3c5f4714"
+    "published_week": "WK51",
+    "stdout": "ces:\n  Release ID: 2026/WK51_a27d0f55\n  Săptămână Promo: WK51\n  Preturi si semnale calculate exclusiv din release-ul activ\n  Fișier actualizat atomic: /home/runner/work/Fresh-Meat-Retail-BI/Fresh-Meat-Retail-BI/public/data/retail_media_export.json\n        Strategic Category Intelligence sincronizat automat cu noul release.\n\n=======================================================\n [SUCCES] WEEKLY PIPELINE FINALIZAT: RELEASE_PASS (PUBLICAT)\n=======================================================\n\n"
   }
 }
