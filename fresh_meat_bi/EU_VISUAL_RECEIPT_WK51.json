@@ -1,0 +1,17 @@
+{
+  "receipt_version": "1.0-eu-visual-qa",
+  "status": "PASS",
+  "week": "WK51",
+  "year": 2026,
+  "domain": "EU_PORK",
+  "dataset_sha256": "ae3bb516ab4ec78c81a69c21376fdf71a5af959c948d36b670f988b68f6026ad",
+  "qa_checked_at_utc": "2026-12-17T13:38:25.019494+00:00",
+  "checks": {
+    "dimensions": "1536x1024",
+    "panel_overflow": false,
+    "text_clipping": false,
+    "market_order": "8/8 canonical",
+    "unit_integrity": "100% compliant (no live/carcass mixing)",
+    "static_regions_preserved": true
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "17.12.2026 13:59:37",
+  "last_updated_at": "17.12.2026 15:38:28",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
@@ -54,21 +54,21 @@
     },
     "eu_pork_market": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_EU_PORK_MARKET_20261212_205118_24df61",
+      "execution_id": "EXEC_EU_PORK_MARKET_20261217_153828_7f37c6",
       "module": "eu_pork_market",
       "module_title": "EU Pork Market",
-      "started_at_bucharest": "12.12.2026 20:51:15",
-      "completed_at_bucharest": "12.12.2026 20:51:18",
-      "started_at_iso": "2026-12-12T20:51:15.541618+02:00",
-      "completed_at_iso": "2026-12-12T20:51:18.236601+02:00",
-      "duration_seconds": 2.69,
+      "started_at_bucharest": "17.12.2026 15:38:24",
+      "completed_at_bucharest": "17.12.2026 15:38:28",
+      "started_at_iso": "2026-12-17T15:38:24.995879+02:00",
+      "completed_at_iso": "2026-12-17T15:38:28.515629+02:00",
+      "duration_seconds": 3.52,
       "sources_checked": [
         "schweine.net",
         "3tres3"
       ],
       "sources_unavailable": [
         "ISN / Internet Pig Auction",
-        "Netherlands Vion",
+        "Spain Mercolleida",
         "Denmark Danish Crown",
         "Poland (ZMI) Class E",
         "ISN / Internet Pig Auction: No validated auction series"
@@ -93,14 +93,14 @@
           "reason": "Dated secondary quotation"
         },
         {
-          "entity": "Spain Mercolleida",
-          "primary": "Mercolleida",
+          "entity": "Italy CUN 156–200 kg",
+          "primary": "CUN - 156/200 kg",
           "secondary": "3tres3",
           "reason": "Dated secondary quotation"
         },
         {
-          "entity": "Italy CUN 156–200 kg",
-          "primary": "CUN - 156/200 kg",
+          "entity": "Netherlands Vion",
+          "primary": "Netherlands - Vion",
           "secondary": "3tres3",
           "reason": "Dated secondary quotation"
         },
@@ -115,12 +115,12 @@
       "new_or_modified_items_count": 5,
       "status": "ACTUALIZAT",
       "status_label": "Noutăți Confirmate",
-      "last_check_bucharest": "12.12.2026 20:51:18",
-      "last_data_update_bucharest": "12.12.2026 20:51:18",
-      "dataset_sha256": "f26701e416fea14b6f16749e5ffadbc6777aba38af35b3ecbdeeb4fc79d6458e",
+      "last_check_bucharest": "17.12.2026 15:38:28",
+      "last_data_update_bucharest": "17.12.2026 15:38:28",
+      "dataset_sha256": "ae3bb516ab4ec78c81a69c21376fdf71a5af959c948d36b670f988b68f6026ad",
       "errors": [],
       "metadata": {
-        "week": "WK50",
+        "week": "WK51",
         "year": 2026,
         "benchmarks_count": 8,
         "is_fallback_engaged": true
