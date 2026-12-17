@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "17.12.2026 16:36:20",
+  "last_updated_at": "17.12.2026 19:02:24",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
@@ -54,14 +54,14 @@
     },
     "eu_pork_market": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_EU_PORK_MARKET_20261217_163620_c06b3e",
+      "execution_id": "EXEC_EU_PORK_MARKET_20261217_190224_f5ec2e",
       "module": "eu_pork_market",
       "module_title": "EU Pork Market",
-      "started_at_bucharest": "17.12.2026 16:36:17",
-      "completed_at_bucharest": "17.12.2026 16:36:20",
-      "started_at_iso": "2026-12-17T16:36:17.157187+02:00",
-      "completed_at_iso": "2026-12-17T16:36:20.001023+02:00",
-      "duration_seconds": 2.84,
+      "started_at_bucharest": "17.12.2026 19:02:21",
+      "completed_at_bucharest": "17.12.2026 19:02:24",
+      "started_at_iso": "2026-12-17T19:02:21.475012+02:00",
+      "completed_at_iso": "2026-12-17T19:02:24.407030+02:00",
+      "duration_seconds": 2.93,
       "sources_checked": [
         "schweine.net",
         "3tres3"
@@ -115,9 +115,9 @@
       "new_or_modified_items_count": 0,
       "status": "FARA_NOUTATI",
       "status_label": "Fără Modificări Confirmate",
-      "last_check_bucharest": "17.12.2026 16:36:20",
+      "last_check_bucharest": "17.12.2026 19:02:24",
       "last_data_update_bucharest": "17.12.2026 15:38:28",
-      "dataset_sha256": "d21f2c36001df734f39cf8c76aa1b589bac7a606c87d3f6d3cd3d8d54e8a46ec",
+      "dataset_sha256": "8e0b8dabddb837312a6cb45ae1511585d19548f646eb569e3224bbc6ecb85db7",
       "errors": [],
       "metadata": {
         "week": "WK51",
