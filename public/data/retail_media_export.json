@@ -1982,12 +1982,12 @@
     }
   ],
   "competitive_intelligence": {
-    "release_id": "2026/WK51_fc79a5ac",
+    "release_id": "2026/WK51_3c5f4714",
     "promo_week": "WK51",
     "promo_year": 2026,
     "promo_period": "14–20 DEC 2026",
     "active_offers_only": true,
-    "synchronized_at_utc": "2026-12-16T21:37:49.296983+00:00",
+    "synchronized_at_utc": "2026-12-17T06:37:47.921204+00:00",
     "executive_summary": "WK51 2026 (14–20 DEC 2026): 9 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Lidl: Spată porc f.o. 12,90 lei/kg (card) / 17,90 lei/kg (std); PENNY: Pulpă porc f.o. 14,99 lei/kg (card) / 19,99 lei/kg (std); Lidl: Cotlet porc f.o. 19,90 lei/kg; Lidl: Ceafă porc f.o. 23,90 lei/kg; Lidl: Piept pui dezosat 24,50 lei/kg",
     "top_signals": [
       {
@@ -1998,8 +1998,8 @@
         "impact": "Minim intre ofertele verificate pentru acest KVI; reducere cupon Lidl Plus"
       },
       {
-        "source": "https://www.penny.ro/produse/carne-proaspata",
-        "date": "2026-12-16",
+        "source": "https://www.penny.ro/products/hb-pulpa-de-porc-fara-os-kg-rr953821",
+        "date": "2026-12-17",
         "type": "PRICE_LEADERSHIP",
         "signal": "PENNY: Pulpă porc f.o. 14,99 lei/kg (card) / 19,99 lei/kg (std)",
         "impact": "Minim intre ofertele verificate pentru acest KVI; reducere cu PENNY card"
@@ -2020,7 +2020,7 @@
       },
       {
         "source": "https://www.lidl.ro/p/piept-de-pui-dezosat/p11602152",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "type": "PRICE_LEADERSHIP",
         "signal": "Lidl: Piept pui dezosat 24,50 lei/kg",
         "impact": "Minim intre ofertele verificate pentru acest KVI; pret catalog standard"
@@ -2094,7 +2094,7 @@
         "business_implication": "Comparati preturile numai pentru produse si conditii echivalente.",
         "tactical_opportunity": "Verificati disponibilitatea si marja inainte de o reactie de pret.",
         "recommended_action": "Folositi ofertele verificate; pastrati N/V pentru restul.",
-        "source_and_date": "Promo Weekly WK51/2026 · 2026/WK51_fc79a5ac"
+        "source_and_date": "Promo Weekly WK51/2026 · 2026/WK51_3c5f4714"
       }
     ]
   },

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-scheduler-diagnosis",
-  "evaluated_at_bucharest": "16.12.2026 23:37:45 EET",
-  "evaluated_at_utc": "2026-12-16T21:37:45.265284+00:00",
+  "evaluated_at_bucharest": "17.12.2026 08:37:40 EET",
+  "evaluated_at_utc": "2026-12-17T06:37:40.964438+00:00",
   "timezone": "Europe/Bucharest",
   "schedule_rule": "Every Monday at 08:45 Europe/Bucharest",
   "target_release": {
@@ -12,10 +12,10 @@
   "active_release": {
     "week": "WK51",
     "year": 2026,
-    "release_id": "2026/WK51_3e50af00",
+    "release_id": "2026/WK51_fc79a5ac",
     "release_status": "RELEASE_PASS",
-    "published_at_utc": "2026-12-16T21:27:55.161946+00:00",
-    "dataset_sha256": "3e50af009da54c744dbde14f894ffca07344f897688a3da12aba3851b569a372"
+    "published_at_utc": "2026-12-16T21:37:49.292399+00:00",
+    "dataset_sha256": "fc79a5acb33de40edf26ee3931acf9fa817e6a46df53760d7f4c5f4617a25fb9"
   },
   "is_overdue": false,
   "status": "UP_TO_DATE",
@@ -26,13 +26,13 @@
     "nv_count": 16,
     "nc_count": 0,
     "release_eligible": true,
-    "dataset_sha256": "fc79a5acb33de40edf26ee3931acf9fa817e6a46df53760d7f4c5f4617a25fb9"
+    "dataset_sha256": "3c5f4714af6f67e64baaf2c503a15eeee80a919b50333f639e1648051ee7e016"
   },
   "result_code": "RELEASE_PUBLISHED",
   "recovery_action": "PUBLISHED_SUCCESSFULLY",
   "action_result": {
     "status": "RELEASE_PASS",
     "published_week": "WK51",
-    "stdout": "ces:\n  Release ID: 2026/WK51_fc79a5ac\n  Săptămână Promo: WK51\n  Preturi si semnale calculate exclusiv din release-ul activ\n  Fișier actualizat atomic: /home/runner/work/Fresh-Meat-Retail-BI/Fresh-Meat-Retail-BI/public/data/retail_media_export.json\n        Strategic Category Intelligence sincronizat automat cu noul release.\n\n=======================================================\n [SUCCES] WEEKLY PIPELINE FINALIZAT: RELEASE_PASS (PUBLICAT)\n=======================================================\n\n"
+    "stdout": "ces:\n  Release ID: 2026/WK51_3c5f4714\n  Săptămână Promo: WK51\n  Preturi si semnale calculate exclusiv din release-ul activ\n  Fișier actualizat atomic: /home/runner/work/Fresh-Meat-Retail-BI/Fresh-Meat-Retail-BI/public/data/retail_media_export.json\n        Strategic Category Intelligence sincronizat automat cu noul release.\n\n=======================================================\n [SUCCES] WEEKLY PIPELINE FINALIZAT: RELEASE_PASS (PUBLICAT)\n=======================================================\n\n"
   }
 }
