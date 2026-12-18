@@ -1,13 +1,13 @@
 {
-  "execution_date": "17.12.2026",
-  "start_time_bucharest": "2026-12-17 13:59:23",
-  "end_time_bucharest": "2026-12-17 13:59:35",
-  "start_time_iso": "2026-12-17T13:59:23.930498+02:00",
-  "end_time_iso": "2026-12-17T13:59:35.326740+02:00",
-  "duration_seconds": 11.4,
+  "execution_date": "18.12.2026",
+  "start_time_bucharest": "2026-12-18 10:08:08",
+  "end_time_bucharest": "2026-12-18 10:08:18",
+  "start_time_iso": "2026-12-18T10:08:08.081054+02:00",
+  "end_time_iso": "2026-12-18T10:08:18.356584+02:00",
+  "duration_seconds": 10.28,
   "total_publications": 14,
-  "total_new_articles_accepted": 20,
-  "total_verified_articles": 65,
+  "total_new_articles_accepted": 13,
+  "total_verified_articles": 67,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -41,43 +41,28 @@
       "website": "https://www.trendshrb.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 5,
+      "new_articles_count": 3,
       "new_accepted": [
         {
-          "title": "Alexandru Chira preia un nou mandat de Director General al Visit Oradea",
-          "published_at": "16.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/alexandru-chira-preia-un-nou-mandat-de-director-general-al-visit-oradea/"
+          "title": "Restaurant Corsarul, Oradea: 20 de ani de existență și două generații implicate în business",
+          "published_at": "17.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/restaurantul-corsarul-din-oradea-20-de-ani-de-existenta-si-doua-generatii-implicate-in-business/"
         },
         {
-          "title": "Voucherele de vacanță se mențin și în 2027. ANAT solicită predictibilitate pe termen lung",
-          "published_at": "16.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/voucherele-de-vacanta-se-mentin-si-in-2027-anat-solicita-predictibilitate-pe-termen-lung/"
+          "title": "Producătorul de bere Csíki din Sânsimion intră în Asociația Berarii României",
+          "published_at": "17.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/producatorul-de-bere-csiki-din-sansimion-intra-in-asociatia-berarii-romaniei/"
         },
         {
-          "title": "Ana Teleferic analizează extinderea domeniului schiabil Poiana Brașov – Râșnov. Sezonul de schi s-a deschis",
-          "published_at": "16.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/ana-teleferic-analizeaza-extinderea-domeniului-schiabil-poiana-brasov-rasnov-sezonul-de-schi-s-a-deschis/"
-        },
-        {
-          "title": "170 de ani de CIRIO, marcă istorică de interes național în Italia",
-          "published_at": "16.12.2026",
-          "url": "https://www.trendshrb.ro/nwsl_promo/170-de-ani-de-cirio-marca-istorica-de-interes-national-in-italia/"
-        },
-        {
-          "title": "Oana Manole: De la facilități la experiențe integrate – cum se redefinește segmentul Spa & Wellness",
-          "published_at": "16.12.2026",
-          "url": "https://www.trendshrb.ro/business/oana-manole-consultant-de-la-facilitati-la-experiente-integrate-cum-se-redefineste-segmentul-spa-wellness/"
+          "title": "Producătorii locali, băcăniile și restaurantele, în centrul unei noi campanii derulate de EconomieRurala.ro",
+          "published_at": "17.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/producatorii-locali-bacaniile-si-restaurantele-in-centrul-unei-noi-campanii-derulate-de-economierurala-ro/"
         }
       ],
-      "rejected_count": 1,
-      "rejected_details": [
-        {
-          "url": "https://www.trendshrb.ro/actual/170-de-ani-de-cirio-marca-istorica-de-interes-national-in-italia/",
-          "reason": "DUPLICATE_IN_BATCH"
-        }
-      ],
+      "rejected_count": 0,
+      "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "16.12.2026"
+      "latest_published_at": "17.12.2026"
     },
     {
       "pub_id": "modernbuyer",
@@ -85,14 +70,8 @@
       "website": "https://modernbuyer.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 1,
-      "new_accepted": [
-        {
-          "title": "Csaba Szilágyi, numit la conducerea departamentului de vânzări al Ursus Breweries",
-          "published_at": "17.12.2026",
-          "url": "https://modernbuyer.ro/csaba-szilagyi-numit-la-conducerea-departamentului-de-vanzari-al-ursus-breweries/"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 7,
@@ -104,37 +83,17 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 6,
+      "new_articles_count": 2,
       "new_accepted": [
         {
-          "title": "Auchan deschide un supermarket de mari dimensiuni in One Gallery Floreasca, proiectul multifuncțional dezvoltat de One United Properties",
+          "title": "Mesopotamia a deschis un restaurant în Voluntari și încheie 2026 cu 90 de unități în România",
           "published_at": "17.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/auchan-supermarket-one-gallery-floreasca.html"
+          "url": "https://www.retail-fmcg.ro/food-service/mesopotamia-restaurant-voluntari.html"
         },
         {
-          "title": "Henkel aniversează 150 de ani. De la primul detergent modern la un business global de peste 20 de miliarde de euro",
+          "title": "Producătorul român de prăjituri Casa Antonie pregătește extinderea în retail și are în plan o nouă unitate de producție",
           "published_at": "17.12.2026",
-          "url": "https://www.retail-fmcg.ro/fmcg/henkel-aniverseaza-150-de-ani.html"
-        },
-        {
-          "title": "Freshful NOW se extinde în afara Capitalei: Constanța, prima piață pe care supermarketul cu livrare ultrarapidă intră după București",
-          "published_at": "17.12.2026",
-          "url": "https://www.retail-fmcg.ro/e-commerce-2/freshful-now-constanta-livrare-ultrarapida.html"
-        },
-        {
-          "title": "Popeyes inaugurează al patrulea restaurant din Ilfov, la Domnești",
-          "published_at": "17.12.2026",
-          "url": "https://www.retail-fmcg.ro/food-service/popeyes-al-patrulea-restaurant-ilfov-domnesti.html"
-        },
-        {
-          "title": "Ursus Breweries îl numește pe Csaba Szilágyi în funcția de Vicepreședinte Vânzări",
-          "published_at": "17.12.2026",
-          "url": "https://www.retail-fmcg.ro/fmcg/ursus-breweries-csaba-szilagyi-vicepresedinte-vanzari.html"
-        },
-        {
-          "title": "Lidl deschide în zona Obor din București cel mai mare magazin din rețeaua sa și alte patru în țară",
-          "published_at": "17.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/lidl-romania-obor-cel-mai-mare-magazin.html"
+          "url": "https://www.retail-fmcg.ro/fmcg/casa-antonie-extinderea-in-retail.html"
         }
       ],
       "rejected_count": 0,
@@ -151,20 +110,20 @@
       "new_articles_count": 2,
       "new_accepted": [
         {
-          "title": "Tirlán și Lakeland discută o fuziune: fermierii ar păstra integral proprietatea asupra noii cooperative",
-          "published_at": "17.12.2026",
-          "url": "https://www.meat-milk.ro/article/tirlan-si-lakeland-discuta-o-fuziune-fermierii-ar-pastra-integral-proprietatea-asupra-noii-cooperative-QLJLE5gP"
+          "title": "Sărbători cu lumină. Un An Nou pe care să-l scriem împreună.",
+          "published_at": "18.12.2026",
+          "url": "https://www.meat-milk.ro/article/sarbatori-cu-lumina-un-an-nou-pe-care-sa-l-scriem-impreuna-Mo6tZcLu"
         },
         {
-          "title": "Prețurile lactatelor scad la licitația GDT: laptele praf conduce declinul de final de an",
-          "published_at": "17.12.2026",
-          "url": "https://www.meat-milk.ro/article/preturile-lactatelor-scad-la-licitatia-gdt-laptele-praf-conduce-declinul-de-final-de-an-3Kztixfd"
+          "title": "Siguranța muncii în ferme: prevenția intră în discuțiile miniștrilor europeni ai agriculturii",
+          "published_at": "18.12.2026",
+          "url": "https://www.meat-milk.ro/article/siguranta-muncii-in-ferme-preventia-intra-in-discutiile-ministrilor-europeni-ai-agriculturii-wG8evanS"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 10,
-      "latest_published_at": "17.12.2026"
+      "final_top3_count": 12,
+      "latest_published_at": "18.12.2026"
     },
     {
       "pub_id": "retailro",
@@ -253,25 +212,25 @@
       "new_articles_count": 3,
       "new_accepted": [
         {
-          "title": "El Foro Ganadero-Cárnico y la Ueeca firman un marco de colaboración para basar la producción cárnica en el conocimiento científico El Foro Ganadero-Cárnico (FGC) y la Unión de Entidades Españolas de Ciencia Animal (Ueeca) han firmado un marco de colaboración.... Más información",
-          "published_at": "17.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73126/kw/El+Foro+Ganadero-C%C3%A1rnico+y+la+Ueeca+firman+un+marco+de+colaboraci%C3%B3n+para+basar+la+producci%C3%B3n+c%C3%A1rnica+en+el+conocimiento+cient%C3%ADfico"
+          "title": "La producción mundial de carne crecerá un 1,8% en 2026, impulsada por la carne de pollo La producción mundial de carne alcanzará los 394,7 millones de toneladas en 2026, un 1,8 % más que el año anterior, según las... Más información",
+          "published_at": "18.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73135/kw/La+producci%C3%B3n+mundial+de+carne+crecer%C3%A1+un+1%2C8%25+en+2026%2C+impulsada+por+la+carne+de+pollo"
         },
         {
-          "title": "Provacuno vuelve a impulsar una acción solidaria con 1.500 raciones de fricandó de ternera para comedores sociales de Barcelona",
-          "published_at": "17.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73132/kw/Provacuno+vuelve+a+impulsar+una+acci%C3%B3n+solidaria+con+1.500+raciones+de+fricand%C3%B3+de+ternera+para+comedores+sociales+de+Barcelona"
+          "title": "Asici promociona el Jamón Ibérico en China como fuente de inspiración artística",
+          "published_at": "18.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73137/kw/Asici+promociona+el+Jam%C3%B3n+Ib%C3%A9rico+en+China+como+fuente+de+inspiraci%C3%B3n+art%C3%ADstica+%26nbsp%3B"
         },
         {
-          "title": "Acuerdo por cinco millones de euros para cerrar la vía civil del brote de listeriosis de Magrudis",
-          "published_at": "17.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73131/kw/Acuerdo+por+cinco+millones+de+euros+para+cerrar+la+v%C3%ADa+civil+del+brote+de+listeriosis+de+Magrudis"
+          "title": "Provacuno e Ifema Madrid firman un acuerdo para impulsar la proyección internacional del vacuno español en Anuga Select Ibérica",
+          "published_at": "18.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73134/kw/Provacuno+e+Ifema+Madrid+firman+un+acuerdo+para+impulsar+la+proyecci%C3%B3n+internacional+del+vacuno+espa%C3%B1ol+en+Anuga+Select+Ib%C3%A9rica"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "17.12.2026"
+      "latest_published_at": "18.12.2026"
     },
     {
       "pub_id": "frs",
@@ -282,19 +241,19 @@
       "new_articles_count": 3,
       "new_accepted": [
         {
-          "title": "Consum abre su primera tienda en Balaguer (Lleida) y culmina su plan de aperturas de 2026 en Cataluña",
+          "title": "Alcampo cierra un acuerdo con Disa para abrir tiendas en gasolineras Shell",
           "published_at": "17.12.2026",
-          "url": "https://www.foodretail.es/retailers/consum-abre-su-primera-tienda-en-balaguer-lleida-y-culmina-su-plan-de-aperturas-de-2026-en-cataluna.html"
+          "url": "https://www.foodretail.es/retailers/alcampo-cierra-un-acuerdo-con-disa-para-abrir-tiendas-en-gasolineras-shell.html"
         },
         {
-          "title": "Action acelera su expansión en España con una nueva apertura en Sevilla",
+          "title": "Poundland, salvada de la quiebra: un grupo de inversión inmobiliario se hace con el negocio",
           "published_at": "17.12.2026",
-          "url": "https://www.foodretail.es/retailers/action-acelera-su-expansion-en-espana-con-una-nueva-apertura-en-sevilla.html"
+          "url": "https://www.foodretail.es/retailers/poundland-salvada-de-la-quiebra-un-grupo-de-inversion-inmobiliario-se-hace-con-el-negocio.html"
         },
         {
-          "title": "Tesco pone a prueba un sistema de envíos por dron en Reino Unido",
+          "title": "1 Alcampo renueva su hipermercado de La Goteta, en Alicante, tras invertir nueve millones de euros",
           "published_at": "17.12.2026",
-          "url": "https://www.foodretail.es/retailers/tesco-pone-a-prueba-un-sistema-de-envios-por-dron-en-reino-unido.html"
+          "url": "https://www.foodretail.es/retailers/alcampo-renueva-su-hipermercado-de-la-goteta-en-alicante-tras-invertir-nueve-millones-de-euros.html"
         }
       ],
       "rejected_count": 0,

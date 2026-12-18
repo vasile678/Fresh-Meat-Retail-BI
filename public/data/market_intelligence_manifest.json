@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0-market-intelligence-manifest",
   "platform_policy": "ALWAYS_SHOW_LATEST_VERIFIED_MARKET_INTELLIGENCE",
-  "generated_at_utc": "2026-12-18T01:02:47.857289+02:00",
+  "generated_at_utc": "2026-12-18T10:08:20.484231+02:00",
   "execution_timezone": "Europe/Bucharest",
   "modules": {
     "promo_weekly": {
@@ -55,27 +55,27 @@
       "module_id": "retail_media_monitor",
       "title": "Retail Media Monitor (Presă Specializată)",
       "schedule": "Zilnic, 09:00 Europe/Bucharest",
-      "last_verified_update": "17.12.2026 13:59:37",
-      "last_check_bucharest": "17.12.2026 13:59:37",
-      "last_data_update_bucharest": "17.12.2026 13:59:37",
+      "last_verified_update": "18.12.2026 10:08:20",
+      "last_check_bucharest": "18.12.2026 10:08:20",
+      "last_data_update_bucharest": "18.12.2026 10:08:20",
       "refresh_status": "ACTUALIZAT",
       "refresh_status_label": "Noutăți Confirmate",
-      "updated_date": "17.12.2026",
-      "updated_time": "13:59:37",
-      "period": "10.12.2026 – 17.12.2026 (Ultimele 7 zile)",
+      "updated_date": "18.12.2026",
+      "updated_time": "10:08:20",
+      "period": "11.12.2026 – 18.12.2026 (Ultimele 7 zile)",
       "status": "ACTIVE_MONITORED",
       "data_file": "/data/retail_media_export.json",
-      "dataset_sha256": "6aa8510b0ae79d4c2bfd06efdec64bed13066f357ab578956654ebad8be5e3e6",
+      "dataset_sha256": "1dad28b387092a58036f44e16f86026be8ea8e076f2052f84966b726237af4d2",
       "verified_publications_count": 14,
-      "verified_articles_count": 65
+      "verified_articles_count": 67
     },
     "strategic_category_insights": {
       "module_id": "strategic_category_insights",
       "title": "Strategic Category Insights",
       "schedule": "Zilnic, după sincronizarea surselor relevante de piață",
-      "last_verified_update": "17.12.2026 13:59:37",
-      "updated_date": "17.12.2026",
-      "updated_time": "13:59:37",
+      "last_verified_update": "18.12.2026 10:08:20",
+      "updated_date": "18.12.2026",
+      "updated_time": "10:08:20",
       "status": "SYNCHRONIZED",
       "sources": [
         "PROMO_WEEKLY (Prețuri & Mecanici KVI)",
