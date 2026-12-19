@@ -1,0 +1,79 @@
+{
+  "schema_version": "2.0-refresh-audit-receipt",
+  "execution_id": "EXEC_EU_PORK_MARKET_20261219_202926_d75baf",
+  "module": "eu_pork_market",
+  "module_title": "EU Pork Market",
+  "started_at_bucharest": "19.12.2026 20:29:24",
+  "completed_at_bucharest": "19.12.2026 20:29:26",
+  "started_at_iso": "2026-12-19T20:29:24.702242+02:00",
+  "completed_at_iso": "2026-12-19T20:29:26.999653+02:00",
+  "duration_seconds": 2.3,
+  "sources_checked": [
+    "schweine.net",
+    "3tres3"
+  ],
+  "sources_unavailable": [
+    "ISN / Internet Pig Auction",
+    "Denmark Danish Crown",
+    "Poland (ZMI) Class E",
+    "ISN / Internet Pig Auction: No validated auction series"
+  ],
+  "primary_sources": [
+    "schweine.net"
+  ],
+  "secondary_sources": [
+    "3tres3"
+  ],
+  "classification_counts": {
+    "confirmat_primar": 0,
+    "confirmat_secundar": 5,
+    "neconfirmat": 3,
+    "indisponibil": 0
+  },
+  "fallback_events": [
+    {
+      "entity": "Germany VEZG",
+      "primary": "Germany - VEZG",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    },
+    {
+      "entity": "Spain Mercolleida",
+      "primary": "Mercolleida",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    },
+    {
+      "entity": "Italy CUN 156–200 kg",
+      "primary": "CUN - 156/200 kg",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    },
+    {
+      "entity": "Netherlands Vion",
+      "primary": "Netherlands - Vion",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    },
+    {
+      "entity": "France MPB",
+      "primary": "France - MPF",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    }
+  ],
+  "is_fallback_engaged": true,
+  "new_or_modified_items_count": 0,
+  "status": "FARA_NOUTATI",
+  "status_label": "Fără Modificări Confirmate",
+  "last_check_bucharest": "19.12.2026 20:29:26",
+  "last_data_update_bucharest": "18.12.2026 17:02:17",
+  "dataset_sha256": "e5d7e242f78467dfe9659ec3c45c9ca6f4a5b36dc136ae6f00a070554e695c6b",
+  "errors": [],
+  "metadata": {
+    "week": "WK51",
+    "year": 2026,
+    "benchmarks_count": 8,
+    "is_fallback_engaged": true
+  }
+}
