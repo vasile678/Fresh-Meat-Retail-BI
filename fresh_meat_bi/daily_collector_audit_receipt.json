@@ -1,12 +1,12 @@
 {
-  "execution_date": "19.12.2026",
-  "start_time_bucharest": "2026-12-19 09:47:57",
-  "end_time_bucharest": "2026-12-19 09:48:05",
-  "start_time_iso": "2026-12-19T09:47:57.289494+02:00",
-  "end_time_iso": "2026-12-19T09:48:05.458734+02:00",
-  "duration_seconds": 8.17,
+  "execution_date": "20.12.2026",
+  "start_time_bucharest": "2026-12-20 12:45:04",
+  "end_time_bucharest": "2026-12-20 12:45:27",
+  "start_time_iso": "2026-12-20T12:45:04.797136+02:00",
+  "end_time_iso": "2026-12-20T12:45:27.685857+02:00",
+  "duration_seconds": 22.89,
   "total_publications": 14,
-  "total_new_articles_accepted": 11,
+  "total_new_articles_accepted": 1,
   "total_verified_articles": 63,
   "publications_audit": [
     {
@@ -54,14 +54,8 @@
       "website": "https://modernbuyer.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 1,
-      "new_accepted": [
-        {
-          "title": "Freshful NOW se extinde în afara Capitalei",
-          "published_at": "18.12.2026",
-          "url": "https://modernbuyer.ro/freshful-now-se-extinde-in-afara-capitalei/"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 1,
       "rejected_details": [
         {
@@ -78,38 +72,18 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 5,
+      "new_articles_count": 1,
       "new_accepted": [
         {
-          "title": "Fressnapf continuă expansiunea în România, unde operează peste 30 de magazine. O ultimă deschidere în acest an, la Timișoara",
-          "published_at": "18.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/fressnapf-o-ultima-deschidere-in-acest-an-la-timisoara.html"
-        },
-        {
-          "title": "McDonald’s deschide un nou restaurant în Târgoviște",
-          "published_at": "18.12.2026",
-          "url": "https://www.retail-fmcg.ro/food-service/mcdonalds-deschide-restaurant-targoviste.html"
-        },
-        {
-          "title": "LUCA aduce pe mesele de Sărbători cozonacul cu Nutella",
-          "published_at": "18.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/luca-sarbatori-cozonac-cu-nutella.html"
-        },
-        {
-          "title": "Burger King deschide primul restaurant Drive-Thru din Sighișoara și ajunge la 45 de unități în România",
-          "published_at": "18.12.2026",
-          "url": "https://www.retail-fmcg.ro/food-service/burger-king-restaurant-drive-thru-sighisoara.html"
-        },
-        {
-          "title": "Colliers: Vânzările din retailul românesc, în scădere cu 4,5% în primele zece luni din 2026",
-          "published_at": "18.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/colliers-vanzari-retailul-romanesc-in-scadere-2026.html"
+          "title": "Retail & FMCG – Sinteza Săptămânii 14 – 18 decembrie 2026",
+          "published_at": "19.12.2026",
+          "url": "https://www.retail-fmcg.ro/analize/retail-sinteza-18-decembrie-2026.html"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "18.12.2026"
+      "latest_published_at": "19.12.2026"
     },
     {
       "pub_id": "meatmilk",
@@ -208,23 +182,12 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 2,
-      "new_accepted": [
-        {
-          "title": "Nico Jamones despliega una campaña multicanal esta Navidad",
-          "published_at": "19.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73140/kw/Nico+Jamones+despliega+una+campa%C3%B1a+multicanal+esta+Navidad"
-        },
-        {
-          "title": "La pularda y el jamón ibérico de cebo, entre los alimentos que más han encarecido los precios esta Navidad",
-          "published_at": "19.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73139/kw/La+pularda+y+el+jam%C3%B3n+ib%C3%A9rico+de+cebo%2C+entre+los+alimentos+que+m%C3%A1s+han+encarecido+los+precios+esta+Navidad"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "19.12.2026"
+      "latest_published_at": "20.12.2026"
     },
     {
       "pub_id": "frs",
@@ -232,24 +195,8 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
-      "new_accepted": [
-        {
-          "title": "Consum inaugura su primer centro de distribución online en Paterna (Valencia) después de una inversión de 22 millones de euros",
-          "published_at": "18.12.2026",
-          "url": "https://www.foodretail.es/retailers/consum-inaugura-su-primer-centro-de-distribucion-online-en-paterna-valencia-despues-de-una-inversion-de-22-millones-de-euros.html"
-        },
-        {
-          "title": "5 La Sirena se refuerza en Cataluña con la apertura de una tienda en Agramunt (Lleida)",
-          "published_at": "18.12.2026",
-          "url": "https://www.foodretail.es/retailers/la-sirena-se-refuerza-en-cataluna-con-la-apertura-de-una-tienda-en-agramunt-lleida.html"
-        },
-        {
-          "title": "3 Spar Gran Canaria desvela sus planes para 2027: cuatro nuevas tiendas, diez reformas y más foco en el formato 'Spar City' de última generación",
-          "published_at": "18.12.2026",
-          "url": "https://www.foodretail.es/retailers/spar-gran-canaria-desvela-sus-planes-para-2027-cuatro-nuevas-tiendas-diez-reformas-y-mas-foco-en-el-formato-spar-city-de-ultima-generacion.html"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
