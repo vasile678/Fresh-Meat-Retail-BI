@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-scheduler-diagnosis",
-  "evaluated_at_bucharest": "21.12.2026 09:53:45 EET",
-  "evaluated_at_utc": "2026-12-21T07:53:45.646973+00:00",
+  "evaluated_at_bucharest": "21.12.2026 15:34:23 EET",
+  "evaluated_at_utc": "2026-12-21T13:34:23.287320+00:00",
   "timezone": "Europe/Bucharest",
   "schedule_rule": "Every Monday at 08:45 Europe/Bucharest",
   "target_release": {
@@ -10,43 +10,29 @@
     "period": "21–27 DEC 2026"
   },
   "active_release": {
-    "week": "WK51",
+    "week": "WK52",
     "year": 2026,
-    "release_id": "2026/WK51_6c640d17",
+    "release_id": "2026/WK52_107063ff",
     "release_status": "RELEASE_PASS",
-    "published_at_utc": "2026-12-20T14:27:42.509817+00:00",
-    "dataset_sha256": "6c640d1784a421c1c300b62732a832c3316a8f4e74e1704c5d79fee5060c07f7"
+    "published_at_utc": "2026-12-21T07:53:51.549478+00:00",
+    "dataset_sha256": "107063ffb813e329da5e1c06ed427cfcf0d2e56799c2201491b91eef42cd8202"
   },
-  "is_overdue": true,
+  "is_overdue": false,
   "status": "UP_TO_DATE",
-  "recovery_check": {
-    "dataset_path": "/home/runner/work/Fresh-Meat-Retail-BI/Fresh-Meat-Retail-BI/fresh_meat_bi/PROMO_WEEKLY_CANONICAL_LOCK_WK52.json",
-    "dataset_exists": false,
-    "research_receipt_exists": false,
-    "reconciliation_receipt_exists": false,
-    "missing_prerequisites": [
-      "DATASET_MISSING (PROMO_WEEKLY_CANONICAL_LOCK_WK52.json)",
-      "RESEARCH_RECEIPT_MISSING (RESEARCH_RECEIPT_WK52.json)",
-      "RECONCILIATION_RECEIPT_MISSING (RECONCILIATION_RECEIPT_WK52.json)"
-    ],
-    "can_auto_publish": false,
-    "policy": "FAIL_CLOSED"
-  },
-  "block_reason": "MISSING_VERIFIED_PREREQUISITES",
-  "detail": "Ora 08:45 a trecut pentru săptămâna WK52 (21–27 DEC 2026), dar dovezile verificate 25/25 lipsesc (DATASET_MISSING (PROMO_WEEKLY_CANONICAL_LOCK_WK52.json), RESEARCH_RECEIPT_MISSING (RESEARCH_RECEIPT_WK52.json), RECONCILIATION_RECEIPT_MISSING (RECONCILIATION_RECEIPT_WK52.json)). Conform politicii FAIL_CLOSED, raportul anterior (WK51 2026) este păstrat ca ultim raport oficial validat.",
+  "detail": "Raportul curent (WK52) este conform cu calendarul de publicare.",
   "collector_audit": {
     "coverage": "25/25",
-    "verified_count": 6,
-    "nv_count": 19,
+    "verified_count": 7,
+    "nv_count": 18,
     "nc_count": 0,
     "release_eligible": true,
-    "dataset_sha256": "107063ffb813e329da5e1c06ed427cfcf0d2e56799c2201491b91eef42cd8202"
+    "dataset_sha256": "9fc0a0bbb58cb73960b13785d0b814fb4ceb4589b273e0835c775e8ece345e4a"
   },
   "result_code": "RELEASE_PUBLISHED",
   "recovery_action": "PUBLISHED_SUCCESSFULLY",
   "action_result": {
     "status": "RELEASE_PASS",
     "published_week": "WK52",
-    "stdout": "ces:\n  Release ID: 2026/WK52_107063ff\n  Săptămână Promo: WK52\n  Preturi si semnale calculate exclusiv din release-ul activ\n  Fișier actualizat atomic: /home/runner/work/Fresh-Meat-Retail-BI/Fresh-Meat-Retail-BI/public/data/retail_media_export.json\n        Strategic Category Intelligence sincronizat automat cu noul release.\n\n=======================================================\n [SUCCES] WEEKLY PIPELINE FINALIZAT: RELEASE_PASS (PUBLICAT)\n=======================================================\n\n"
+    "stdout": "ces:\n  Release ID: 2026/WK52_9fc0a0bb\n  Săptămână Promo: WK52\n  Preturi si semnale calculate exclusiv din release-ul activ\n  Fișier actualizat atomic: /home/runner/work/Fresh-Meat-Retail-BI/Fresh-Meat-Retail-BI/public/data/retail_media_export.json\n        Strategic Category Intelligence sincronizat automat cu noul release.\n\n=======================================================\n [SUCCES] WEEKLY PIPELINE FINALIZAT: RELEASE_PASS (PUBLICAT)\n=======================================================\n\n"
   }
 }
