@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "21.12.2026 09:53:51",
+  "last_updated_at": "21.12.2026 11:37:25",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
@@ -133,14 +133,14 @@
     },
     "retail_media_monitor": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20261220_124529_ad0a3d",
+      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20261221_113725_57a727",
       "module": "retail_media_monitor",
       "module_title": "Retail Media Monitor",
-      "started_at_bucharest": "20.12.2026 12:45:04",
-      "completed_at_bucharest": "20.12.2026 12:45:29",
-      "started_at_iso": "2026-12-20T12:45:04.797136+02:00",
-      "completed_at_iso": "2026-12-20T12:45:29.648970+02:00",
-      "duration_seconds": 24.85,
+      "started_at_bucharest": "21.12.2026 11:37:16",
+      "completed_at_bucharest": "21.12.2026 11:37:25",
+      "started_at_iso": "2026-12-21T11:37:16.372268+02:00",
+      "completed_at_iso": "2026-12-21T11:37:25.535542+02:00",
+      "duration_seconds": 9.16,
       "sources_checked": [
         "Revista Progresiv",
         "Revista Piața",
@@ -160,6 +160,9 @@
       "sources_unavailable": [
         "Revista Progresiv: RETAINED_VERIFIED_FAIL_CLOSED",
         "Revista Piața: RETAINED_VERIFIED_FAIL_CLOSED",
+        "Trends HRB: RETAINED_VERIFIED_FAIL_CLOSED",
+        "Modern Buyer: RETAINED_VERIFIED_FAIL_CLOSED",
+        "Retail-FMCG: RETAINED_VERIFIED_FAIL_CLOSED",
         "Retail.ro: RETAINED_VERIFIED_FAIL_CLOSED",
         "RetailArena.ro: RETAINED_VERIFIED_FAIL_CLOSED",
         "Pig Progress: RETAINED_VERIFIED_FAIL_CLOSED",
@@ -203,20 +206,20 @@
         "confirmat_primar": 0,
         "confirmat_secundar": 63,
         "neconfirmat": 0,
-        "indisponibil": 30
+        "indisponibil": 38
       },
       "fallback_events": [],
       "is_fallback_engaged": true,
-      "new_or_modified_items_count": 1,
+      "new_or_modified_items_count": 3,
       "status": "ACTUALIZAT",
       "status_label": "Noutăți Confirmate",
-      "last_check_bucharest": "20.12.2026 12:45:29",
-      "last_data_update_bucharest": "20.12.2026 12:45:29",
-      "dataset_sha256": "42b13bc007b3cfcb31adbc049e949f373457e1a4e1aa0af2f0cf8f4eb7790214",
+      "last_check_bucharest": "21.12.2026 11:37:25",
+      "last_data_update_bucharest": "21.12.2026 11:37:25",
+      "dataset_sha256": "0bf3bd007f197dd4b9c658e076b4737c8801e7af681817c17661c72cafa3482c",
       "errors": [],
       "metadata": {
-        "edition_date": "20.12.2026",
-        "edition_time": "12:45",
+        "edition_date": "21.12.2026",
+        "edition_time": "11:37",
         "total_verified_articles": 63,
         "is_fallback_engaged": false
       }

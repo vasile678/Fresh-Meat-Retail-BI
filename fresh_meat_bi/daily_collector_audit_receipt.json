@@ -1,12 +1,12 @@
 {
-  "execution_date": "20.12.2026",
-  "start_time_bucharest": "2026-12-20 12:45:04",
-  "end_time_bucharest": "2026-12-20 12:45:27",
-  "start_time_iso": "2026-12-20T12:45:04.797136+02:00",
-  "end_time_iso": "2026-12-20T12:45:27.685857+02:00",
-  "duration_seconds": 22.89,
+  "execution_date": "21.12.2026",
+  "start_time_bucharest": "2026-12-21 11:37:16",
+  "end_time_bucharest": "2026-12-21 11:37:24",
+  "start_time_iso": "2026-12-21T11:37:16.372268+02:00",
+  "end_time_iso": "2026-12-21T11:37:24.919226+02:00",
+  "duration_seconds": 8.55,
   "total_publications": 14,
-  "total_new_articles_accepted": 1,
+  "total_new_articles_accepted": 3,
   "total_verified_articles": 63,
   "publications_audit": [
     {
@@ -39,8 +39,8 @@
       "pub_id": "trendshrb",
       "name": "Trends HRB",
       "website": "https://www.trendshrb.ro/",
-      "status": "LIVE_FETCH_OK",
-      "candidates_scanned": 6,
+      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
+      "candidates_scanned": 0,
       "new_articles_count": 0,
       "new_accepted": [],
       "rejected_count": 0,
@@ -52,17 +52,12 @@
       "pub_id": "modernbuyer",
       "name": "Modern Buyer",
       "website": "https://modernbuyer.ro/",
-      "status": "LIVE_FETCH_OK",
-      "candidates_scanned": 6,
+      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
+      "candidates_scanned": 0,
       "new_articles_count": 0,
       "new_accepted": [],
-      "rejected_count": 1,
-      "rejected_details": [
-        {
-          "url": "https://modernbuyer.ro/viorica-laudescu-carrefour-am-pregatit-pentru-finalul-de-an-un-mix-de-campanii-ingenioase-si-experiente-care-aduc-oamenii-impreuna/",
-          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
-        }
-      ],
+      "rejected_count": 0,
+      "rejected_details": [],
       "final_top3_count": 5,
       "latest_published_at": "18.12.2026"
     },
@@ -70,16 +65,10 @@
       "pub_id": "retailfmcg",
       "name": "Retail-FMCG",
       "website": "https://www.retail-fmcg.ro/",
-      "status": "LIVE_FETCH_OK",
-      "candidates_scanned": 6,
-      "new_articles_count": 1,
-      "new_accepted": [
-        {
-          "title": "Retail & FMCG – Sinteza Săptămânii 14 – 18 decembrie 2026",
-          "published_at": "19.12.2026",
-          "url": "https://www.retail-fmcg.ro/analize/retail-sinteza-18-decembrie-2026.html"
-        }
-      ],
+      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
+      "candidates_scanned": 0,
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
@@ -182,12 +171,28 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "Alemania confirma tres casos de peste porcina africana en jabalíes en el Palatinado meridional Las administraciones de los distritos de Germersheim y Südliche Weinstraße, en el estado federado de Renania-Palatinado... Más información",
+          "published_at": "21.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73159/kw/Alemania+confirma+tres+casos+de+peste+porcina+africana+en+jabal%C3%ADes+en+el+Palatinado+meridional"
+        },
+        {
+          "title": "Filipinas exime a las industrias cárnicas elaboradoras del veto a las importaciones de porcino",
+          "published_at": "21.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73163/kw/Filipinas+exime+a+las+industrias+c%C3%A1rnicas+elaboradoras+del+veto+a+las+importaciones+de+porcino"
+        },
+        {
+          "title": "Greg Dempsey, elegido presidente del Consejo de Administración de la EFSA",
+          "published_at": "21.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73160/kw/Greg+Dempsey%2C+elegido+presidente+del+Consejo+de+Administraci%C3%B3n+de+la+EFSA"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "20.12.2026"
+      "latest_published_at": "21.12.2026"
     },
     {
       "pub_id": "frs",
