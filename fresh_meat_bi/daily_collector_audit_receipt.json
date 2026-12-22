@@ -1,13 +1,13 @@
 {
-  "execution_date": "21.12.2026",
-  "start_time_bucharest": "2026-12-21 11:37:16",
-  "end_time_bucharest": "2026-12-21 11:37:24",
-  "start_time_iso": "2026-12-21T11:37:16.372268+02:00",
-  "end_time_iso": "2026-12-21T11:37:24.919226+02:00",
-  "duration_seconds": 8.55,
+  "execution_date": "22.12.2026",
+  "start_time_bucharest": "2026-12-22 10:45:56",
+  "end_time_bucharest": "2026-12-22 10:46:05",
+  "start_time_iso": "2026-12-22T10:45:56.344559+02:00",
+  "end_time_iso": "2026-12-22T10:46:05.671644+02:00",
+  "duration_seconds": 9.33,
   "total_publications": 14,
-  "total_new_articles_accepted": 3,
-  "total_verified_articles": 63,
+  "total_new_articles_accepted": 16,
+  "total_verified_articles": 61,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -39,40 +39,98 @@
       "pub_id": "trendshrb",
       "name": "Trends HRB",
       "website": "https://www.trendshrb.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 6,
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "Spartan își extinde rețeaua în sud-estul țării cu două restaurante noi, în Tulcea și Brăila",
+          "published_at": "21.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/spartan-isi-extinde-reteaua-in-sud-estul-tarii-cu-doua-restaurante-noi-in-tulcea-si-braila/"
+        },
+        {
+          "title": "Burger King ajunge la 45 de restaurante, odată cu deschiderea primului Drive-Thru din Sighișoara",
+          "published_at": "21.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/burger-king-ajunge-la-45-de-restaurante-odata-cu-deschiderea-primului-drive-thru-din-sighisoara/"
+        },
+        {
+          "title": "Simona Constantinescu, FIHR: O piață susținută în principal de cererea internă are nevoie și de alte măsuri",
+          "published_at": "18.12.2026",
+          "url": "https://www.trendshrb.ro/stiri/simona-constantinescu-fihr-o-piata-sustinuta-in-principal-de-cererea-interna-are-nevoie-si-de-alte-masuri/"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "17.12.2026"
+      "latest_published_at": "21.12.2026"
     },
     {
       "pub_id": "modernbuyer",
       "name": "Modern Buyer",
       "website": "https://modernbuyer.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
-      "new_articles_count": 0,
-      "new_accepted": [],
-      "rejected_count": 0,
-      "rejected_details": [],
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 6,
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "Obiectivul PENNY: 1.000 de magazine până în 2035",
+          "published_at": "21.12.2026",
+          "url": "https://modernbuyer.ro/obiectivul-penny-1-000-de-magazine-pana-in-2035/"
+        },
+        {
+          "title": "Auchan își continuă extinderea multiformat",
+          "published_at": "21.12.2026",
+          "url": "https://modernbuyer.ro/36410-2/"
+        },
+        {
+          "title": "Retrospectiva Wolt 2026: Tendințele intens discutate în social media s-au transformat rapid în obiceiuri zilnice de consum",
+          "published_at": "21.12.2026",
+          "url": "https://modernbuyer.ro/obiceiuri-zilnice-de-consum/"
+        }
+      ],
+      "rejected_count": 1,
+      "rejected_details": [
+        {
+          "url": "https://modernbuyer.ro/glovo-retrospectiva-226-tendinte-si-particularitati-de-consum-in-marile-orase-ale-romaniei/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        }
+      ],
       "final_top3_count": 5,
-      "latest_published_at": "18.12.2026"
+      "latest_published_at": "21.12.2026"
     },
     {
       "pub_id": "retailfmcg",
       "name": "Retail-FMCG",
       "website": "https://www.retail-fmcg.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 6,
+      "new_articles_count": 4,
+      "new_accepted": [
+        {
+          "title": "Wolt: Cum se schimbă comportamentul de consum al românilor în 2026. Tendințele virale din social media se reflectă în comenzile de pe platformă",
+          "published_at": "21.12.2026",
+          "url": "https://www.retail-fmcg.ro/e-commerce-2/wolt-comportament-consum-romani-2026-tendinte.html"
+        },
+        {
+          "title": "PENNY reaches 500 stores in Romania and targets 1,000 by 2035",
+          "published_at": "21.12.2026",
+          "url": "https://www.retail-fmcg.ro/english/penny-reaches-500-stores-in-romania-and-targets-1000-by-2035.html"
+        },
+        {
+          "title": "Piața Home Care: sezonalitatea, promoțiile și eficiența produselor influențează comportamentul de cumpărare",
+          "published_at": "21.12.2026",
+          "url": "https://www.retail-fmcg.ro/fmcg/piata-home-care-ce-influenteaza-comportamentul-de-cumparare.html"
+        },
+        {
+          "title": "METRO România, pe locul trei în clasamentul principalelor subsidiare ale grupului german, cu vânzări de aproape 2,2 miliarde de euro în anul financiar 2025/2026",
+          "published_at": "21.12.2026",
+          "url": "https://www.retail-fmcg.ro/retail/metro-romania-pe-locul-trei-in-clasamentul-principalelor-subsidiare-ale-grupului.html"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "19.12.2026"
+      "latest_published_at": "21.12.2026"
     },
     {
       "pub_id": "meatmilk",
@@ -84,7 +142,7 @@
       "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 10,
+      "final_top3_count": 8,
       "latest_published_at": "18.12.2026"
     },
     {
@@ -174,25 +232,25 @@
       "new_articles_count": 3,
       "new_accepted": [
         {
-          "title": "Alemania confirma tres casos de peste porcina africana en jabalíes en el Palatinado meridional Las administraciones de los distritos de Germersheim y Südliche Weinstraße, en el estado federado de Renania-Palatinado... Más información",
-          "published_at": "21.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73159/kw/Alemania+confirma+tres+casos+de+peste+porcina+africana+en+jabal%C3%ADes+en+el+Palatinado+meridional"
+          "title": "Anice condena los hechos de la 'Operación Karoshi' y pide depurar todas las responsabilidades La Asociación Nacional de Industrias de la Carne de España (Anice) ha condenado cualquier práctica que comprometa la seguridad... Más información",
+          "published_at": "22.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73177/kw/Anice+condena+los+hechos+de+la+%26%2339%3BOperaci%C3%B3n+Karoshi%26%2339%3B+y+pide+depurar+todas+las+responsabilidades"
         },
         {
-          "title": "Filipinas exime a las industrias cárnicas elaboradoras del veto a las importaciones de porcino",
-          "published_at": "21.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73163/kw/Filipinas+exime+a+las+industrias+c%C3%A1rnicas+elaboradoras+del+veto+a+las+importaciones+de+porcino"
+          "title": "Provacuno elabora 700 menús solidarios esta Navidad junto a 15 chefs de renombre",
+          "published_at": "22.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73175/kw/Provacuno+elabora+700+men%C3%BAs+solidarios+esta+Navidad+junto+a+15+chefs+de+renombre"
         },
         {
-          "title": "Greg Dempsey, elegido presidente del Consejo de Administración de la EFSA",
-          "published_at": "21.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73160/kw/Greg+Dempsey%2C+elegido+presidente+del+Consejo+de+Administraci%C3%B3n+de+la+EFSA"
+          "title": "Asincar y Asturias buscan simplificar la aplicación del reglamento de deforestación en la industria cárnica",
+          "published_at": "22.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73174/kw/Asincar+y+Asturias+buscan+simplificar+la+aplicaci%C3%B3n+del+reglamento+de+deforestaci%C3%B3n+en+la+industria+c%C3%A1rnica"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "21.12.2026"
+      "latest_published_at": "22.12.2026"
     },
     {
       "pub_id": "frs",
@@ -200,12 +258,28 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "Guillaume Darrasse (Auchan): \"Los consumidores no han dejado de ir al hipermercado, vienen para otras cosas\"",
+          "published_at": "21.12.2026",
+          "url": "https://www.foodretail.es/retailers/guillaume-darrasse-auchan-los-consumidores-no-han-dejado-de-ir-al-hipermercado-vienen-para-otras-cosas.html"
+        },
+        {
+          "title": "Family Cash abrirá este 22 de diciembre su primer supermercado de proximidad en Ontinyent (Valencia)",
+          "published_at": "21.12.2026",
+          "url": "https://www.foodretail.es/retailers/family-cash-abrira-este-22-de-diciembre-su-primer-supermercado-de-proximidad-en-ontinyent-valencia.html"
+        },
+        {
+          "title": "El Jamón abre su cuarta tienda en Écija (Sevilla) y alcanza los 392 supermercados en Andalucía",
+          "published_at": "21.12.2026",
+          "url": "https://www.foodretail.es/retailers/el-jamon-abre-su-cuarta-tienda-en-ecija-sevilla-y-alcanza-los-392-supermercados-en-andalucia.html"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "18.12.2026"
+      "latest_published_at": "21.12.2026"
     }
   ]
 }
