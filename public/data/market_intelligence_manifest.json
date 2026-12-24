@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0-market-intelligence-manifest",
   "platform_policy": "ALWAYS_SHOW_LATEST_VERIFIED_MARKET_INTELLIGENCE",
-  "generated_at_utc": "2026-12-24T19:30:37.202364+02:00",
+  "generated_at_utc": "2026-12-24T22:50:20.799242+02:00",
   "execution_timezone": "Europe/Bucharest",
   "modules": {
     "promo_weekly": {
@@ -36,19 +36,19 @@
       "module_id": "eu_pork_market",
       "title": "EU Pork Market",
       "schedule": "Joi, 09:30 & 16:00 Europe/Bucharest (sesiune completă)",
-      "last_verified_update": "24.12.2026 19:30:37",
-      "last_check_bucharest": "24.12.2026 19:30:37",
+      "last_verified_update": "24.12.2026 22:50:20",
+      "last_check_bucharest": "24.12.2026 22:50:20",
       "last_data_update_bucharest": "24.12.2026 16:14:21",
       "refresh_status": "FARA_NOUTATI",
       "refresh_status_label": "Fără Modificări Confirmate",
       "updated_date": "24.12.2026",
-      "updated_time": "19:30:37",
+      "updated_time": "22:50:20",
       "week": "WK52",
       "year": 2026,
       "period": "21.12–27.12.2026",
       "status": "RELEASE_PASS",
       "data_file": "/data/eu_pork_market_export.json",
-      "dataset_sha256": "b1e3b1d70c6b39b765a50cccabcb289cb9c2b00ac3ed886c915fb6a2d70ae2b4",
+      "dataset_sha256": "ab14de9e170156ced600f51343807125b1448e7ed16e15d8f8df41f80aab6261",
       "verified_benchmarks_count": 2
     },
     "retail_media_monitor": {
