@@ -1,13 +1,13 @@
 {
-  "execution_date": "23.12.2026",
-  "start_time_bucharest": "2026-12-23 10:42:35",
-  "end_time_bucharest": "2026-12-23 10:42:44",
-  "start_time_iso": "2026-12-23T10:42:35.823745+02:00",
-  "end_time_iso": "2026-12-23T10:42:44.171331+02:00",
-  "duration_seconds": 8.35,
+  "execution_date": "24.12.2026",
+  "start_time_bucharest": "2026-12-24 10:44:27",
+  "end_time_bucharest": "2026-12-24 10:44:38",
+  "start_time_iso": "2026-12-24T10:44:27.244347+02:00",
+  "end_time_iso": "2026-12-24T10:44:38.024854+02:00",
+  "duration_seconds": 10.78,
   "total_publications": 14,
-  "total_new_articles_accepted": 12,
-  "total_verified_articles": 60,
+  "total_new_articles_accepted": 7,
+  "total_verified_articles": 55,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -41,23 +41,18 @@
       "website": "https://www.trendshrb.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 2,
+      "new_articles_count": 1,
       "new_accepted": [
         {
-          "title": "11 producători din cinci județe, în prima campanie de Crăciun lansată de platforma „Produs în Oltenia”",
-          "published_at": "22.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/11-producatori-din-cinci-judete-in-prima-campanie-de-craciun-lansata-de-platforma-produs-in-oltenia/"
-        },
-        {
-          "title": "Retrospectivă 2026: România, locul al doilea între piețele Wolt la creșterea comenzilor programate",
-          "published_at": "22.12.2026",
-          "url": "https://www.trendshrb.ro/stiri/retrospectiva-2026-romania-locul-al-doilea-intre-pietele-wolt-la-cresterea-comenzilor-programate/"
+          "title": "Analiză: Cum răspund furnizorii de produse lactate noilor așteptări ale operatorilor HoReCa",
+          "published_at": "23.12.2026",
+          "url": "https://www.trendshrb.ro/actual/analiza-cum-raspund-furnizorii-de-produse-lactate-noilor-asteptari-ale-operatorilor-horeca/"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 12,
-      "latest_published_at": "22.12.2026"
+      "final_top3_count": 9,
+      "latest_published_at": "23.12.2026"
     },
     {
       "pub_id": "modernbuyer",
@@ -65,14 +60,8 @@
       "website": "https://modernbuyer.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 1,
-      "new_accepted": [
-        {
-          "title": "ZECE® este numele noului brand care va înlocui Carrefour în România",
-          "published_at": "22.12.2026",
-          "url": "https://modernbuyer.ro/zece-este-numele-noului-brand-care-va-inlocui-carrefour-in-romania/"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 6,
@@ -84,28 +73,18 @@
       "website": "https://www.retail-fmcg.ro/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 6,
-      "new_articles_count": 3,
+      "new_articles_count": 1,
       "new_accepted": [
         {
-          "title": "ZECE, the new Romanian retail brand set to replace Carrefour across Romania",
-          "published_at": "22.12.2026",
-          "url": "https://www.retail-fmcg.ro/english/zece-the-new-romanian-retail-brand-set-to-replace-carrefour.html"
-        },
-        {
-          "title": "Mega Image încheie un parteneriat cu Bolt Food pentru livrarea de cumpărături în cinci mari orașe din țară",
-          "published_at": "22.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/mega-image-incheie-un-parteneriat-cu-bolt-food-pentru-livrarea-de-cumparaturi-in-cinci-mari-orase-din-tara.html"
-        },
-        {
-          "title": "ZECE, noul brand românesc de retail care va înlocui Carrefour în România. Pavăl Holding anunță rebrandingul întregii rețele de magazine",
-          "published_at": "22.12.2026",
-          "url": "https://www.retail-fmcg.ro/retail/zece-noul-brand-romanesc-de-retail-care-va-inlocui-carrefour.html"
+          "title": "„România din Cramă în Cramă”: Cum poate fi adus vinul românesc mai aproape de consumatori",
+          "published_at": "23.12.2026",
+          "url": "https://www.retail-fmcg.ro/fmcg/romania-din-crama-in-crama-vinul-romanesc-mai-aproape-de-consumatori.html"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "22.12.2026"
+      "latest_published_at": "23.12.2026"
     },
     {
       "pub_id": "meatmilk",
@@ -117,7 +96,7 @@
       "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 6,
+      "final_top3_count": 4,
       "latest_published_at": "18.12.2026"
     },
     {
@@ -204,28 +183,23 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
+      "new_articles_count": 2,
       "new_accepted": [
         {
-          "title": "Bernardo Hernández Visión integral sobre el ibérico El cuestionario Años en el sector cárnico y ocupación actual. Unos 40 años. Director general de Beher. La principal... Más información",
-          "published_at": "23.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73150/kw/Bernardo+Hern%C3%A1ndez+Visi%C3%B3n+integral+sobre+el+ib%C3%A9rico+"
+          "title": "Cataluña notifica un nuevo foco de PPA con ocho jabalíes positivos y ya van 91",
+          "published_at": "24.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73203/kw/Catalu%C3%B1a+notifica+un+nuevo+foco+de+PPA+con+ocho+jabal%C3%ADes+positivos+y+ya+van+91"
         },
         {
-          "title": "Asici lleva su campaña 'Toca Ibérico' a Madrid durante el Sorteo de Navidad",
-          "published_at": "23.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73193/kw/Asici+lleva+su+campa%C3%B1a+%26%2339%3BToca+Ib%C3%A9rico%26%2339%3B+a+Madrid+durante+el+Sorteo+de+Navidad"
-        },
-        {
-          "title": "Estirpe Negra (Argal) supera el trámite ambiental para ampliar su planta de Fregenal de la Sierra",
-          "published_at": "23.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73189/kw/Estirpe+Negra+%28Argal%29+supera+el+tr%C3%A1mite+ambiental+para+ampliar+su+planta+de+Fregenal+de+la+Sierra"
+          "title": "Industrias Cárnicas Montronill entra en concurso de acreedores",
+          "published_at": "24.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73202/kw/Industrias+C%C3%A1rnicas+Montronill%26nbsp%3Bentra+en+concurso+de+acreedores"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "23.12.2026"
+      "latest_published_at": "24.12.2026"
     },
     {
       "pub_id": "frs",
@@ -236,25 +210,25 @@
       "new_articles_count": 3,
       "new_accepted": [
         {
-          "title": "BonÀrea estrena en Barcelona un nuevo modelo de tienda con platos cocinados y zona para comer",
-          "published_at": "22.12.2026",
-          "url": "https://www.foodretail.es/retailers/bonarea-estrena-en-barcelona-un-nuevo-modelo-de-tienda-con-platos-cocinados-y-zona-para-comer.html"
+          "title": "Dia abre tiendas en Dos Hermanas (Sevilla) y Badajoz",
+          "published_at": "23.12.2026",
+          "url": "https://www.foodretail.es/retailers/dia-abre-tiendas-en-dos-hermanas-sevilla-y-badajoz.html"
         },
         {
-          "title": "Acqua & Sapone cierra 2026 con tres aperturas en Palencia, Salamanca y Getafe (Madrid)",
-          "published_at": "22.12.2026",
-          "url": "https://www.foodretail.es/retailers/acqua-sapone-cierra-2026-con-tres-aperturas-en-palencia-salamanca-y-getafe-madrid.html"
+          "title": "Cash Levante crece en Murcia con un nuevo supermercado bajo la enseña Lesco",
+          "published_at": "23.12.2026",
+          "url": "https://www.foodretail.es/retailers/cash-levante-crece-en-murcia-con-un-nuevo-supermercado-bajo-la-ensena-lesco.html"
         },
         {
-          "title": "Ricardo Álvarez (Dia): \"Somos la cadena que más crece en España\"",
-          "published_at": "22.12.2026",
-          "url": "https://www.foodretail.es/retailers/ricardo-alvarez-dia-somos-la-cadena-que-mas-crece-en-espana.html"
+          "title": "Covirán amplía su marca propia con 54 nuevas referencias en 2026",
+          "published_at": "23.12.2026",
+          "url": "https://www.foodretail.es/retailers/coviran-amplia-su-marca-propia-con-54-nuevas-referencias-en-2026.html"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "22.12.2026"
+      "latest_published_at": "23.12.2026"
     }
   ]
 }
