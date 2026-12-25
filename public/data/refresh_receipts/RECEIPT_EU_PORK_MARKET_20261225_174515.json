@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.0-refresh-audit-receipt",
+  "execution_id": "EXEC_EU_PORK_MARKET_20261225_174515_b8c3f4",
+  "module": "eu_pork_market",
+  "module_title": "EU Pork Market",
+  "started_at_bucharest": "25.12.2026 17:45:13",
+  "completed_at_bucharest": "25.12.2026 17:45:15",
+  "started_at_iso": "2026-12-25T17:45:13.003060+02:00",
+  "completed_at_iso": "2026-12-25T17:45:15.851797+02:00",
+  "duration_seconds": 2.85,
+  "sources_checked": [
+    "schweine.net",
+    "3tres3"
+  ],
+  "sources_unavailable": [
+    "Germany VEZG",
+    "ISN / Internet Pig Auction",
+    "Spain Mercolleida",
+    "Netherlands Vion",
+    "Denmark Danish Crown",
+    "Poland (ZMI) Class E",
+    "ISN / Internet Pig Auction: No validated auction series"
+  ],
+  "primary_sources": [
+    "schweine.net"
+  ],
+  "secondary_sources": [
+    "3tres3"
+  ],
+  "classification_counts": {
+    "confirmat_primar": 0,
+    "confirmat_secundar": 2,
+    "neconfirmat": 6,
+    "indisponibil": 0
+  },
+  "fallback_events": [
+    {
+      "entity": "Italy CUN 156–200 kg",
+      "primary": "CUN - 156/200 kg",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    },
+    {
+      "entity": "France MPB",
+      "primary": "France - MPF",
+      "secondary": "3tres3",
+      "reason": "Dated secondary quotation"
+    }
+  ],
+  "is_fallback_engaged": true,
+  "new_or_modified_items_count": 0,
+  "status": "FARA_NOUTATI",
+  "status_label": "Fără Modificări Confirmate",
+  "last_check_bucharest": "25.12.2026 17:45:15",
+  "last_data_update_bucharest": "24.12.2026 16:14:21",
+  "dataset_sha256": "b5417bc326993b020e2c8e02f6f00452af0deb7d313817975901d2f9f63c2300",
+  "errors": [],
+  "metadata": {
+    "week": "WK52",
+    "year": 2026,
+    "benchmarks_count": 8,
+    "is_fallback_engaged": true
+  }
+}

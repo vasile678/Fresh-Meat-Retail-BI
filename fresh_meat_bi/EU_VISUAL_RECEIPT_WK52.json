@@ -4,8 +4,8 @@
   "week": "WK52",
   "year": 2026,
   "domain": "EU_PORK",
-  "dataset_sha256": "046df8690d5899b5ef05e958cf8b4eefeb010a742b48073847572325f97a665e",
-  "qa_checked_at_utc": "2026-12-25T01:44:36.456919+00:00",
+  "dataset_sha256": "b5417bc326993b020e2c8e02f6f00452af0deb7d313817975901d2f9f63c2300",
+  "qa_checked_at_utc": "2026-12-25T15:45:13.024748+00:00",
   "checks": {
     "dimensions": "1536x1024",
     "panel_overflow": false,
