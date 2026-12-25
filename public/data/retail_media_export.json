@@ -54,7 +54,7 @@
         "Piept pui dezosat"
       ],
       "active_mechanics": "Cupon Lidl Plus (-20% la -25%), Promoții XXL, Super Weekend",
-      "meat_price_position": "Prețuri conform release-ului Promo Weekly activ.",
+      "meat_price_position": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
       "intelligence_stream": {
         "commercial_decisions": {
           "pillar_id": "commercial_decisions",
@@ -121,7 +121,7 @@
         "Ceafă porc f.o."
       ],
       "active_mechanics": "Reducere directă de catalog (-21% la -33%), Steaua Zilei, Weekend Kaufland",
-      "meat_price_position": "Prețuri conform release-ului Promo Weekly activ.",
+      "meat_price_position": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
       "intelligence_stream": {
         "commercial_decisions": {
           "pillar_id": "commercial_decisions",
@@ -188,7 +188,7 @@
         "Carne tocată"
       ],
       "active_mechanics": "Cupoane în aplicație, Reduceri 2+1 la preț special, Promoții ActForFood",
-      "meat_price_position": "Prețuri conform release-ului Promo Weekly activ.",
+      "meat_price_position": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
       "intelligence_stream": {
         "commercial_decisions": {
           "pillar_id": "commercial_decisions",
@@ -302,7 +302,7 @@
         "Piept pui dezosat"
       ],
       "active_mechanics": "Preț redus cu scanare PENNY Card (-30%), Reduceri de volum (3 bucăți)",
-      "meat_price_position": "Prețuri conform release-ului Promo Weekly activ.",
+      "meat_price_position": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. 27,68 lei/kg (card) / 33,99 lei/kg (std) | Piept pui dezosat 28,69 lei/kg (card) / 33,09 lei/kg (std)",
       "intelligence_stream": {
         "commercial_decisions": {
           "pillar_id": "commercial_decisions",
@@ -401,7 +401,7 @@
         "Carne tocată amestec"
       ],
       "active_mechanics": "Cuponiada din aplicație, Reduceri pachet, Promoții locale de proximitate",
-      "meat_price_position": "Accesibilitate în proximitate urbană și rurală; oportunitate de reacție rapidă KVI",
+      "meat_price_position": "Neinclus în matricea promoțională 5×5",
       "intelligence_stream": {
         "commercial_decisions": {
           "pillar_id": "commercial_decisions",
@@ -467,7 +467,7 @@
         "Piept pui dezosat"
       ],
       "active_mechanics": "Cashback pe card MyClub (5-10% bani înapoi), Preț redus direct la casă",
-      "meat_price_position": "Prețuri conform release-ului Promo Weekly activ.",
+      "meat_price_position": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
       "intelligence_stream": {
         "commercial_decisions": {
           "pillar_id": "commercial_decisions",
@@ -564,7 +564,7 @@
         "Piept pui dezosat"
       ],
       "active_mechanics": "Preț Card Connect, Promoții de weekend, Pachete proaspete gata de gătit",
-      "meat_price_position": "Orientare premium pe piese feliate porționate; preț superior mediei pieței",
+      "meat_price_position": "Neinclus în matricea promoțională 5×5",
       "intelligence_stream": {
         "commercial_decisions": {
           "pillar_id": "commercial_decisions",
@@ -1538,31 +1538,24 @@
     }
   ],
   "competitive_intelligence": {
-    "release_id": "2026/WK52_cedbcbbd",
+    "release_id": "2026/WK52_1fcc6b9a",
     "promo_week": "WK52",
     "promo_year": 2026,
     "promo_period": "21–27 DEC 2026",
     "active_offers_only": true,
-    "synchronized_at_utc": "2026-12-25T08:55:32.526315+00:00",
-    "executive_summary": "WK52 2026 (21–27 DEC 2026): 4 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Lidl: Cotlet porc f.o. 17,90 lei/kg (card) / 18,90 lei/kg (std); PENNY: Ceafă porc f.o. 27,68 lei/kg (card) / 33,99 lei/kg (std); PENNY: Piept pui dezosat 28,69 lei/kg (card) / 33,09 lei/kg (std)",
+    "synchronized_at_utc": "2026-12-25T09:01:38.034779+00:00",
+    "executive_summary": "WK52 2026 (21–27 DEC 2026): 2 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. PENNY: Ceafă porc f.o. 27,68 lei/kg (card) / 33,99 lei/kg (std); PENNY: Piept pui dezosat 28,69 lei/kg (card) / 33,09 lei/kg (std)",
     "top_signals": [
       {
-        "source": "https://www.lidl.ro/p/cotlet-de-porc-fara-os/p11595941",
-        "date": "2026-12-23",
-        "type": "PRICE_LEADERSHIP",
-        "signal": "Lidl: Cotlet porc f.o. 17,90 lei/kg (card) / 18,90 lei/kg (std)",
-        "impact": "Minim intre ofertele verificate pentru acest KVI; pret cu card Lidl Plus"
-      },
-      {
         "source": "https://www.penny.ro/products/hanul-boieresc-ceafa-porc-fara-os-feliata-rr922548",
-        "date": "2026-12-23",
+        "date": "2026-12-25",
         "type": "PRICE_LEADERSHIP",
         "signal": "PENNY: Ceafă porc f.o. 27,68 lei/kg (card) / 33,99 lei/kg (std)",
         "impact": "Minim intre ofertele verificate pentru acest KVI; reducere cu PENNY card"
       },
       {
         "source": "https://www.penny.ro/products/fragedo-piept-de-pui-dezosat-fara-piele-tava-kg-rr957331",
-        "date": "2026-12-23",
+        "date": "2026-12-25",
         "type": "PRICE_LEADERSHIP",
         "signal": "PENNY: Piept pui dezosat 28,69 lei/kg (card) / 33,09 lei/kg (std)",
         "impact": "Minim intre ofertele verificate pentru acest KVI; reducere cu PENNY card"
@@ -1572,10 +1565,10 @@
       {
         "retailer": "Lidl",
         "aggressiveness": "N/V",
-        "primary_mechanic": "pret catalog standard; pret cu card Lidl Plus",
-        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. 17,90 lei/kg (card) / 18,90 lei/kg (std) | Ceafă porc f.o. 35,90 lei/kg | Piept pui dezosat N/V",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
         "private_brand_share": "N/V — fara date validate",
-        "positioning_note": "2 oferte verificate in WK52; diferentele de card si valabilitate raman distincte."
+        "positioning_note": "0 oferte verificate in WK52; diferentele de card si valabilitate raman distincte."
       },
       {
         "retailer": "Kaufland",
@@ -1632,11 +1625,11 @@
         "id": "price-intelligence",
         "title": "PRICE INTELLIGENCE",
         "domain": "Preturi verificate",
-        "insight": "WK52 2026 (21–27 DEC 2026): 4 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Lidl: Cotlet porc f.o. 17,90 lei/kg (card) / 18,90 lei/kg (std); PENNY: Ceafă porc f.o. 27,68 lei/kg (card) / 33,99 lei/kg (std); PENNY: Piept pui dezosat 28,69 lei/kg (card) / 33,09 lei/kg (std)",
+        "insight": "WK52 2026 (21–27 DEC 2026): 2 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. PENNY: Ceafă porc f.o. 27,68 lei/kg (card) / 33,99 lei/kg (std); PENNY: Piept pui dezosat 28,69 lei/kg (card) / 33,09 lei/kg (std)",
         "business_implication": "Comparati preturile numai pentru produse si conditii echivalente.",
         "tactical_opportunity": "Verificati disponibilitatea si marja inainte de o reactie de pret.",
         "recommended_action": "Folositi ofertele verificate; pastrati N/V pentru restul.",
-        "source_and_date": "Promo Weekly WK52/2026 · 2026/WK52_cedbcbbd"
+        "source_and_date": "Promo Weekly WK52/2026 · 2026/WK52_1fcc6b9a"
       }
     ]
   },
