@@ -1,13 +1,13 @@
 {
-  "execution_date": "24.12.2026",
-  "start_time_bucharest": "2026-12-24 10:44:27",
-  "end_time_bucharest": "2026-12-24 10:44:38",
-  "start_time_iso": "2026-12-24T10:44:27.244347+02:00",
-  "end_time_iso": "2026-12-24T10:44:38.024854+02:00",
-  "duration_seconds": 10.78,
+  "execution_date": "25.12.2026",
+  "start_time_bucharest": "2026-12-25 10:55:21",
+  "end_time_bucharest": "2026-12-25 10:55:31",
+  "start_time_iso": "2026-12-25T10:55:21.846505+02:00",
+  "end_time_iso": "2026-12-25T10:55:31.904192+02:00",
+  "duration_seconds": 10.06,
   "total_publications": 14,
-  "total_new_articles_accepted": 7,
-  "total_verified_articles": 55,
+  "total_new_articles_accepted": 0,
+  "total_verified_articles": 49,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -39,48 +39,36 @@
       "pub_id": "trendshrb",
       "name": "Trends HRB",
       "website": "https://www.trendshrb.ro/",
-      "status": "LIVE_FETCH_OK",
-      "candidates_scanned": 6,
-      "new_articles_count": 1,
-      "new_accepted": [
-        {
-          "title": "Analiză: Cum răspund furnizorii de produse lactate noilor așteptări ale operatorilor HoReCa",
-          "published_at": "23.12.2026",
-          "url": "https://www.trendshrb.ro/actual/analiza-cum-raspund-furnizorii-de-produse-lactate-noilor-asteptari-ale-operatorilor-horeca/"
-        }
-      ],
+      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
+      "candidates_scanned": 0,
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 9,
+      "final_top3_count": 6,
       "latest_published_at": "23.12.2026"
     },
     {
       "pub_id": "modernbuyer",
       "name": "Modern Buyer",
       "website": "https://modernbuyer.ro/",
-      "status": "LIVE_FETCH_OK",
-      "candidates_scanned": 6,
+      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
+      "candidates_scanned": 0,
       "new_articles_count": 0,
       "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 6,
+      "final_top3_count": 5,
       "latest_published_at": "22.12.2026"
     },
     {
       "pub_id": "retailfmcg",
       "name": "Retail-FMCG",
       "website": "https://www.retail-fmcg.ro/",
-      "status": "LIVE_FETCH_OK",
-      "candidates_scanned": 6,
-      "new_articles_count": 1,
-      "new_accepted": [
-        {
-          "title": "„România din Cramă în Cramă”: Cum poate fi adus vinul românesc mai aproape de consumatori",
-          "published_at": "23.12.2026",
-          "url": "https://www.retail-fmcg.ro/fmcg/romania-din-crama-in-crama-vinul-romanesc-mai-aproape-de-consumatori.html"
-        }
-      ],
+      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
+      "candidates_scanned": 0,
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
@@ -94,9 +82,14 @@
       "candidates_scanned": 3,
       "new_articles_count": 0,
       "new_accepted": [],
-      "rejected_count": 0,
-      "rejected_details": [],
-      "final_top3_count": 4,
+      "rejected_count": 1,
+      "rejected_details": [
+        {
+          "url": "https://www.meat-milk.ro/article/tirlan-si-lakeland-discuta-o-fuziune-fermierii-ar-pastra-integral-proprietatea-asupra-noii-cooperative-QLJLE5gP",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        }
+      ],
+      "final_top3_count": 2,
       "latest_published_at": "18.12.2026"
     },
     {
@@ -183,23 +176,12 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 2,
-      "new_accepted": [
-        {
-          "title": "Cataluña notifica un nuevo foco de PPA con ocho jabalíes positivos y ya van 91",
-          "published_at": "24.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73203/kw/Catalu%C3%B1a+notifica+un+nuevo+foco+de+PPA+con+ocho+jabal%C3%ADes+positivos+y+ya+van+91"
-        },
-        {
-          "title": "Industrias Cárnicas Montronill entra en concurso de acreedores",
-          "published_at": "24.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73202/kw/Industrias+C%C3%A1rnicas+Montronill%26nbsp%3Bentra+en+concurso+de+acreedores"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "24.12.2026"
+      "latest_published_at": "25.12.2026"
     },
     {
       "pub_id": "frs",
@@ -207,24 +189,8 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
-      "new_accepted": [
-        {
-          "title": "Dia abre tiendas en Dos Hermanas (Sevilla) y Badajoz",
-          "published_at": "23.12.2026",
-          "url": "https://www.foodretail.es/retailers/dia-abre-tiendas-en-dos-hermanas-sevilla-y-badajoz.html"
-        },
-        {
-          "title": "Cash Levante crece en Murcia con un nuevo supermercado bajo la enseña Lesco",
-          "published_at": "23.12.2026",
-          "url": "https://www.foodretail.es/retailers/cash-levante-crece-en-murcia-con-un-nuevo-supermercado-bajo-la-ensena-lesco.html"
-        },
-        {
-          "title": "Covirán amplía su marca propia con 54 nuevas referencias en 2026",
-          "published_at": "23.12.2026",
-          "url": "https://www.foodretail.es/retailers/coviran-amplia-su-marca-propia-con-54-nuevas-referencias-en-2026.html"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
