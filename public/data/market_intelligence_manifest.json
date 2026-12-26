@@ -8,11 +8,11 @@
       "module_id": "promo_weekly",
       "title": "Promo Weekly",
       "schedule": "Luni, 08:45 Europe/Bucharest",
-      "last_verified_update": "26.12.2026 17:16:02",
-      "last_check_bucharest": "26.12.2026 17:16:02",
+      "last_verified_update": "26.12.2026 21:42:27",
+      "last_check_bucharest": "26.12.2026 21:42:27",
       "last_data_update_bucharest": "25.12.2026 11:01:38",
-      "refresh_status": "FARA_MODIFICARI",
-      "refresh_status_label": "Fără Modificări Confirmate",
+      "refresh_status": "SURSA_INDISPONIBILA",
+      "refresh_status_label": "Sursă Indisponibilă",
       "updated_date": "26.12.2026",
       "updated_time": "17:16:02",
       "week": "WK52",
@@ -25,10 +25,10 @@
       "verified_cells_count": 2,
       "verified_retailers_count": 1,
       "classification_counts": {
-        "confirmat_primar": 2,
+        "confirmat_primar": 0,
         "confirmat_secundar": 0,
         "neconfirmat": 0,
-        "indisponibil": 23
+        "indisponibil": 25
       },
       "is_fallback_engaged": false
     },
