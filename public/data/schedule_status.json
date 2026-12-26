@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-scheduler-diagnosis",
-  "evaluated_at_bucharest": "26.12.2026 10:35:56 EET",
-  "evaluated_at_utc": "2026-12-26T08:35:56.431151+00:00",
+  "evaluated_at_bucharest": "26.12.2026 13:52:36 EET",
+  "evaluated_at_utc": "2026-12-26T11:52:36.527999+00:00",
   "timezone": "Europe/Bucharest",
   "schedule_rule": "Every Monday at 08:45 Europe/Bucharest",
   "target_release": {
@@ -26,7 +26,7 @@
     "nv_count": 23,
     "nc_count": 0,
     "release_eligible": true,
-    "dataset_sha256": "cc21a4a1c4e1e2ca121791b108983bb81c9be6b4a9d605bc2bede2b10f6be32f"
+    "dataset_sha256": "1f8e2e15700e0119a8ba26f1ce7d020038d1c9fa005ae41d0f39cde93a954517"
   },
   "result_code": "ALREADY_CURRENT",
   "recovery_action": "CHECKED_NO_COMMERCIAL_CHANGE",
