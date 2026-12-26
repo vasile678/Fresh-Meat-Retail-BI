@@ -1,13 +1,13 @@
 {
-  "execution_date": "25.12.2026",
-  "start_time_bucharest": "2026-12-25 10:55:21",
-  "end_time_bucharest": "2026-12-25 10:55:31",
-  "start_time_iso": "2026-12-25T10:55:21.846505+02:00",
-  "end_time_iso": "2026-12-25T10:55:31.904192+02:00",
-  "duration_seconds": 10.06,
+  "execution_date": "26.12.2026",
+  "start_time_bucharest": "2026-12-26 09:49:49",
+  "end_time_bucharest": "2026-12-26 09:50:02",
+  "start_time_iso": "2026-12-26T09:49:49.758807+02:00",
+  "end_time_iso": "2026-12-26T09:50:02.076279+02:00",
+  "duration_seconds": 12.32,
   "total_publications": 14,
   "total_new_articles_accepted": 0,
-  "total_verified_articles": 49,
+  "total_verified_articles": 39,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -39,39 +39,53 @@
       "pub_id": "trendshrb",
       "name": "Trends HRB",
       "website": "https://www.trendshrb.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 6,
       "new_articles_count": 0,
       "new_accepted": [],
-      "rejected_count": 0,
-      "rejected_details": [],
-      "final_top3_count": 6,
+      "rejected_count": 1,
+      "rejected_details": [
+        {
+          "url": "https://www.trendshrb.ro/stiri/simona-constantinescu-fihr-o-piata-sustinuta-in-principal-de-cererea-interna-are-nevoie-si-de-alte-masuri/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        }
+      ],
+      "final_top3_count": 5,
       "latest_published_at": "23.12.2026"
     },
     {
       "pub_id": "modernbuyer",
       "name": "Modern Buyer",
       "website": "https://modernbuyer.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 6,
       "new_articles_count": 0,
       "new_accepted": [],
-      "rejected_count": 0,
-      "rejected_details": [],
-      "final_top3_count": 5,
+      "rejected_count": 2,
+      "rejected_details": [
+        {
+          "url": "https://modernbuyer.ro/freshful-now-se-extinde-in-afara-capitalei/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://modernbuyer.ro/csaba-szilagyi-numit-la-conducerea-departamentului-de-vanzari-al-ursus-breweries/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        }
+      ],
+      "final_top3_count": 4,
       "latest_published_at": "22.12.2026"
     },
     {
       "pub_id": "retailfmcg",
       "name": "Retail-FMCG",
       "website": "https://www.retail-fmcg.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 6,
       "new_articles_count": 0,
       "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 12,
+      "final_top3_count": 9,
       "latest_published_at": "23.12.2026"
     },
     {
@@ -82,15 +96,23 @@
       "candidates_scanned": 3,
       "new_articles_count": 0,
       "new_accepted": [],
-      "rejected_count": 1,
+      "rejected_count": 3,
       "rejected_details": [
+        {
+          "url": "https://www.meat-milk.ro/article/sarbatori-cu-lumina-un-an-nou-pe-care-sa-l-scriem-impreuna-Mo6tZcLu",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://www.meat-milk.ro/article/siguranta-muncii-in-ferme-preventia-intra-in-discutiile-ministrilor-europeni-ai-agriculturii-wG8evanS",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
         {
           "url": "https://www.meat-milk.ro/article/tirlan-si-lakeland-discuta-o-fuziune-fermierii-ar-pastra-integral-proprietatea-asupra-noii-cooperative-QLJLE5gP",
           "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
         }
       ],
-      "final_top3_count": 2,
-      "latest_published_at": "18.12.2026"
+      "final_top3_count": 0,
+      "latest_published_at": null
     },
     {
       "pub_id": "retailro",
@@ -181,7 +203,7 @@
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "25.12.2026"
+      "latest_published_at": "26.12.2026"
     },
     {
       "pub_id": "frs",
@@ -193,7 +215,7 @@
       "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 12,
+      "final_top3_count": 9,
       "latest_published_at": "23.12.2026"
     }
   ]
