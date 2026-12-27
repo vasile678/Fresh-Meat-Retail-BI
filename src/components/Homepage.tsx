@@ -144,7 +144,40 @@ function ClippingSearchIcon({ className = "w-12 h-12 md:w-16 md:h-16" }: { class
 }
 
 export default function Homepage({ onSelectModule }: HomepageProps) {
-  const { manifest, formatUpdatedDisplay } = useMarketIntelligence();
+  useMarketIntelligence();
+  const [available,setAvailable] = React.useState(false);
+  const freshUrl = () => {
+    const url = new URL(location.href);
+    url.searchParams.set('v', Date.now().toString());
+    return url;
+  };
+  useEffect(() => {
+    let busy = false;
+    let disposed = false;
+    async function check() {
+      if (busy || document.hidden || !import.meta.env.PROD) return;
+      const script = document.querySelector<HTMLScriptElement>('script[type="module"][src]');
+      if (!script) return;
+      busy = true;
+      try {
+        const response = await fetch(freshUrl(), { cache: 'no-store', signal: AbortSignal.timeout(10000) });
+        if (!response.ok) return;
+        const html = new DOMParser().parseFromString(await response.text(), 'text/html');
+        const src = html.querySelector('script[type="module"][src]')?.getAttribute('src');
+        if (src && !disposed) setAvailable(new URL(src, location.href).href !== script.src);
+      } catch {
+        // Keep the installed version usable offline.
+      } finally { busy = false; }
+    }
+    void check();
+    window.addEventListener('pageshow', check);
+    document.addEventListener('visibilitychange', check);
+    return () => {
+      disposed = true;
+      window.removeEventListener('pageshow', check);
+      document.removeEventListener('visibilitychange', check);
+    };
+  }, []);
 
   useEffect(() => {
     document.title = 'Fresh Meat Retail BI | Market Intelligence & Insights';
@@ -153,7 +186,7 @@ export default function Homepage({ onSelectModule }: HomepageProps) {
   return (
     <div className="min-h-[100dvh] h-full bg-[#080E1A] text-slate-100 flex flex-col justify-between font-sans selection:bg-pink-500/30 pt-0 pb-[max(0.5rem,env(safe-area-inset-bottom))] pl-[max(0.5rem,env(safe-area-inset-left))] pr-[max(0.5rem,env(safe-area-inset-right))] overflow-y-auto">
       {/* Top Header: Logo și Titlu coborâte cu încă ~56px (~1,5 cm) față de poziția anterioară, perfect centrate */}
-      <header className="pt-[calc(env(safe-area-inset-top,0px)+90px)] sm:pt-[calc(env(safe-area-inset-top,0px)+80px)] md:pt-8 pb-0 md:pb-5 -mb-14 sm:-mb-10 md:mb-0 shrink-0">
+      <header className="pt-[calc(env(safe-area-inset-top,0px)+90px)] sm:pt-[calc(env(safe-area-inset-top,0px)+80px)] md:pt-8 pb-0 md:pb-5 -mb-0 sm:mb-0 md:mb-0 shrink-0">
         <div className="w-full max-w-6xl mx-auto px-4 flex flex-col items-center justify-center text-center">
           <img 
             src={getAssetUrl('/icon-192.png')} 
@@ -163,6 +196,10 @@ export default function Homepage({ onSelectModule }: HomepageProps) {
           <h1 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-white tracking-tight text-center">
             Fresh Meat Retail BI
           </h1>
+          <button type="button" onClick={()=>location.replace(freshUrl().href)}
+            className={'min-h-10 px-3 text-xs cursor-pointer ' + (available ? 'text-emerald-300 font-semibold' : 'text-slate-400 hover:text-white')}>
+            V2.2.1 · {available ? 'Versiune nouă · Actualizează' : 'Reîncarcă'} ↻
+          </button>
         </div>
       </header>
 
