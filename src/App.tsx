@@ -1,3 +1,5 @@
+import MarketHistory from './components/MarketHistory';
+import { History as HistoryIcon } from 'lucide-react';
 import React, { useState, useEffect } from 'react';
 import { 
   CheckCircle2, 
@@ -157,7 +159,7 @@ export default function App() {
   const [activeRelease, setActiveRelease] = useState<ActiveRelease | null>(null);
   const [loading, setLoading] = useState<boolean>(true);
   const [fetchError, setFetchError] = useState<string | null>(null);
-  const [selectedTab, setSelectedTab] = useState<'image' | 'matrix' | 'insights'>('image');
+  const [selectedTab, setSelectedTab] = useState<'image' | 'matrix' | 'insights' | 'history'>('image');
   const [selectedCell, setSelectedCell] = useState<CellData | null>(null);
   const [zoomImage, setZoomImage] = useState<boolean>(false);
   const [zoomedImage, setZoomedImage] = useState<{ url: string; title: string } | null>(null);
@@ -806,6 +808,16 @@ export default function App() {
             <Eye className="w-3.5 h-3.5" /> Raport Săptămânal
           </button>
           <button 
+            onClick={() => setSelectedTab('history')}
+            className={`px-3 sm:px-4 py-2 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
+              selectedTab === 'history' 
+                ? 'border-emerald-500 text-emerald-400 bg-slate-800/40' 
+                : 'border-transparent text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <HistoryIcon className="w-3.5 h-3.5" /> Istoric
+          </button>
+          <button 
             onClick={() => setSelectedTab('matrix')}
             className={`px-3 sm:px-4 py-2 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
               selectedTab === 'matrix' 
@@ -870,6 +882,7 @@ export default function App() {
           </div>
         )}
 
+        {selectedTab === 'history' && <MarketHistory kind="promo" />}
         {/* Tab 1: Image & Executive View */}
         {selectedTab === 'image' && (
           <div className="space-y-6">

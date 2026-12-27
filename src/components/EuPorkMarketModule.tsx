@@ -1,3 +1,5 @@
+import MarketHistory from './MarketHistory';
+import { History as HistoryIcon } from 'lucide-react';
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { getAssetUrl, getCurrentBucharestISOWeek } from '../utils';
 import Footer from './Footer';
@@ -180,14 +182,14 @@ export default function EuPorkMarketModule({
   onZoomImage,
   isDownloading
 }: EuPorkMarketModuleProps) {
-  const [selectedTab, setSelectedTab] = useState<'visual' | 'benchmarks' | 'takeaways' | 'simulator'>('visual');
+  const [selectedTab, setSelectedTab] = useState<'visual' | 'benchmarks' | 'takeaways' | 'simulator' | 'history'>('visual');
   const [data, setData] = useState<EuPorkExportData>(BASELINE_FALLBACK);
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [carcassPriceStr, setCarcassPriceStr] = useState<string>(() => getActiveVezgQuotation(BASELINE_FALLBACK));
   const { manifest, formatUpdatedDisplay } = useMarketIntelligence();
 
   // Trackers for tab transition and manual user inputs during simulator session
-  const prevTabRef = useRef<'visual' | 'benchmarks' | 'takeaways' | 'simulator'>(selectedTab);
+  const prevTabRef = useRef<'visual' | 'benchmarks' | 'takeaways' | 'simulator' | 'history'>(selectedTab);
   const isUserEditedRef = useRef<boolean>(false);
 
   // Automatically pre-fill Germany VEZG quotation upon opening the simulator tab,
@@ -439,6 +441,16 @@ export default function EuPorkMarketModule({
             <Eye className="w-3.5 h-3.5" /> Raport Săptămânal
           </button>
           <button
+            onClick={() => setSelectedTab('history')}
+            className={`px-3 sm:px-4 py-2 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
+              selectedTab === 'history'
+                ? 'border-pink-500 text-pink-400 bg-slate-800/40'
+                : 'border-transparent text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <HistoryIcon className="w-3.5 h-3.5" /> Istoric
+          </button>
+          <button
             onClick={() => setSelectedTab('benchmarks')}
             className={`px-3 sm:px-4 py-2 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
               selectedTab === 'benchmarks'
@@ -500,6 +512,7 @@ export default function EuPorkMarketModule({
           </div>
         )}
 
+        {selectedTab === 'history' && <MarketHistory kind="eu" />}
         {/* Tab 1: Visual Report & Executive View — Începe direct sub meniul de navigare */}
         {selectedTab === 'visual' && (
           <div className="bg-slate-900 rounded-xl p-3 sm:p-5 border border-slate-800 shadow-xl space-y-3">
