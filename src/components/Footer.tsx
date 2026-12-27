@@ -11,7 +11,7 @@ export default function Footer({ className = '' }: FooterProps) {
         <p className="text-xs sm:text-sm font-bold text-white tracking-wider uppercase">
           KNOW MORE. MOVE FIRST.
         </p>
-        <p className="text-[11px] sm:text-xs text-slate-400 font-normal tracking-wide mt-0.5">
+        <p className="text-[11px] sm:text-xs text-slate-400 italic tracking-wide mt-0.5">
           by Vasile Huma
         </p>
       </div>

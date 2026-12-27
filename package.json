@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
+    "prebuild": "node scripts/market-history.mjs",
+    "test:history": "node --test tests/market-history.test.mjs",
     "build": "vite build",
     "start": "tsx server.ts",
     "preview": "vite preview",
