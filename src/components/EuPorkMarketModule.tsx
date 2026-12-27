@@ -185,7 +185,7 @@ export default function EuPorkMarketModule({
   const [selectedTab, setSelectedTab] = useState<'visual' | 'benchmarks' | 'takeaways' | 'simulator' | 'history'>('visual');
   const [data, setData] = useState<EuPorkExportData>(BASELINE_FALLBACK);
   const [isLoading, setIsLoading] = useState<boolean>(true);
-  const [carcassPriceStr, setCarcassPriceStr] = useState<string>(() => getActiveVezgQuotation(BASELINE_FALLBACK));
+  const [carcassPriceStr, setCarcassPriceStr] = useState<string>('');
   const { manifest, formatUpdatedDisplay } = useMarketIntelligence();
 
   // Trackers for tab transition and manual user inputs during simulator session
@@ -211,25 +211,16 @@ export default function EuPorkMarketModule({
     prevTabRef.current = selectedTab;
   }, [selectedTab, data]);
 
+  const price = Number(carcassPriceStr.replace(',', '.'));
+  const ready = Number.isFinite(price) && price > 0 && price < 1000;
+  const processing = 25;
+  const costTotal = price * 100 + processing;
+  const targetRevenue = costTotal / 0.8;
+
   const simulatedCuts = useMemo(() => {
-    const parsed = parseFloat(carcassPriceStr.replace(',', '.'));
-    const price = !isNaN(parsed) && isFinite(parsed) && parsed >= 0 ? parsed : 0;
-
-    const costTotal = (price + 0.25) * 100;
-    const targetRevenue = costTotal / (1 - 0.20);
-    const byproductsRevenue = 12 * 0.50;
-    const commercialRevenue = targetRevenue - byproductsRevenue;
-
-    const referenceRevenue =
-      21 * 2.15 +
-      13 * 1.90 +
-      18 * 2.50 +
-       8 * 3.00 +
-      10 * 2.60 +
-      15 * 1.60;
-
-    const adjustmentFactor = referenceRevenue > 0 ? commercialRevenue / referenceRevenue : 0;
-
+    const byproductsRevenue = PORK_CUTS_CONFIG.reduce((sum,c)=>sum+c.quantityKg*(c.fixedPrice??0),0);
+    const referenceRevenue = PORK_CUTS_CONFIG.reduce((sum,c)=>sum+c.quantityKg*(c.referencePrice??0),0);
+    const adjustmentFactor = (targetRevenue - byproductsRevenue) / referenceRevenue;
     return PORK_CUTS_CONFIG.map(item => {
       let estimatedPrice = 0;
       if (item.fixedPrice !== undefined) {
@@ -242,9 +233,13 @@ export default function EuPorkMarketModule({
         estimatedPrice
       };
     });
-  }, [carcassPriceStr]);
+  }, [targetRevenue]);
+  const roundedSales = simulatedCuts.reduce((sum,c)=>sum+c.quantityKg*Number(c.estimatedPrice.toFixed(2)),0);
 
   // Compute current date and ISO 8601 calendar week based on Romanian local timezone (Europe/Bucharest)
+  const balanced = ready && simulatedCuts.reduce((sum,c)=>sum+c.quantityKg,0) === 100
+    && Math.abs(roundedSales - targetRevenue) <= 0.50001
+    && simulatedCuts.every(c=>Number.isFinite(c.estimatedPrice) && c.estimatedPrice >= 0);
   const currentBucharestInfo = useMemo(() => {
     try {
       const now = new Date();
@@ -316,16 +311,17 @@ export default function EuPorkMarketModule({
         const contentType = (res.headers.get('content-type') || '').toLowerCase();
         if (res.ok && contentType.includes('application/json')) {
           const json = await res.json();
-          if (isMounted && json && json.rows && json.rows.length === 8) {
+          if (isMounted && json?.release_status === 'RELEASE_PASS' && Array.isArray(json.rows) && json.rows.length === 8) {
             setData(json);
           }
         }
       } catch {
-        // Fallback remains safely in place
+        // Never render the embedded example as a market quotation.
       } finally {
         if (isMounted) setIsLoading(false);
       }
     }
+    setIsLoading(true);
     loadEuData();
     return () => { isMounted = false; };
   }, [manifest?.modules?.eu_pork_market?.dataset_sha256, manifest?.modules?.eu_pork_market?.last_verified_update]);
@@ -335,7 +331,7 @@ export default function EuPorkMarketModule({
                        manifest?.modules?.eu_pork_market?.dataset_sha256?.slice(0, 12) || 
                        data.updated?.replace(/\D/g, '') || 
                        'WK45';
-  const rawImageUrl = data.image_url || '/EU_PORK_MARKET_WK45_2026.png';
+  const rawImageUrl = data.image_url || '';
   const sep = rawImageUrl.includes('?') ? '&' : '?';
   const imageUrl = getAssetUrl(`${rawImageUrl}${sep}v=${imageVersion}`);
   const filename = data.image_filename || `EU_PORK_MARKET_${data.week || 'WK45'}_${data.year || 2026}.png`;
@@ -363,6 +359,11 @@ export default function EuPorkMarketModule({
     }
   };
 
+  if (isLoading || data === BASELINE_FALLBACK) return <div className="min-h-screen p-6 bg-slate-950 text-white space-y-5">
+    <button onClick={onBack}>← Înapoi la dashboard</button>
+    <p role="status">{isLoading ? 'Se verifică ediția europeană…' : 'Ediție indisponibilă. Nu există un export validat accesibil.'}</p>
+    {!isLoading && <><button onClick={()=>window.location.reload()}>Reîncearcă</button><MarketHistory kind="eu"/></>}
+  </div>;
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans">
       {/* Header */}
@@ -418,7 +419,7 @@ export default function EuPorkMarketModule({
                   const res = await fetch(url, { cache: 'no-store' });
                   if (res.ok) {
                     const json = await res.json();
-                    if (json && json.rows && json.rows.length === 8) {
+                    if (json?.release_status === 'RELEASE_PASS' && Array.isArray(json.rows) && json.rows.length === 8) {
                       setData(json);
                     }
                   }
@@ -812,11 +813,16 @@ export default function EuPorkMarketModule({
                     }
                   }}
                   className="w-20 sm:w-24 bg-slate-950 border border-slate-700/80 focus:border-pink-500 focus:ring-1 focus:ring-pink-500 rounded-md px-2.5 py-1 text-right font-mono text-white text-xs sm:text-sm font-semibold outline-none transition"
-                  placeholder={getActiveVezgQuotation(data) || "0,00"}
+                  placeholder="N/V"
                 />
               </div>
             </div>
 
+            <div className="rounded-xl border border-slate-700 bg-slate-950/60 p-4 text-sm text-slate-300 space-y-2" aria-live="polite">
+              <p>{!ready ? 'Introdu un preț pozitiv sub 1.000 €/kg pentru simulare.' : isUserEditedRef.current ? 'Scenariu manual' : 'Germania VEZG · '+data.week+' / '+data.year}</p>
+              {!getActiveVezgQuotation(data) && <p className="text-amber-300">VEZG neverificat pentru această ediție. Prețul trebuie introdus manual.</p>}
+              {ready && <p>{balanced ? 'Calcul verificat pentru 100 kg de carcasă.' : 'Calcul nevalidat. Verifică datele de intrare.'}</p>}
+            </div>
             <div className="overflow-x-auto touch-scroll rounded-lg border border-slate-800/80 w-full">
               <table className="w-full table-fixed text-left text-xs text-slate-300 min-w-[460px]">
                 <colgroup>
@@ -842,7 +848,7 @@ export default function EuPorkMarketModule({
                         {item.quantityKg.toFixed(2).replace('.', ',')} kg
                       </td>
                       <td className="py-1.5 px-3 text-right font-bold text-pink-400 font-mono tabular-nums">
-                        {item.estimatedPrice.toFixed(2).replace('.', ',')}
+                        {balanced ? item.estimatedPrice.toFixed(2).replace('.', ',') : '—'}
                       </td>
                     </tr>
                   ))}

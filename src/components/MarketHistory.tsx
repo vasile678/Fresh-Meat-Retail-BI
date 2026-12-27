@@ -74,7 +74,7 @@ function Plot({
   return (
     <svg
       viewBox="0 0 600 205"
-      className="w-full min-w-[300px]"
+      className="w-full min-w-[320px]"
       aria-label="Evoluție săptămânală"
     >
       {[0, 1, 2, 3, 4].map((i) => {
@@ -108,7 +108,7 @@ function Plot({
               <g key={i}>
                 {i > 0 && s.values[i - 1] != null && (
                   <line
-                    strokeWidth="2"
+                    strokeWidth="1.7"
                     x1={x(i - 1)}
                     x2={x(i)}
                     y1={y(s.values[i - 1]!)}
@@ -196,6 +196,16 @@ function Charts({ db, kind }: { db: History } & Props) {
   );
   const [stat, setStat] = React.useState("Minim");
   const [market, setMarket] = React.useState("France MPB");
+  const [compare, setCompare] = React.useState("");
+  const [wide, setWide] = React.useState(false);
+  useEffect(() => {
+    if (!wide) return;
+    const close = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setWide(false);
+    };
+    window.addEventListener("keydown", close);
+    return () => window.removeEventListener("keydown", close);
+  }, [wide]);
   const weeks = Array.from({ length: range }, (_, i) =>
     shift(end, i - range + 1),
   );
@@ -237,6 +247,77 @@ function Charts({ db, kind }: { db: History } & Props) {
             : a.reduce((s, v) => s + v, 0) / a.length;
     }),
   }));
+  const other = markets.find(
+    (q) => q.market === compare && q.market !== ref?.market,
+  );
+  const raw = [ref, other].filter(Boolean).map((q) => ({
+    name: q!.market,
+    values: weeks.map(
+      (d) =>
+        quotes(d).find((v) => v.market === q!.market && v.unit === q!.unit)
+          ?.price ?? null,
+    ),
+  }));
+  const indexed = !!other && other.unit !== ref?.unit;
+  const base = weeks.findIndex((_, i) => raw.every((r) => r.values[i] != null));
+  const lines =
+    kind === "promo"
+      ? series
+      : !indexed
+        ? raw
+        : raw.map((r) => ({
+            ...r,
+            values: r.values.map((v, i) =>
+              base < 0 || i < base || v == null
+                ? null
+                : (100 * v) / r.values[base]!,
+            ),
+          }));
+  const decimals = kind === "promo" || indexed ? 2 : 3;
+  const unit = kind === "promo" ? "RON/kg" : indexed ? "indice" : ref?.unit;
+  const summary = (
+    <div className="mt-4 text-sm">
+      <p className="mb-2 text-slate-300">
+        Săptămâni cu valori afișate · {unit}
+      </p>
+      <div className="grid gap-2 sm:grid-cols-2">
+        {lines.map((r, i) => {
+          const values = r.values.filter((v): v is number => v != null);
+          const n = values.length;
+          return (
+            <div key={r.name} className="rounded-lg bg-slate-950/60 p-3">
+              <div className="flex justify-between gap-2">
+                <strong style={{ color: colors[i % 6] }}>{r.name}</strong>
+                <span>
+                  {n}/{range}
+                </span>
+              </div>
+              <div className="bg-slate-700 h-1 my-2 rounded">
+                <div
+                  className="h-full rounded"
+                  style={{
+                    width: (100 * n) / range + "%",
+                    background: colors[i % 6],
+                  }}
+                />
+              </div>
+              <div>
+                {label(active)} ·{" "}
+                {format(r.values[weeks.indexOf(active)], decimals)} {unit}
+              </div>
+              {n > 0 && (
+                <div className="text-xs text-slate-300 mt-1">
+                  Min {format(Math.min(...values), decimals)} · Medie{" "}
+                  {format(values.reduce((a, b) => a + b, 0) / n, decimals)} ·
+                  Max {format(Math.max(...values), decimals)}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
   const total = catalog.items.length * catalog.shops.length;
   const stats = [
     [ref?.market || "Piață", format(cur?.price, 3), ref?.unit],
@@ -252,8 +333,17 @@ function Charts({ db, kind }: { db: History } & Props) {
     ],
   ];
   return (
-    <>
+    <div
+      className={
+        wide
+          ? "fixed inset-0 z-[100] bg-slate-950 overflow-y-auto p-4 space-y-4"
+          : "space-y-4"
+      }
+    >
       <div className="flex flex-wrap gap-3 justify-between items-center">
+        <button className={select} onClick={() => setWide(!wide)}>
+          {wide ? "Închide ×" : "Extinde graficul"}
+        </button>
         <h2 className="text-xl font-bold">
           {kind === "eu" ? "Istoric cotații europene" : "Istoric promoții"}
         </h2>
@@ -310,7 +400,10 @@ function Charts({ db, kind }: { db: History } & Props) {
             className={select}
             aria-label="Piața"
             value={ref?.market}
-            onChange={(e) => setMarket(e.target.value)}
+            onChange={(e) => {
+              setMarket(e.target.value);
+              setCompare("");
+            }}
           >
             {markets.map((q) => (
               <option key={q.market} value={q.market}>
@@ -318,23 +411,43 @@ function Charts({ db, kind }: { db: History } & Props) {
               </option>
             ))}
           </select>
+          <select
+            aria-label="Compară cu"
+            className={select + " mt-2 sm:ml-2"}
+            value={compare}
+            onChange={(e) => setCompare(e.target.value)}
+          >
+            <option value="">Compară cu…</option>
+            {markets
+              .filter((q) => q.market !== ref?.market)
+              .map((q) => (
+                <option key={q.market} value={q.market}>
+                  {q.market} · {q.unit}
+                </option>
+              ))}
+          </select>
+          {indexed && (
+            <p className="mt-3 text-amber-300 text-sm">
+              {base < 0
+                ? "Nu există o săptămână comună pentru indexare."
+                : "Unități diferite · indice 100 la " +
+                  weeks[base] +
+                  ". Comparația arată variația relativă în unitatea originală, fără conversie valutară."}
+            </p>
+          )}
           <div className="overflow-x-auto mt-3">
-            <Plot
-              dates={weeks}
-              active={active}
-              pick={pick}
-              series={[
-                {
-                  name: ref?.market || "",
-                  values: weeks.map((d) => quote(d)?.price ?? null),
-                },
-              ]}
-            />
+            <Plot dates={weeks} active={active} pick={pick} series={lines} />
           </div>
-          <p className="text-sm mt-2">
-            {label(active)} · {format(cur?.price, 3)} {ref?.unit}{" "}
-            {cur && <Source url={cur.source} />}
-          </p>
+          {summary}
+          {raw.map((r) => {
+            const q = quotes(active).find((v) => v.market === r.name);
+            return q ? (
+              <p key={r.name} className="text-sm mt-2">
+                {label(active)} · {q.market} · {format(q.price, 3)} {q.unit}{" "}
+                <Source url={q.source} />
+              </p>
+            ) : null;
+          })}
         </section>
       ) : (
         <section className={box}>
@@ -403,6 +516,7 @@ function Charts({ db, kind }: { db: History } & Props) {
               </button>
             ))}
           </div>
+          {summary}
           <details className="mt-3 text-sm">
             <summary className="cursor-pointer">
               Surse și condiții · {label(active)}
@@ -426,7 +540,7 @@ function Charts({ db, kind }: { db: History } & Props) {
         {kind === "promo" &&
           "Selectează un articol din legendă pentru comparația între retaileri. Standard = preț de referință din oferta promoțională."}
       </p>
-    </>
+    </div>
   );
 }
 export default function MarketHistory({ kind }: Props) {

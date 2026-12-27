@@ -1049,7 +1049,7 @@ export default function App() {
                                 </div>
                               ) : (
                                 <div className="py-1">
-                                  <span className="text-xs font-bold text-slate-400">N/V</span>
+                                  <span className="text-xs font-bold text-slate-400">{c?.status === 'NC' ? 'Necomparabil' : c?.status === 'USER-REPORTED' ? 'Raportat · neverificat' : 'N/V'}</span>
                                   {c?.offer_history && c.offer_history.length > 0 && (
                                     <div className="text-[9px] text-amber-400/80 mt-0.5" title={`Ofertă anterioară expirată: ${c.offer_history[0].price_lei_kg} lei/kg (${c.offer_history[0].period})`}>
                                       expirat la {c.offer_history[0].period.split('–')[1] || c.offer_history[0].period}
@@ -1114,7 +1114,7 @@ export default function App() {
                   </div>
                   <div className="bg-slate-950 p-3 rounded-lg border border-slate-800">
                     <span className="text-slate-500 block">Produs exact</span>
-                    <span className="text-slate-200 font-semibold">{selectedCell.exact_product || 'Nicio ofertă de catalog activă'}</span>
+                    <span className="text-slate-200 font-semibold">{selectedCell.exact_product || 'Produs neconfirmat'}</span>
                   </div>
                   <div className="bg-slate-950 p-3 rounded-lg border border-slate-800">
                     <span className="text-slate-500 block">Mecanism promoțional</span>
@@ -1216,7 +1216,7 @@ export default function App() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
                 {data.kvi.map((kviItem, idx) => {
                   const verifiedOffers = data.cells.filter(
-                    c => c.kvi === kviItem && c.status === 'VERIFIED' && c.price_lei_kg != null
+                    c => c.kvi === kviItem && c.status === 'VERIFIED' && c.price_lei_kg != null && c.price_lei_kg > 0
                   ).sort((a, b) => a.price_lei_kg! - b.price_lei_kg!);
 
                   const nvRetailers = data.cells.filter(
@@ -1248,7 +1248,7 @@ export default function App() {
                             </span>
                           ) : (
                             <span className="px-2 py-0.5 rounded text-[11px] font-medium bg-slate-800 text-slate-400 border border-slate-700">
-                              Nicio ofertă (N/V)
+                              Fără preț verificat
                             </span>
                           )}
                         </div>
@@ -1257,7 +1257,7 @@ export default function App() {
                           <div className="space-y-2 mt-2">
                             {/* Leaders */}
                             <p className="text-slate-300 leading-relaxed">
-                              {leaders.map(l => l.retailer).join(' și ')} asigură cel mai mic nivel de preț la{' '}
+                              {leaders.map(l => l.retailer).join(' și ')} · minim dintre ofertele verificate ({verifiedOffers.length}/{data.retailers.length}) ·{' '}
                               <strong className="text-white">{minPrice?.toFixed(2)} lei/kg</strong>
                               {leaders.map(l => {
                                 const details = [];
@@ -1297,7 +1297,7 @@ export default function App() {
                           </div>
                         ) : (
                           <p className="text-slate-400 leading-relaxed mt-2">
-                            Niciun retailer monitorizat nu are oferte promoționale active în catalog pentru acest sortiment în săptămâna {data.week} (toate celulele auditate N/V).
+                            Nu avem prețuri comparabile verificate pentru {data.week}. Pot exista oferte neconfirmate.
                           </p>
                         )}
                       </div>
@@ -1305,7 +1305,7 @@ export default function App() {
                       {nvRetailers.length > 0 && (
                         <div className="mt-3 pt-2 border-t border-slate-900 text-[10px] text-slate-500 flex items-center gap-1">
                           <Info className="w-3 h-3 flex-shrink-0" />
-                          <span>Fără promoție în catalog: {nvRetailers.join(', ')}</span>
+                          <span>Ofertă neverificată: {nvRetailers.join(', ')}</span>
                         </div>
                       )}
                     </div>

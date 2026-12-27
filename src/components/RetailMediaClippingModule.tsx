@@ -1,3 +1,4 @@
+import MarketRisks from './MarketRisks';
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { 
   ArrowLeft, 
@@ -1017,7 +1018,8 @@ export default function RetailMediaClippingModule({ onBack, promoData }: RetailM
         `${c.kvi}: ${c.price_lei_kg!.toFixed(2).replace('.', ',')} lei/kg${c.mechanic ? ' (' + c.mechanic + ')' : ''}`
       ).join('; ');
   };
-  const [selectedTab, setSelectedTab] = useState<'catalogs' | 'press' | 'intelligence'>('catalogs');
+  const [selectedTab, setSelectedTab] = useState<'catalogs' | 'press' | 'intelligence' | 'risk'>('catalogs');
+  const [checked, setChecked] = useState(false);
   const [data, setData] = useState<RetailMediaData>(BASELINE_DATA);
   const [isReportModalOpen, setIsReportModalOpen] = useState<boolean>(false);
   const [expandedRetailerId, setExpandedRetailerId] = useState<string | null>(null);
@@ -1039,11 +1041,11 @@ export default function RetailMediaClippingModule({ onBack, promoData }: RetailM
   const loadLatestData = useCallback(async (bypassCache: boolean = false) => {
     try {
       const url = getAssetUrl('/data/retail_media_export.json?v=' + (bypassCache ? Date.now() : (data.dataset_sha256 || Date.now())));
-      const res = await fetch(url);
+      const res = await fetch(url,{cache:'no-store'});
       const contentType = (res.headers.get('content-type') || '').toLowerCase();
       if (res.ok && contentType.includes('application/json')) {
         const json = await res.json();
-        if (json && json.retailers && json.publications) {
+        if (Array.isArray(json?.retailers) && Array.isArray(json?.publications) && json.publications.every((p:PublicationInfo)=>Array.isArray(p.articles))) {
           setData(prev => {
             if (
               prev.updated !== json.updated ||
@@ -1059,7 +1061,9 @@ export default function RetailMediaClippingModule({ onBack, promoData }: RetailM
         }
       }
     } catch {
-      // Fallback-ul autoritativ BASELINE_DATA este deja activat
+      // Keep any previously loaded edition.
+    } finally {
+      setChecked(true);
     }
 
     // Trigger on-demand background check if backend API is available
@@ -1189,7 +1193,7 @@ export default function RetailMediaClippingModule({ onBack, promoData }: RetailM
 
   const romaniaPublications = data.publications.filter(p => p.category === 'retail_fmcg');
   const internationalPublications = data.publications.filter(p => p.category === 'pork_industry');
-  const strategicInsights = data.competitive_intelligence?.strategic_insights || BASELINE_DATA.competitive_intelligence.strategic_insights;
+  const strategicInsights = data.competitive_intelligence?.strategic_insights || [];
 
   const sortArticlesDesc = (articles: PublicationArticle[] = []) => {
     return [...articles]
@@ -1212,6 +1216,11 @@ export default function RetailMediaClippingModule({ onBack, promoData }: RetailM
       });
   };
 
+  if(data===BASELINE_DATA) return <div className="min-h-screen bg-slate-950 text-white p-6 space-y-5">
+    <button onClick={onBack}>← Înapoi la dashboard</button>
+    <p role="status">{checked?'Ediție media indisponibilă.':'Se verifică ediția media…'}</p>
+    {checked&&<button onClick={()=>{setChecked(false);loadLatestData(true)}}>Reîncearcă</button>}
+  </div>;
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans">
       {/* Header */}
@@ -1306,6 +1315,16 @@ export default function RetailMediaClippingModule({ onBack, promoData }: RetailM
             }`}
           >
             <Newspaper className="w-3.5 h-3.5" /> Media Monitor
+          </button>
+          <button
+            onClick={() => setSelectedTab('risk')}
+            className={`px-3 sm:px-4 py-2 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
+              selectedTab === 'risk'
+                ? 'border-sky-500 text-sky-400 bg-slate-800/40'
+                : 'border-transparent text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <Newspaper className="w-3.5 h-3.5" /> Alerts
           </button>
           <button
             onClick={() => setSelectedTab('intelligence')}
@@ -1474,6 +1493,7 @@ export default function RetailMediaClippingModule({ onBack, promoData }: RetailM
         )}
 
         {/* TAB 2: PRESĂ SPECIALIZATĂ — EXACT 11 PUBLICAȚII (TOP 3 ȘTIRI) */}
+        {selectedTab === 'risk' && <MarketRisks feeds={data.publications} edition={data.updated}/> }
         {selectedTab === 'press' && (
           <div className="space-y-8">
             
