@@ -1,0 +1,1124 @@
+{
+  "2026-10-26": {
+    "promo": {
+      "sha": "888d73defd7b76f283ec6c99c200781b093290c8",
+      "value": {
+        "items": [
+          "Spată porc fără os",
+          "Pulpă porc fără os",
+          "Cotlet porc fără os",
+          "Ceafă porc fără os",
+          "Piept pui dezosat"
+        ],
+        "shops": [
+          "Kaufland",
+          "Lidl",
+          "PENNY",
+          "Carrefour",
+          "Auchan"
+        ],
+        "offers": [
+          {
+            "item": "Spată porc fără os",
+            "shop": "Kaufland",
+            "price": 14.9,
+            "card": null,
+            "standard": null,
+            "source": "Kaufland România – catalog oficial WK44",
+            "date": "2026-10-28",
+            "validity": "28.10–03.11.2026",
+            "mechanic": "standard promo"
+          },
+          {
+            "item": "Pulpă porc fără os",
+            "shop": "Kaufland",
+            "price": 15.99,
+            "card": null,
+            "standard": null,
+            "source": "Kaufland România – catalog oficial WK44",
+            "date": "2026-10-28",
+            "validity": "28.10–03.11.2026",
+            "mechanic": "standard promo"
+          },
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "Kaufland",
+            "price": 16.99,
+            "card": null,
+            "standard": null,
+            "source": "Kaufland România – catalog oficial WK44",
+            "date": "2026-10-28",
+            "validity": "28.10–03.11.2026",
+            "mechanic": "standard promo"
+          },
+          {
+            "item": "Spată porc fără os",
+            "shop": "Lidl",
+            "price": 13.9,
+            "card": null,
+            "standard": null,
+            "source": "Lidl România – catalog oficial WK44 (Lidl Plus)",
+            "date": "2026-10-26",
+            "validity": "26.10–01.11.2026",
+            "mechanic": "cupon Lidl Plus"
+          },
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "Lidl",
+            "price": 24.73,
+            "card": null,
+            "standard": null,
+            "source": "Lidl România – catalog oficial WK44 (Lidl Plus)",
+            "date": "2026-10-26",
+            "validity": "26.10–01.11.2026",
+            "mechanic": "cupon Lidl Plus"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "Lidl",
+            "price": 28.9,
+            "card": null,
+            "standard": null,
+            "source": "Lidl România – catalog oficial WK44",
+            "date": "2026-10-26",
+            "validity": "26.10–01.11.2026",
+            "mechanic": "standard promo"
+          },
+          {
+            "item": "Pulpă porc fără os",
+            "shop": "PENNY",
+            "price": 15.99,
+            "card": null,
+            "standard": null,
+            "source": "PENNY România – catalog oficial WK44 (Penny Card)",
+            "date": "2026-10-28",
+            "validity": "28.10–03.11.2026",
+            "mechanic": "Penny Card"
+          },
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "PENNY",
+            "price": 27.68,
+            "card": null,
+            "standard": null,
+            "source": "PENNY România – catalog oficial WK44 (Penny Card)",
+            "date": "2026-10-28",
+            "validity": "28.10–03.11.2026",
+            "mechanic": "Penny Card"
+          }
+        ]
+      }
+    },
+    "eu": {
+      "sha": "888d73defd7b76f283ec6c99c200781b093290c8",
+      "value": [
+        {
+          "market": "Germany VEZG",
+          "price": 1.32,
+          "unit": "€/kg SG",
+          "source": "VEZG | 28.10",
+          "date": "VEZG | 28.10"
+        },
+        {
+          "market": "Spain Mercolleida",
+          "price": 1.55,
+          "unit": "€/kg live",
+          "source": "Mercolleida | 29.10",
+          "date": "Mercolleida | 29.10"
+        },
+        {
+          "market": "Italy CUN 156–200 kg",
+          "price": 1.915,
+          "unit": "€/kg live",
+          "source": "CUN/Crefis | 29.10",
+          "date": "CUN/Crefis | 29.10"
+        },
+        {
+          "market": "Netherlands Vion",
+          "price": 1.16,
+          "unit": "€/kg SG",
+          "source": "Vion | WK44",
+          "date": "Vion | WK44"
+        },
+        {
+          "market": "Denmark Danish Crown",
+          "price": 7.5,
+          "unit": "DKK/kg",
+          "source": "DC | WK44",
+          "date": "DC | WK44"
+        },
+        {
+          "market": "France MPB",
+          "price": 1.502,
+          "unit": "€/kg carcass",
+          "source": "MPB | 29.10",
+          "date": "MPB | 29.10"
+        },
+        {
+          "market": "Poland (ZMI) Class E",
+          "price": 5.9,
+          "unit": "PLN/kg Class E",
+          "source": "MRiRW/POLPIG | WK44",
+          "date": "MRiRW/POLPIG | WK44"
+        }
+      ]
+    }
+  },
+  "2026-11-02": {
+    "promo": {
+      "sha": "8bddf65650fe62d9ef3c583a2338250d28b02e08",
+      "value": {
+        "items": [
+          "Spată porc fără os",
+          "Pulpă porc fără os",
+          "Cotlet porc fără os",
+          "Ceafă porc fără os",
+          "Piept pui dezosat"
+        ],
+        "shops": [
+          "Kaufland",
+          "Lidl",
+          "PENNY",
+          "Carrefour",
+          "Auchan"
+        ],
+        "offers": [
+          {
+            "item": "Pulpă porc fără os",
+            "shop": "Kaufland",
+            "price": 15.99,
+            "card": null,
+            "standard": 15.99,
+            "source": "Kaufland România – catalog oficial 04–10.11.2026",
+            "date": "2026-11-04",
+            "validity": "04.11–10.11.2026",
+            "mechanic": "promoție catalog"
+          },
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "Kaufland",
+            "price": 15.9,
+            "card": null,
+            "standard": 15.9,
+            "source": "Kaufland România – catalog oficial 04–10.11.2026",
+            "date": "2026-11-04",
+            "validity": "04.11–10.11.2026",
+            "mechanic": "reducere catalog"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "Kaufland",
+            "price": 32.79,
+            "card": null,
+            "standard": 32.79,
+            "source": "Kaufland România – catalog oficial 04–10.11.2026",
+            "date": "2026-11-04",
+            "validity": "04.11–10.11.2026",
+            "mechanic": "preț catalog"
+          },
+          {
+            "item": "Spată porc fără os",
+            "shop": "Lidl",
+            "price": 18.9,
+            "card": null,
+            "standard": null,
+            "source": "Lidl România – catalog oficial WK45",
+            "date": "2026-11-02",
+            "validity": "02.11–08.11.2026",
+            "mechanic": "promoție catalog (1.89 lei/100g)"
+          },
+          {
+            "item": "Pulpă porc fără os",
+            "shop": "Lidl",
+            "price": 19.9,
+            "card": null,
+            "standard": null,
+            "source": "Lidl România – catalog oficial WK45",
+            "date": "2026-11-02",
+            "validity": "02.11–08.11.2026",
+            "mechanic": "promoție catalog (1.99 lei/100g)"
+          },
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "Lidl",
+            "price": 19.9,
+            "card": null,
+            "standard": 19.9,
+            "source": "Lidl România – catalog oficial WK45",
+            "date": "2026-11-02",
+            "validity": "02.11–08.11.2026",
+            "mechanic": "preț standard: 19.90 lei/kg; cu cupon Lidl Plus: 16.90 lei/kg (-15%)"
+          },
+          {
+            "item": "Ceafă porc fără os",
+            "shop": "Lidl",
+            "price": 23.9,
+            "card": null,
+            "standard": null,
+            "source": "Lidl România – catalog oficial WK45",
+            "date": "2026-11-02",
+            "validity": "02.11–08.11.2026",
+            "mechanic": "promoție catalog (2.39 lei/100g)"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "Lidl",
+            "price": 29.9,
+            "card": null,
+            "standard": 29.9,
+            "source": "Lidl România – catalog oficial WK45",
+            "date": "2026-11-02",
+            "validity": "02.11–08.11.2026",
+            "mechanic": "preț standard: 29.90 lei/kg; cu cupon Lidl Plus: 26.90 lei/kg (-10%)"
+          },
+          {
+            "item": "Pulpă porc fără os",
+            "shop": "PENNY",
+            "price": 15.99,
+            "card": 15.99,
+            "standard": 22.99,
+            "source": "PENNY România – catalog oficial WK45",
+            "date": "2026-11-02",
+            "validity": "28.10–03.11.2026",
+            "mechanic": "preț cu PENNY card: 15.99 lei/kg (standard: 22.99 lei/kg)"
+          },
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "PENNY",
+            "price": 17.99,
+            "card": 17.99,
+            "standard": 22.99,
+            "source": "PENNY România – catalog oficial WK45",
+            "date": "2026-11-02",
+            "validity": "28.10–03.11.2026",
+            "mechanic": "preț cu PENNY card: 17.99 lei/kg (standard: 22.99 lei/kg)"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "PENNY",
+            "price": 26.9,
+            "card": null,
+            "standard": null,
+            "source": "PENNY România – catalog oficial WK45",
+            "date": "2026-11-02",
+            "validity": "28.10–10.11.2026",
+            "mechanic": "ofertă catalog"
+          },
+          {
+            "item": "Ceafă porc fără os",
+            "shop": "Carrefour",
+            "price": 17.9,
+            "card": null,
+            "standard": 23.9,
+            "source": "Carrefour România – promoție oficială (promotiile-zilei)",
+            "date": "2026-11-04",
+            "validity": "02.11–08.11.2026",
+            "mechanic": "ofertă promoțională oficială (1,79 lei/100 g = 17.90 lei/kg; standard: 2,39 lei/100 g = 23.90 lei/kg)"
+          },
+          {
+            "item": "Ceafă porc fără os",
+            "shop": "Auchan",
+            "price": 19.99,
+            "card": null,
+            "standard": 29.99,
+            "source": "Auchan România – magazin oficial & catalog WK45",
+            "date": "2026-11-04",
+            "validity": "02.11–08.11.2026",
+            "mechanic": "reducere catalog / magazin online (19.99 lei/kg redus de la 29.99 lei/kg)"
+          }
+        ]
+      }
+    },
+    "eu": {
+      "sha": "8bddf65650fe62d9ef3c583a2338250d28b02e08",
+      "value": [
+        {
+          "market": "Germany VEZG",
+          "price": 1.32,
+          "unit": "€/kg SG",
+          "source": "https://www.vezg.de/",
+          "date": "05.11.2026"
+        },
+        {
+          "market": "Spain Mercolleida",
+          "price": 1.137,
+          "unit": "€/kg live",
+          "source": "https://www.3tres3.com/en/markets_and_prices/spain_107/",
+          "date": "05.11.2026"
+        },
+        {
+          "market": "Italy CUN 156–200 kg",
+          "price": 1.875,
+          "unit": "€/kg live",
+          "source": "https://www.3tres3.com/en/markets_and_prices/italy_102/",
+          "date": "05.11.2026"
+        },
+        {
+          "market": "Netherlands Vion",
+          "price": 1.11,
+          "unit": "€/kg SG",
+          "source": "https://www.vionfarming.nl/varkens/vleesvarkens/prijzen/",
+          "date": "02.11.2026"
+        },
+        {
+          "market": "Denmark Danish Crown",
+          "price": 7.5,
+          "unit": "DKK/kg",
+          "source": "https://ejer.danishcrown.com/da-dk/andelsejere/gris/notering/aktuel-grisenotering/",
+          "date": "02.11.2026"
+        },
+        {
+          "market": "France MPB",
+          "price": 1.442,
+          "unit": "€/kg carcass",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions (mercats=14)",
+          "date": "05.11.2026"
+        },
+        {
+          "market": "Poland (ZMI) Class E",
+          "price": 5.66,
+          "unit": "PLN/kg Class E",
+          "source": "https://polpig.pl/notowania-trzoda-chlewna-2026-t45/",
+          "date": "05.11.2026"
+        }
+      ]
+    }
+  },
+  "2026-11-09": {
+    "promo": {
+      "sha": "59a173551704c26930884c73aa3fe6fedce68bf1",
+      "value": {
+        "items": [
+          "Spată porc fără os",
+          "Pulpă porc fără os",
+          "Cotlet porc fără os",
+          "Ceafă porc fără os",
+          "Piept pui dezosat"
+        ],
+        "shops": [
+          "Kaufland",
+          "Lidl",
+          "PENNY",
+          "Carrefour",
+          "Auchan"
+        ],
+        "offers": [
+          {
+            "item": "Pulpă porc fără os",
+            "shop": "Kaufland",
+            "price": 15.99,
+            "card": null,
+            "standard": null,
+            "source": "Kaufland România – catalog oficial WK46",
+            "date": "2026-11-11",
+            "validity": "04.11–10.11.2026",
+            "mechanic": "promoție catalog"
+          },
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "Kaufland",
+            "price": 15.9,
+            "card": null,
+            "standard": null,
+            "source": "Kaufland România – catalog oficial WK46",
+            "date": "2026-11-11",
+            "validity": "04.11–10.11.2026",
+            "mechanic": "reducere catalog"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "Kaufland",
+            "price": 32.79,
+            "card": null,
+            "standard": null,
+            "source": "Kaufland România – catalog oficial WK46",
+            "date": "2026-11-11",
+            "validity": "04.11–10.11.2026",
+            "mechanic": "preț catalog"
+          },
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "Lidl",
+            "price": 19.9,
+            "card": null,
+            "standard": 19.9,
+            "source": "Lidl România – catalog oficial WK46",
+            "date": "2026-11-11",
+            "validity": "09.11–15.11.2026",
+            "mechanic": "preț permanent de raft (nu este promoție de catalog)"
+          },
+          {
+            "item": "Ceafă porc fără os",
+            "shop": "Lidl",
+            "price": 17.9,
+            "card": null,
+            "standard": 23.9,
+            "source": "Lidl România – catalog oficial WK46",
+            "date": "2026-11-11",
+            "validity": "09.11–15.11.2026",
+            "mechanic": "activarea cuponului Lidl Plus (1.79 lei/100g; standard: 2.39 lei/100g)"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "Lidl",
+            "price": 24.6,
+            "card": null,
+            "standard": 29.9,
+            "source": "Lidl România – catalog oficial WK46",
+            "date": "2026-11-11",
+            "validity": "09.11–15.11.2026",
+            "mechanic": "activarea cuponului Lidl Plus (caserolă 650g la 15.99 lei)"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "PENNY",
+            "price": 26.9,
+            "card": null,
+            "standard": null,
+            "source": "PENNY România – catalog oficial WK46",
+            "date": "2026-11-11",
+            "validity": "28.10–10.11.2026",
+            "mechanic": "ofertă catalog"
+          },
+          {
+            "item": "Ceafă porc fără os",
+            "shop": "Auchan",
+            "price": 19.99,
+            "card": null,
+            "standard": 29.99,
+            "source": "Auchan România – magazin oficial & catalog WK46",
+            "date": "2026-11-11",
+            "validity": "04.11–10.11.2026",
+            "mechanic": "reducere catalog / magazin online (19.99 lei/kg redus de la 29.99 lei/kg)"
+          }
+        ]
+      }
+    },
+    "eu": {
+      "sha": "59a173551704c26930884c73aa3fe6fedce68bf1",
+      "value": [
+        {
+          "market": "Germany VEZG",
+          "price": 1.32,
+          "unit": "€/kg SG",
+          "source": "https://www.vezg.de/",
+          "date": "12.11.2026"
+        },
+        {
+          "market": "Italy CUN 156–200 kg",
+          "price": 1.835,
+          "unit": "€/kg live",
+          "source": "https://www.3tres3.com/en/markets_and_prices/italy_102/",
+          "date": "12.11.2026"
+        },
+        {
+          "market": "Netherlands Vion",
+          "price": 1.11,
+          "unit": "€/kg SG",
+          "source": "https://www.vionfarming.nl/varkens/vleesvarkens/prijzen/",
+          "date": "09.11.2026"
+        },
+        {
+          "market": "Denmark Danish Crown",
+          "price": 7.5,
+          "unit": "DKK/kg",
+          "source": "https://ejer.danishcrown.com/da-dk/andelsejere/gris/notering/aktuel-grisenotering/",
+          "date": "09.11.2026"
+        },
+        {
+          "market": "France MPB",
+          "price": 1.432,
+          "unit": "€/kg carcass",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions (mercats=14)",
+          "date": "09.11.2026"
+        }
+      ]
+    },
+    "media": {
+      "sha": "59a173551704c26930884c73aa3fe6fedce68bf1",
+      "value": {
+        "date": "15.11.2026",
+        "count": 42
+      }
+    }
+  },
+  "2026-11-16": {
+    "promo": {
+      "sha": "0dc34cf81643b35fdbbc316ce3a9677ac1bd4293",
+      "value": {
+        "items": [
+          "Spată porc fără os",
+          "Pulpă porc fără os",
+          "Cotlet porc fără os",
+          "Ceafă porc fără os",
+          "Piept pui dezosat"
+        ],
+        "shops": [
+          "Kaufland",
+          "Lidl",
+          "PENNY",
+          "Carrefour",
+          "Auchan"
+        ],
+        "offers": [
+          {
+            "item": "Spată porc fără os",
+            "shop": "Kaufland",
+            "price": 13.99,
+            "card": null,
+            "standard": 22.99,
+            "source": "Kaufland România – catalog oficial WK47 (Muntenia)",
+            "date": "2026-11-22",
+            "validity": "18.11–24.11.2026",
+            "region": "Muntenia",
+            "mechanic": "reducere catalog (redus de la 22.99 lei)"
+          },
+          {
+            "item": "Pulpă porc fără os",
+            "shop": "Kaufland",
+            "price": 15.99,
+            "card": null,
+            "standard": 23.99,
+            "source": "Kaufland România – catalog oficial WK47",
+            "date": "2026-11-22",
+            "validity": "18.11–24.11.2026",
+            "region": "Național & Regional",
+            "mechanic": "promoție catalog (redus de la 23.99 lei)"
+          },
+          {
+            "item": "Ceafă porc fără os",
+            "shop": "Kaufland",
+            "price": 20.99,
+            "card": null,
+            "standard": 28.99,
+            "source": "Kaufland România – catalog oficial WK47",
+            "date": "2026-11-22",
+            "validity": "11.11–17.11.2026",
+            "region": "Național",
+            "mechanic": "reducere catalog (redus de la 28.99 lei)"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "Kaufland",
+            "price": 32.79,
+            "card": null,
+            "standard": null,
+            "source": "Kaufland România – catalog oficial WK47",
+            "date": "2026-11-22",
+            "validity": "18.11–24.11.2026",
+            "region": "Național",
+            "mechanic": "preț catalog"
+          },
+          {
+            "item": "Spată porc fără os",
+            "shop": "Lidl",
+            "price": 18.9,
+            "card": null,
+            "standard": null,
+            "source": "Lidl România – catalog oficial WK47",
+            "date": "2026-11-22",
+            "validity": "16.11–22.11.2026",
+            "mechanic": "promoție catalog (1.89 lei/100g)"
+          },
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "Lidl",
+            "price": 19.9,
+            "card": null,
+            "standard": 19.9,
+            "source": "Lidl România – catalog oficial WK47",
+            "date": "2026-11-22",
+            "validity": "16.11–22.11.2026",
+            "mechanic": "preț permanent de raft (nu este promoție de catalog)"
+          },
+          {
+            "item": "Spată porc fără os",
+            "shop": "PENNY",
+            "price": 15.99,
+            "card": null,
+            "standard": null,
+            "source": "PENNY România – catalog oficial WK47",
+            "date": "2026-11-22",
+            "validity": "11.11–17.11.2026",
+            "mechanic": "reducere cu PENNY card (preț standard 21.90 lei/kg)"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "PENNY",
+            "price": 24.6,
+            "card": null,
+            "standard": null,
+            "source": "PENNY România – catalog oficial WK47",
+            "date": "2026-11-22",
+            "validity": "18.11–24.11.2026",
+            "mechanic": "reducere cu PENNY card (caserolă 650g la 15.99 lei; standard: 21.49 lei)"
+          }
+        ]
+      }
+    },
+    "eu": {
+      "sha": "0dc34cf81643b35fdbbc316ce3a9677ac1bd4293",
+      "value": [
+        {
+          "market": "France MPB",
+          "price": 1.394,
+          "unit": "€/kg carcass",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions (mercats=14)",
+          "date": "16.11.2026"
+        }
+      ]
+    },
+    "media": {
+      "sha": "0dc34cf81643b35fdbbc316ce3a9677ac1bd4293",
+      "value": {
+        "date": "22.11.2026",
+        "count": 42
+      }
+    }
+  },
+  "2026-11-23": {
+    "media": {
+      "sha": "0b47f7b59cfd4e8b66742a8259ac61fd1bbe940f",
+      "value": {
+        "date": "29.11.2026",
+        "count": 42
+      }
+    }
+  },
+  "2026-11-30": {
+    "promo": {
+      "sha": "53d7ebc3b82ae50f34e3ef33206e322ae293bcbc",
+      "value": {
+        "items": [
+          "Spată porc fără os",
+          "Pulpă porc fără os",
+          "Cotlet porc fără os",
+          "Ceafă porc fără os",
+          "Piept pui dezosat"
+        ],
+        "shops": [
+          "Kaufland",
+          "Lidl",
+          "PENNY",
+          "Carrefour",
+          "Auchan"
+        ],
+        "offers": [
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "Kaufland",
+            "price": 16.99,
+            "card": null,
+            "standard": 16.99,
+            "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "date": "2026-12-04",
+            "validity": "02.12.2026–08.12.2026",
+            "mechanic": "reducere catalog"
+          },
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "Lidl",
+            "price": 21.5,
+            "card": 21.5,
+            "standard": 31.9,
+            "source": "https://www.lidl.ro/p/cotlet-porc-fara-os-feliat/p11344800",
+            "date": "2026-12-04",
+            "validity": "30.11.2026–06.12.2026",
+            "region": "1",
+            "mechanic": "pret cu card Lidl Plus"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "Lidl",
+            "price": 24.5,
+            "card": null,
+            "standard": 24.5,
+            "source": "https://www.lidl.ro/p/piept-de-pui-dezosat/p11602152",
+            "date": "2026-12-04",
+            "validity": "03.12.2026–06.12.2026",
+            "region": "1",
+            "mechanic": "pret catalog standard"
+          }
+        ]
+      }
+    },
+    "eu": {
+      "sha": "53d7ebc3b82ae50f34e3ef33206e322ae293bcbc",
+      "value": [
+        {
+          "market": "Germany VEZG",
+          "price": 1.32,
+          "unit": "€/kg SG",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "02.12.2026"
+        },
+        {
+          "market": "Spain Mercolleida",
+          "price": 1.05,
+          "unit": "€/kg live",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "03.12.2026"
+        },
+        {
+          "market": "Denmark Danish Crown",
+          "price": 7.5,
+          "unit": "DKK/kg",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "03.12.2026"
+        },
+        {
+          "market": "France MPB",
+          "price": 1.385,
+          "unit": "€/kg carcass",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "30.11.2026"
+        }
+      ]
+    },
+    "media": {
+      "sha": "53d7ebc3b82ae50f34e3ef33206e322ae293bcbc",
+      "value": {
+        "date": "05.12.2026",
+        "count": 28
+      }
+    }
+  },
+  "2026-12-07": {
+    "promo": {
+      "sha": "006b0527a1c70de34383551843ac6cba536e42cf",
+      "value": {
+        "items": [
+          "Spată porc fără os",
+          "Pulpă porc fără os",
+          "Cotlet porc fără os",
+          "Ceafă porc fără os",
+          "Piept pui dezosat"
+        ],
+        "shops": [
+          "Kaufland",
+          "Lidl",
+          "PENNY",
+          "Carrefour",
+          "Auchan"
+        ],
+        "offers": [
+          {
+            "item": "Spată porc fără os",
+            "shop": "Kaufland",
+            "price": 13.99,
+            "card": null,
+            "standard": 13.99,
+            "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "date": "2026-12-13",
+            "validity": "09.12.2026–15.12.2026",
+            "mechanic": "reducere catalog"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "Kaufland",
+            "price": 27.9,
+            "card": null,
+            "standard": 27.9,
+            "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "date": "2026-12-13",
+            "validity": "09.12.2026–15.12.2026",
+            "mechanic": "reducere catalog"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "Lidl",
+            "price": 27.9,
+            "card": 27.9,
+            "standard": 33.5,
+            "source": "https://www.lidl.ro/p/piept-de-pui-dezosat-fara-piele/p11595625",
+            "date": "2026-12-13",
+            "validity": "07.12.2026–13.12.2026",
+            "region": "1",
+            "mechanic": "pret cu card Lidl Plus"
+          }
+        ]
+      }
+    },
+    "eu": {
+      "sha": "006b0527a1c70de34383551843ac6cba536e42cf",
+      "value": [
+        {
+          "market": "Germany VEZG",
+          "price": 1.32,
+          "unit": "€/kg SG",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "09.12.2026"
+        },
+        {
+          "market": "Spain Mercolleida",
+          "price": 1.05,
+          "unit": "€/kg live",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "10.12.2026"
+        },
+        {
+          "market": "Italy CUN 156–200 kg",
+          "price": 1.718,
+          "unit": "€/kg live",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "10.12.2026"
+        },
+        {
+          "market": "France MPB",
+          "price": 1.385,
+          "unit": "€/kg carcass",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "07.12.2026"
+        }
+      ]
+    },
+    "media": {
+      "sha": "006b0527a1c70de34383551843ac6cba536e42cf",
+      "value": {
+        "date": "13.12.2026",
+        "count": 56
+      }
+    }
+  },
+  "2026-12-14": {
+    "promo": {
+      "sha": "b4ef2668ebad2065a5433b031c1972a6bda5f753",
+      "value": {
+        "items": [
+          "Spată porc fără os",
+          "Pulpă porc fără os",
+          "Cotlet porc fără os",
+          "Ceafă porc fără os",
+          "Piept pui dezosat"
+        ],
+        "shops": [
+          "Kaufland",
+          "Lidl",
+          "PENNY",
+          "Carrefour",
+          "Auchan"
+        ],
+        "offers": [
+          {
+            "item": "Pulpă porc fără os",
+            "shop": "Kaufland",
+            "price": 15.99,
+            "card": null,
+            "standard": 15.99,
+            "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "date": "2026-12-20",
+            "validity": "16.12.2026–22.12.2026",
+            "mechanic": "reducere catalog"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "Kaufland",
+            "price": 27.99,
+            "card": null,
+            "standard": 27.99,
+            "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "date": "2026-12-20",
+            "validity": "16.12.2026–22.12.2026",
+            "mechanic": "reducere catalog"
+          },
+          {
+            "item": "Spată porc fără os",
+            "shop": "Lidl",
+            "price": 12.9,
+            "card": 12.9,
+            "standard": 17.9,
+            "source": "https://imgproxy.leaflets.schwarz/f7oupp-ayDAOre5lY2K5JJ1aHFrOZ52gCIFjX-G4Lb8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQwNjItMzRkMi03ZjljLTgzODYtOTg0MjM2YzI0MjI4L3BhZ2UtMDFfOTFiOGRmNTZlYmQ2MmI1NDI1YWFlNTJmZGEzMjRkNTYucG5n.jpg",
+            "date": "2026-12-16",
+            "validity": "14.12.2026–20.12.2026",
+            "mechanic": "reducere cupon Lidl Plus"
+          },
+          {
+            "item": "Pulpă porc fără os",
+            "shop": "Lidl",
+            "price": 19.9,
+            "card": null,
+            "standard": 19.9,
+            "source": "https://imgproxy.leaflets.schwarz/0Vm7FDfYjA2ERBKNdHA3y7ZAtdEHN9EhVMBli9vie98/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQwNjItMzRkMi03ZjljLTgzODYtOTg0MjM2YzI0MjI4L3BhZ2UtMDZfODM0YmQwMzE0MWZjYzYwNjU4ZDcxZjJkYmVlMjM5MWIucG5n.jpg",
+            "date": "2026-12-16",
+            "validity": "14.12.2026–20.12.2026",
+            "mechanic": "preț catalog standard"
+          },
+          {
+            "item": "Cotlet porc fără os",
+            "shop": "Lidl",
+            "price": 19.9,
+            "card": null,
+            "standard": 19.9,
+            "source": "https://imgproxy.leaflets.schwarz/0Vm7FDfYjA2ERBKNdHA3y7ZAtdEHN9EhVMBli9vie98/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQwNjItMzRkMi03ZjljLTgzODYtOTg0MjM2YzI0MjI4L3BhZ2UtMDZfODM0YmQwMzE0MWZjYzYwNjU4ZDcxZjJkYmVlMjM5MWIucG5n.jpg",
+            "date": "2026-12-16",
+            "validity": "14.12.2026–20.12.2026",
+            "mechanic": "preț catalog standard"
+          },
+          {
+            "item": "Ceafă porc fără os",
+            "shop": "Lidl",
+            "price": 23.9,
+            "card": null,
+            "standard": 23.9,
+            "source": "https://imgproxy.leaflets.schwarz/0Vm7FDfYjA2ERBKNdHA3y7ZAtdEHN9EhVMBli9vie98/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQwNjItMzRkMi03ZjljLTgzODYtOTg0MjM2YzI0MjI4L3BhZ2UtMDZfODM0YmQwMzE0MWZjYzYwNjU4ZDcxZjJkYmVlMjM5MWIucG5n.jpg",
+            "date": "2026-12-16",
+            "validity": "14.12.2026–20.12.2026",
+            "mechanic": "preț catalog standard"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "Lidl",
+            "price": 24.5,
+            "card": null,
+            "standard": 24.5,
+            "source": "https://www.lidl.ro/p/piept-de-pui-dezosat/p11602152",
+            "date": "2026-12-20",
+            "validity": "16.12.2026–20.12.2026",
+            "region": "1",
+            "mechanic": "pret catalog standard"
+          },
+          {
+            "item": "Pulpă porc fără os",
+            "shop": "PENNY",
+            "price": 14.99,
+            "card": 14.99,
+            "standard": 19.99,
+            "source": "https://www.penny.ro/products/hb-pulpa-de-porc-fara-os-kg-rr953821",
+            "date": "2026-12-20",
+            "validity": "16.12.2026–22.12.2026",
+            "mechanic": "reducere cu PENNY card"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "PENNY",
+            "price": 24.6,
+            "card": 24.6,
+            "standard": 33.06,
+            "source": "https://www.penny.ro/products/hanul-boieresc-piept-de-pui-dezosat-rr914063",
+            "date": "2026-12-20",
+            "validity": "16.12.2026–22.12.2026",
+            "mechanic": "reducere cu PENNY card"
+          }
+        ]
+      }
+    },
+    "eu": {
+      "sha": "b4ef2668ebad2065a5433b031c1972a6bda5f753",
+      "value": [
+        {
+          "market": "Germany VEZG",
+          "price": 1.32,
+          "unit": "€/kg SG",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "16.12.2026"
+        },
+        {
+          "market": "Spain Mercolleida",
+          "price": 1.05,
+          "unit": "€/kg live",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "18.12.2026"
+        },
+        {
+          "market": "Italy CUN 156–200 kg",
+          "price": 1.693,
+          "unit": "€/kg live",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "17.12.2026"
+        },
+        {
+          "market": "Netherlands Vion",
+          "price": 1.11,
+          "unit": "€/kg SG",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "16.12.2026"
+        },
+        {
+          "market": "France MPB",
+          "price": 1.389,
+          "unit": "€/kg carcass",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "14.12.2026"
+        }
+      ]
+    },
+    "media": {
+      "sha": "b4ef2668ebad2065a5433b031c1972a6bda5f753",
+      "value": {
+        "date": "20.12.2026",
+        "count": 63
+      }
+    }
+  },
+  "2026-12-21": {
+    "promo": {
+      "sha": "fe6b717020a34f834248313544162a26a44de2f7",
+      "value": {
+        "items": [
+          "Spată porc fără os",
+          "Pulpă porc fără os",
+          "Cotlet porc fără os",
+          "Ceafă porc fără os",
+          "Piept pui dezosat"
+        ],
+        "shops": [
+          "Kaufland",
+          "Lidl",
+          "PENNY",
+          "Carrefour",
+          "Auchan"
+        ],
+        "offers": [
+          {
+            "item": "Ceafă porc fără os",
+            "shop": "PENNY",
+            "price": 27.68,
+            "card": 27.68,
+            "standard": 33.99,
+            "source": "https://www.penny.ro/products/hanul-boieresc-ceafa-porc-fara-os-feliata-rr922548",
+            "date": "2026-12-25",
+            "validity": "23.12.2026–29.12.2026",
+            "mechanic": "reducere cu PENNY card"
+          },
+          {
+            "item": "Piept pui dezosat",
+            "shop": "PENNY",
+            "price": 28.69,
+            "card": 28.69,
+            "standard": 33.09,
+            "source": "https://www.penny.ro/products/fragedo-piept-de-pui-dezosat-fara-piele-tava-kg-rr957331",
+            "date": "2026-12-25",
+            "validity": "23.12.2026–29.12.2026",
+            "mechanic": "reducere cu PENNY card"
+          }
+        ]
+      }
+    },
+    "eu": {
+      "sha": "fe6b717020a34f834248313544162a26a44de2f7",
+      "value": [
+        {
+          "market": "Italy CUN 156–200 kg",
+          "price": 1.675,
+          "unit": "€/kg live",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "23.12.2026"
+        },
+        {
+          "market": "France MPB",
+          "price": 1.39,
+          "unit": "€/kg carcass",
+          "source": "https://www.3tres3.com/en/markets_and_prices/?accio=cotitzacions",
+          "date": "21.12.2026"
+        }
+      ]
+    },
+    "media": {
+      "sha": "fe6b717020a34f834248313544162a26a44de2f7",
+      "value": {
+        "date": "27.12.2026",
+        "count": 39
+      }
+    }
+  }
+}
