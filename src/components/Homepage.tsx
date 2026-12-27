@@ -519,7 +519,7 @@ function Dashboard({ db, onSelectModule }: { db: History } & HomepageProps) {
   return (
     <>
       <div className="flex flex-wrap gap-3 justify-between items-center">
-        <h1 className="text-2xl sm:text-3xl font-bold">Executive Dashboard</h1>
+        <h1 className="text-2xl sm:text-3xl font-bold">Dashboard</h1>
         <div className="flex flex-wrap gap-2 items-center">
           {[4, 13, 26, 52].map((n) => (
             <button
