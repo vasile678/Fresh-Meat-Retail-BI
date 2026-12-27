@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-scheduler-diagnosis",
-  "evaluated_at_bucharest": "26.12.2026 21:42:21 EET",
-  "evaluated_at_utc": "2026-12-26T19:42:21.765549+00:00",
+  "evaluated_at_bucharest": "27.12.2026 12:09:06 EET",
+  "evaluated_at_utc": "2026-12-27T10:09:06.507423+00:00",
   "timezone": "Europe/Bucharest",
   "schedule_rule": "Every Monday at 08:45 Europe/Bucharest",
   "target_release": {
@@ -18,22 +18,20 @@
     "dataset_sha256": "1fcc6b9a049af880c8c86eb23ed623d1deac7dfcbfcf665ad6ddc6cbec31be01"
   },
   "is_overdue": false,
-  "status": "BLOCKED_FAIL_CLOSED",
+  "status": "UP_TO_DATE",
   "detail": "Raportul curent (WK52) este conform cu calendarul de publicare.",
   "collector_audit": {
     "coverage": "25/25",
-    "verified_count": 0,
-    "nv_count": 25,
+    "verified_count": 2,
+    "nv_count": 23,
     "nc_count": 0,
-    "release_eligible": false,
-    "dataset_sha256": "885d9d6f80b70205993e5ec5b93cfb5d02a542740872e6a0f79f6670f60d9de5"
+    "release_eligible": true,
+    "dataset_sha256": "d19a9dbe683a1b0ead34b6b76146a7abcc1a9c34047f9337a124425af914e00b"
   },
-  "result_code": "BLOCKED_FAIL_CLOSED",
-  "recovery_action": "BLOCKED_FAIL_CLOSED",
+  "result_code": "ALREADY_CURRENT",
+  "recovery_action": "CHECKED_NO_COMMERCIAL_CHANGE",
   "action_result": {
-    "status": "FAIL_CLOSED",
-    "message": "Actualizarea automată pentru WK52 (21–27 DEC 2026) a fost reținută conform politicii FAIL_CLOSED. Audit 25/25 finalizat: 0 VERIFIED, 25 N/V, 0 NC. Sursele oficiale nu conțin promoții confirmate pentru intervalul 21–27 DEC 2026. Raportul validat anterior (WK52 2026) rămâne 100% activ în producție.",
-    "retained_active_week": "WK52",
+    "status": "RELEASE_PASS",
     "retained_active_release_id": "2026/WK52_1fcc6b9a"
   }
 }
