@@ -1294,11 +1294,11 @@ export default function RetailMediaClippingModule({ onBack, promoData }: RetailM
           </div>
         </div>
 
-        {/* Tab switcher: Toate filele vizibile pe mobil */}
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 grid grid-cols-2 md:flex gap-1.5 sm:gap-2 border-t border-slate-800/60 pt-1 whitespace-normal md:whitespace-nowrap">
+        {/* Tab switcher: Derulare orizontală pe mobil */}
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 flex gap-1.5 sm:gap-2 border-t border-slate-800/60 pt-1 overflow-x-auto no-scrollbar touch-scroll whitespace-nowrap">
           <button
             onClick={() => setSelectedTab('catalogs')}
-            className={`justify-center px-1 md:px-4 py-2 min-h-11 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
+            className={`px-3 sm:px-4 py-2 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
               selectedTab === 'catalogs'
                 ? 'border-sky-500 text-sky-400 bg-slate-800/40'
                 : 'border-transparent text-slate-400 hover:text-slate-200'
@@ -1308,7 +1308,7 @@ export default function RetailMediaClippingModule({ onBack, promoData }: RetailM
           </button>
           <button
             onClick={() => setSelectedTab('press')}
-            className={`justify-center px-1 md:px-4 py-2 min-h-11 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
+            className={`px-3 sm:px-4 py-2 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
               selectedTab === 'press'
                 ? 'border-sky-500 text-sky-400 bg-slate-800/40'
                 : 'border-transparent text-slate-400 hover:text-slate-200'
@@ -1318,7 +1318,7 @@ export default function RetailMediaClippingModule({ onBack, promoData }: RetailM
           </button>
           <button
             onClick={() => setSelectedTab('risk')}
-            className={`justify-center px-1 md:px-4 py-2 min-h-11 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
+            className={`px-3 sm:px-4 py-2 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
               selectedTab === 'risk'
                 ? 'border-sky-500 text-sky-400 bg-slate-800/40'
                 : 'border-transparent text-slate-400 hover:text-slate-200'
@@ -1328,7 +1328,7 @@ export default function RetailMediaClippingModule({ onBack, promoData }: RetailM
           </button>
           <button
             onClick={() => setSelectedTab('intelligence')}
-            className={`justify-center px-1 md:px-4 py-2 min-h-11 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
+            className={`px-3 sm:px-4 py-2 text-xs font-medium border-b-2 transition flex items-center gap-1.5 sm:gap-2 shrink-0 cursor-pointer ${
               selectedTab === 'intelligence'
                 ? 'border-sky-500 text-sky-400 bg-slate-800/40'
                 : 'border-transparent text-slate-400 hover:text-slate-200'
