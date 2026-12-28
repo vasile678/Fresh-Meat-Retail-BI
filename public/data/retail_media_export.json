@@ -317,7 +317,7 @@
         "Piept pui dezosat"
       ],
       "active_mechanics": "Preț redus cu scanare PENNY Card (-30%), Reduceri de volum (3 bucăți)",
-      "meat_price_position": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. 27,68 lei/kg (card) / 35,52 lei/kg (std) | Ceafă porc f.o. 27,68 lei/kg (card) / 33,99 lei/kg (std) | Piept pui dezosat 28,69 lei/kg (card) / 33,09 lei/kg (std)",
+      "meat_price_position": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
       "intelligence_stream": {
         "commercial_decisions": {
           "pillar_id": "commercial_decisions",
@@ -1455,13 +1455,13 @@
     }
   ],
   "competitive_intelligence": {
-    "release_id": "2026/WK53_20054080",
+    "release_id": "2026/WK53_0ccefaab",
     "promo_week": "WK53",
     "promo_year": 2026,
     "promo_period": "28 DEC 2026 – 03 IAN 2027",
     "active_offers_only": true,
-    "synchronized_at_utc": "2026-12-28T10:56:33.647634+00:00",
-    "executive_summary": "WK53 2026 (28 DEC 2026 – 03 IAN 2027): 8 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Spată porc f.o. 13,90 lei/kg; Kaufland: Cotlet porc f.o. 16,99 lei/kg; Kaufland: Ceafă porc f.o. 19,90 lei/kg; PENNY: Piept pui dezosat 28,69 lei/kg (card) / 33,09 lei/kg (std)",
+    "synchronized_at_utc": "2026-12-28T20:48:05.037474+00:00",
+    "executive_summary": "WK53 2026 (28 DEC 2026 – 03 IAN 2027): 5 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Spată porc f.o. 13,90 lei/kg; Kaufland: Cotlet porc f.o. 16,99 lei/kg; Kaufland: Ceafă porc f.o. 19,90 lei/kg; Lidl: Piept pui dezosat 28,90 lei/kg",
     "top_signals": [
       {
         "source": "Promo Weekly WK53 – confirmare operator (IMG_0343.png)",
@@ -1485,11 +1485,11 @@
         "impact": "Minim intre ofertele verificate pentru acest KVI; Preț promoțional"
       },
       {
-        "source": "https://www.penny.ro/products/fragedo-piept-de-pui-dezosat-fara-piele-tava-kg-rr957331",
+        "source": "https://www.lidl.ro/h/pasari-de-curte/h10095753",
         "date": "2026-12-28",
         "type": "PRICE_LEADERSHIP",
-        "signal": "PENNY: Piept pui dezosat 28,69 lei/kg (card) / 33,09 lei/kg (std)",
-        "impact": "Minim intre ofertele verificate pentru acest KVI; reducere cu PENNY card"
+        "signal": "Lidl: Piept pui dezosat 28,90 lei/kg",
+        "impact": "Minim intre ofertele verificate pentru acest KVI; Preț promoțional"
       }
     ],
     "retailer_dashboard": [
@@ -1512,10 +1512,10 @@
       {
         "retailer": "Penny",
         "aggressiveness": "N/V",
-        "primary_mechanic": "reducere cu PENNY card",
-        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. 27,68 lei/kg (card) / 35,52 lei/kg (std) | Ceafă porc f.o. 27,68 lei/kg (card) / 33,99 lei/kg (std) | Piept pui dezosat 28,69 lei/kg (card) / 33,09 lei/kg (std)",
+        "primary_mechanic": "N/V",
+        "lead_kvi_price": "Spată porc f.o. N/V | Pulpă porc f.o. N/V | Cotlet porc f.o. N/V | Ceafă porc f.o. N/V | Piept pui dezosat N/V",
         "private_brand_share": "N/V — fara date validate",
-        "positioning_note": "3 oferte verificate in WK53; diferentele de card si valabilitate raman distincte."
+        "positioning_note": "0 oferte verificate in WK53; diferentele de card si valabilitate raman distincte."
       },
       {
         "retailer": "Carrefour",
@@ -1556,11 +1556,11 @@
         "id": "price-intelligence",
         "title": "PRICE INTELLIGENCE",
         "domain": "Preturi verificate",
-        "insight": "WK53 2026 (28 DEC 2026 – 03 IAN 2027): 8 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Spată porc f.o. 13,90 lei/kg; Kaufland: Cotlet porc f.o. 16,99 lei/kg; Kaufland: Ceafă porc f.o. 19,90 lei/kg; PENNY: Piept pui dezosat 28,69 lei/kg (card) / 33,09 lei/kg (std)",
+        "insight": "WK53 2026 (28 DEC 2026 – 03 IAN 2027): 5 oferte verificate din 25 celule. ACTIVE OFFERS ONLY. Kaufland: Spată porc f.o. 13,90 lei/kg; Kaufland: Cotlet porc f.o. 16,99 lei/kg; Kaufland: Ceafă porc f.o. 19,90 lei/kg; Lidl: Piept pui dezosat 28,90 lei/kg",
         "business_implication": "Comparati preturile numai pentru produse si conditii echivalente.",
         "tactical_opportunity": "Verificati disponibilitatea si marja inainte de o reactie de pret.",
         "recommended_action": "Folositi ofertele verificate; pastrati N/V pentru restul.",
-        "source_and_date": "Promo Weekly WK53/2026 · 2026/WK53_20054080"
+        "source_and_date": "Promo Weekly WK53/2026 · 2026/WK53_0ccefaab"
       }
     ]
   },
