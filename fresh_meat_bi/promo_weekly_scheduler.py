@@ -65,7 +65,9 @@ def calculate_target_promo_week(dt: datetime.datetime) -> tuple[str, int, str]:
         1: "IAN", 2: "FEB", 3: "MAR", 4: "APR", 5: "MAI", 6: "IUN",
         7: "IUL", 8: "AUG", 9: "SEP", 10: "OCT", 11: "NOI", 12: "DEC"
     }
-    if mon.month == sun.month:
+    if mon.year != sun.year:
+        period_str = f"{mon.day:02d} {months_ro[mon.month]} {mon.year} – {sun.day:02d} {months_ro[sun.month]} {sun.year}"
+    elif mon.month == sun.month:
         period_str = f"{mon.day:02d}–{sun.day:02d} {months_ro[mon.month]} {target_year}"
     else:
         period_str = f"{mon.day:02d} {months_ro[mon.month]} – {sun.day:02d} {months_ro[sun.month]} {target_year}"

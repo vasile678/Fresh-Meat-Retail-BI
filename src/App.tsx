@@ -783,6 +783,11 @@ export default function App() {
             <div className="text-right shrink-0 hidden md:block">
               <span className="text-[10px] sm:text-[11px] text-slate-400 block leading-tight">Perioadă analizată</span>
               <span className="text-xs sm:text-sm font-semibold text-slate-200">{data.calendar_period}</span>
+              {data.cells.some(c => c.status !== 'VERIFIED') && (
+                <span className="text-xs font-semibold text-amber-300">
+                  Parțial · {data.cells.filter(c => c.status === 'VERIFIED').length}/{data.cells.length} prețuri confirmate
+                </span>
+              )}
             </div>
             <div className="h-7 w-px bg-slate-800 hidden md:block" />
             <SmartRefreshButton

@@ -15,7 +15,7 @@ KVI = ['Spată porc fără os', 'Pulpă porc fără os', 'Cotlet porc fără os'
        'Ceafă porc fără os', 'Piept pui dezosat']
 PRIMARY = {
     'Kaufland': ['https://www.kaufland.ro/oferte/oferte-saptamanale.html'],
-    'Lidl': ['https://www.lidl.ro/h/carne-proaspata/h10095752',
+    'Lidl': ['https://www.lidl.ro/h/pasari-de-curte/h10095753', 'https://www.lidl.ro/h/carne-proaspata/h10095752',
              'https://www.lidl.ro/c/cataloage-online/s10019911'],
     'PENNY': ['https://www.penny.ro/produse/carne-proaspata',
               'https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642',

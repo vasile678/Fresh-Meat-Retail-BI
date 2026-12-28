@@ -127,6 +127,96 @@
         "standard_price": 33.06,
         "card": true
       }
+    },
+    {
+      "retailer": "Kaufland",
+      "reviewed_at": "2026-12-28T12:51:00+02:00",
+      "review_method": "OPERATOR_CONFIRMED_REPORT",
+      "source": "Promo Weekly WK53 – confirmare operator (IMG_0343.png)",
+      "publication_source": "Promo Weekly WK53 – confirmare operator (IMG_0343.png)",
+      "offer": {
+        "name": "Spată porc fără os vidată",
+        "price": 13.9,
+        "discount": "-26%",
+        "unit": "kg",
+        "currency": "RON",
+        "start": "2026-12-23",
+        "end": "2026-12-29",
+        "conditions": "Confirmare operator WK53",
+        "mechanic": "Preț promoțional"
+      }
+    },
+    {
+      "retailer": "Kaufland",
+      "reviewed_at": "2026-12-28T12:51:00+02:00",
+      "review_method": "OPERATOR_CONFIRMED_REPORT",
+      "source": "Promo Weekly WK53 – confirmare operator (IMG_0343.png)",
+      "publication_source": "Promo Weekly WK53 – confirmare operator (IMG_0343.png)",
+      "offer": {
+        "name": "Cotlet porc fără os",
+        "price": 16.99,
+        "discount": "-15%",
+        "unit": "kg",
+        "currency": "RON",
+        "start": "2026-12-23",
+        "end": "2026-12-29",
+        "conditions": "Confirmare operator WK53",
+        "mechanic": "Preț promoțional"
+      }
+    },
+    {
+      "retailer": "Kaufland",
+      "reviewed_at": "2026-12-28T12:51:00+02:00",
+      "review_method": "REVIEWED_CATALOG_MIRROR",
+      "source": "https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=20",
+      "publication_source": "https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=20",
+      "offer": {
+        "name": "Ceafă de porc fără os PurLand vacuum",
+        "price": 19.9,
+        "discount": "-9%",
+        "unit": "kg",
+        "currency": "RON",
+        "start": "2026-12-30",
+        "end": "2027-01-05",
+        "conditions": "Catalog Kaufland",
+        "mechanic": "Preț promoțional"
+      }
+    },
+    {
+      "retailer": "Kaufland",
+      "reviewed_at": "2026-12-28T12:51:00+02:00",
+      "review_method": "REVIEWED_CATALOG_MIRROR",
+      "source": "https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=23",
+      "publication_source": "https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=23",
+      "offer": {
+        "name": "Piept de pui dezosat Fragedo",
+        "price": 28.99,
+        "discount": "-12%",
+        "unit": "kg",
+        "currency": "RON",
+        "start": "2026-12-30",
+        "end": "2027-01-05",
+        "conditions": "Catalog Kaufland",
+        "mechanic": "Preț promoțional"
+      }
+    },
+    {
+      "retailer": "Lidl",
+      "reviewed_at": "2026-12-28T12:51:00+02:00",
+      "review_method": "DIRECT_REVIEW_OF_OFFICIAL_PRODUCT_TILE",
+      "source": "https://www.lidl.ro/h/pasari-de-curte/h10095753",
+      "publication_source": "Promo Weekly WK53 – confirmare operator (IMG_0343.png)",
+      "offer": {
+        "name": "Piept de pui dezosat",
+        "price": 2.89,
+        "discount": "",
+        "unit": "100 g",
+        "currency": "RON",
+        "start": "2026-12-27",
+        "end": "2027-01-03",
+        "conditions": "2,89 lei/100 g. Dezosat conform raportului operatorului.",
+        "mechanic": "Preț promoțional"
+      }
     }
   ]
 }

@@ -139,5 +139,19 @@ class LiveEvidenceTests(unittest.TestCase):
         self.assertTrue(all(c["status"]=="N/V" for c in r.values()))
 
 
+    def test_new_year_catalog_and_retry(self):
+        import collector
+        reviews = json.loads((collector.BASE_DIR / "reviewed_catalog_offers.json").read_text())["offers"]
+        def prices(retailer, day):
+            result = collect_live(retailer, "WK53", 2026, lambda url: (0, "timeout", ""))
+            rows = collector.merge_reviewed_offers(retailer, "WK53", 2026, result, reviews, dt.date(2026,12,day))
+            return sorted(r["price_lei_kg"] for r in rows.values() if r["status"] == "VERIFIED")
+        self.assertEqual(prices("Kaufland",28), [13.9,16.99,19.9,28.99])
+        self.assertEqual(prices("Kaufland",30), [19.9,28.99])
+        self.assertEqual(prices("Lidl",28), [28.9])
+        with patch.object(collector, "fetch_http", side_effect=[(0,"timeout",""),(200,"","ok")]):
+            self.assertEqual(collector.fetch_promo_source("https://endpoints.leaflets.schwarz/v4/flyer")[0],200)
+
+
 if __name__ == '__main__':
     unittest.main()

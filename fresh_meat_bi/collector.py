@@ -145,23 +145,30 @@ def merge_reviewed_offers(retailer, target_week, year, result, reviews, as_of):
             offer = review["offer"]
             kvi, price, start, end = validate_offer(offer, target_week, year)
             reviewed = datetime.datetime.fromisoformat(review["reviewed_at"])
-            if not (start <= as_of <= end and reviewed.date() <= as_of):
+            if not (as_of <= end and reviewed.date() <= as_of):
                 continue
             url = review["source"]
             host = urllib.parse.urlparse(url).hostname
             allowed = {"Lidl": {"www.lidl.ro", "imgproxy.leaflets.schwarz"}, "PENNY": {"www.penny.ro"}}
-            if urllib.parse.urlparse(url).scheme != "https" or host not in allowed.get(retailer, set()):
+            method = review.get("review_method")
+            secondary = retailer == "Kaufland" and (
+                (method == "REVIEWED_CATALOG_MIRROR" and url.startswith("https://akcios-ujsag.hu/uploads/") and ".pdf#" in url)
+                or (method == "OPERATOR_CONFIRMED_REPORT" and url.startswith("Promo Weekly ") and review["publication_source"] == url)
+            )
+            if not secondary and (urllib.parse.urlparse(url).scheme != "https" or host not in allowed.get(retailer, set())):
                 continue
-            if review.get("review_method") not in {"DIRECT_VISUAL_REVIEW_OF_OFFICIAL_CATALOG_PAGE", "DIRECT_REVIEW_OF_OFFICIAL_PRODUCT_TILE"}:
+            if not secondary and method not in {"DIRECT_VISUAL_REVIEW_OF_OFFICIAL_CATALOG_PAGE", "DIRECT_REVIEW_OF_OFFICIAL_PRODUCT_TILE"}:
                 continue
             current = result[kvi]
-            if current.get("status") == "VERIFIED" and current["price_lei_kg"] <= price:
+            if current.get("status") == "VERIFIED" and (
+                current["price_lei_kg"] <= price or (secondary and not current.get("fallback_used"))
+            ):
                 continue
             record = dict(current, status="VERIFIED", exact_product=offer["name"], price_lei_kg=price,
                           validity=f"{start:%d.%m.%Y}–{end:%d.%m.%Y}", source=url,
                           source_date=reviewed.date().isoformat(), checked_at=review["reviewed_at"],
                           sources_checked=list(dict.fromkeys(current.get("sources_checked", []) + [url, review["publication_source"]])),
-                          result=f"VERIFIED: {price} lei/kg; direct catalog review; {start}/{end}",
+                          result=f"VERIFIED: {price} lei/kg; {method}; {start}/{end}",
                           confirmation_level="CONFIRMAT PRIMAR", source_hierarchy="NIVEL_1_PRIMAR",
                           fallback_used=False, conditions=offer["conditions"], mechanic=offer["mechanic"],
                           discount=offer.get("discount") or "—", evidence={"offer": offer, "source_url": url,
@@ -169,6 +176,9 @@ def merge_reviewed_offers(retailer, target_week, year, result, reviews, as_of):
                           "checked_at": review["reviewed_at"]})
             for key in ("price_card_lei_kg", "price_standard_lei_kg", "mechanic_type", "catalog_page", "catalog_id", "note", "fallback_source", "fallback_details"):
                 record.pop(key, None)
+            if secondary:
+                record.update(confirmation_level="CONFIRMAT SECUNDAR", source_hierarchy="NIVEL_2_SECUNDAR",
+                              fallback_used=True, fallback_source=url, fallback_details=method)
             standard = offer.get("standard_price")
             record["price_standard_lei_kg"] = price_per_kg(standard, offer["unit"]) if standard is not None else price
             if offer.get("card"):
@@ -183,11 +193,19 @@ def merge_reviewed_offers(retailer, target_week, year, result, reviews, as_of):
     return result
 
 
+def fetch_promo_source(url):
+    flyer = url.startswith("https://endpoints.leaflets.schwarz/")
+    response = fetch_http(url, timeout=10 if flyer else 5)
+    if flyer and response[0] in (0, 502, 503, 504):
+        return fetch_http(url, timeout=15)
+    return response
+
+
 def _collect_live_retailer(retailer, target_week, period_str, simulate_primary_down=False, target_year=None):
     from live_promo_sources import collect_live
     years = re.findall(r"\b(20\d{2})\b", period_str)
     year = target_year if target_year is not None else int(years[-1]) if years else datetime.datetime.now(ZoneInfo("Europe/Bucharest")).isocalendar().year
-    result = collect_live(retailer, target_week, year, lambda url: fetch_http(url, timeout=5),
+    result = collect_live(retailer, target_week, year, fetch_promo_source,
                         SECONDARY_PROMO_SOURCES.get(retailer, [])[:2], simulate_primary_down)
     review_path = BASE_DIR / "reviewed_catalog_offers.json"
     if review_path.exists() and not simulate_primary_down:
@@ -233,7 +251,9 @@ def execute_autonomous_collector(target_week: str, target_year: int, simulate_pr
         1: "IAN", 2: "FEB", 3: "MAR", 4: "APR", 5: "MAI", 6: "IUN",
         7: "IUL", 8: "AUG", 9: "SEP", 10: "OCT", 11: "NOI", 12: "DEC"
     }
-    if mon.month == sun.month:
+    if mon.year != sun.year:
+        period_str = f"{mon.day:02d} {months_ro[mon.month]} {mon.year} – {sun.day:02d} {months_ro[sun.month]} {sun.year}"
+    elif mon.month == sun.month:
         period_str = f"{mon.day:02d}–{sun.day:02d} {months_ro[mon.month]} {target_year}"
     else:
         period_str = f"{mon.day:02d} {months_ro[mon.month]} – {sun.day:02d} {months_ro[sun.month]} {target_year}"
