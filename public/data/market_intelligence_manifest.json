@@ -1,36 +1,36 @@
 {
   "schema_version": "2.0-market-intelligence-manifest",
   "platform_policy": "ALWAYS_SHOW_LATEST_VERIFIED_MARKET_INTELLIGENCE",
-  "generated_at_utc": "2026-12-28T11:43:22.692998+02:00",
+  "generated_at_utc": "2026-12-28T12:56:33.717784+02:00",
   "execution_timezone": "Europe/Bucharest",
   "modules": {
     "promo_weekly": {
       "module_id": "promo_weekly",
       "title": "Promo Weekly",
       "schedule": "Luni, 08:45 Europe/Bucharest",
-      "last_verified_update": "28.12.2026 11:43:22",
-      "last_check_bucharest": "28.12.2026 11:43:22",
-      "last_data_update_bucharest": "28.12.2026 11:43:22",
+      "last_verified_update": "28.12.2026 12:56:33",
+      "last_check_bucharest": "28.12.2026 12:56:33",
+      "last_data_update_bucharest": "28.12.2026 12:56:33",
       "refresh_status": "NOUTATI_CONFIRMATE",
       "refresh_status_label": "Noutăți Confirmate",
       "updated_date": "28.12.2026",
-      "updated_time": "11:43:22",
+      "updated_time": "12:56:33",
       "week": "WK53",
       "year": 2026,
-      "period": "28 DEC – 03 IAN 2026",
+      "period": "28 DEC 2026 – 03 IAN 2027",
       "status": "RELEASE_PASS",
       "data_file": "/data/bi_dashboard_export.json",
       "active_release_file": "/data/active_release.json",
-      "dataset_sha256": "2600cd838e495b9ac62d82c8468c17297971896e0795507cd7f35ef5ffe4a49b",
-      "verified_cells_count": 3,
-      "verified_retailers_count": 1,
+      "dataset_sha256": "20054080e07dfc570f38260fe6cfd8d6278b87eaef2d7b9d84cba627ffe121a9",
+      "verified_cells_count": 8,
+      "verified_retailers_count": 3,
       "classification_counts": {
-        "confirmat_primar": 3,
-        "confirmat_secundar": 0,
+        "confirmat_primar": 4,
+        "confirmat_secundar": 4,
         "neconfirmat": 0,
-        "indisponibil": 22
+        "indisponibil": 17
       },
-      "is_fallback_engaged": false
+      "is_fallback_engaged": true
     },
     "eu_pork_market": {
       "module_id": "eu_pork_market",
@@ -65,7 +65,7 @@
       "period": "21.12.2026 – 28.12.2026 (Ultimele 7 zile)",
       "status": "ACTIVE_MONITORED",
       "data_file": "/data/retail_media_export.json",
-      "dataset_sha256": "339a85d3d4561c4a6cd15962edbf1abbff52ab36b0e8356646b70ad1d54f77b8",
+      "dataset_sha256": "45919621a5279a5a57392c7b560bce895c6e2d0ba59fff07a747cf58f2980932",
       "verified_publications_count": 14,
       "verified_articles_count": 39
     },
