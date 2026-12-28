@@ -2,9 +2,9 @@
   "schema_version": "2.5",
   "week": "WK53",
   "year": 2026,
-  "iso_week_dates": "2026-12-21/2026-12-27",
-  "calendar_period": "21–27 DEC 2026",
-  "research_window": "21–27 DEC 2026 (WK53 ±3 zile)",
+  "iso_week_dates": "2026-12-28/2027-01-03",
+  "calendar_period": "28 DEC – 03 IAN 2026",
+  "research_window": "28 DEC – 03 IAN 2026 (WK53 ±3 zile)",
   "coverage_checked": "25/25",
   "retailers": [
     "Kaufland",
@@ -21,10 +21,10 @@
     "Piept pui dezosat"
   ],
   "classification_counts": {
-    "confirmat_primar": 12,
+    "confirmat_primar": 3,
     "confirmat_secundar": 0,
     "neconfirmat": 0,
-    "indisponibil": 13
+    "indisponibil": 22
   },
   "is_fallback_engaged": false,
   "fallback_events": [],
@@ -41,20 +41,36 @@
     {
       "retailer": "Kaufland",
       "kvi": "Spată porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Kaufland România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 14.9,
-      "validity": "28.10–03.11.2026",
-      "exact_product": "K-Purland Spată de porc fără os vacuum",
-      "discount": "-25%",
-      "mechanic": "promoție catalog",
-      "region": "Național",
-      "catalog_page": "N/A",
-      "catalog_id": "KAUFLAND_OFFICIAL_CATALOG"
+      "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "status": 200,
+            "payload_sha256": "d572ef2563062882024ff1df4c68c8f1afd09cc8def5d74eb2e1afc4eb9e291d",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
+            "status": 200,
+            "payload_sha256": "3ab7d050e3266d09852fa2f8e77f691eec5064719df055f7f472be73fb6e8a05",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Kaufland",
@@ -63,27 +79,66 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Kaufland România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog (doar cârnați din pulpă)"
+      "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "status": 200,
+            "payload_sha256": "d572ef2563062882024ff1df4c68c8f1afd09cc8def5d74eb2e1afc4eb9e291d",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
+            "status": 200,
+            "payload_sha256": "3ab7d050e3266d09852fa2f8e77f691eec5064719df055f7f472be73fb6e8a05",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Kaufland",
       "kvi": "Cotlet porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Kaufland România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 16.99,
-      "validity": "28.10–03.11.2026",
-      "exact_product": "Cotlet de porc fără os bucată ideală pentru gătit",
-      "discount": "-39%",
-      "mechanic": "reducere catalog",
-      "region": "Național",
-      "catalog_page": "N/A",
-      "catalog_id": "KAUFLAND_OFFICIAL_CATALOG"
+      "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "status": 200,
+            "payload_sha256": "d572ef2563062882024ff1df4c68c8f1afd09cc8def5d74eb2e1afc4eb9e291d",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
+            "status": 200,
+            "payload_sha256": "3ab7d050e3266d09852fa2f8e77f691eec5064719df055f7f472be73fb6e8a05",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Kaufland",
@@ -92,193 +147,571 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Kaufland România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
+      "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "status": 200,
+            "payload_sha256": "d572ef2563062882024ff1df4c68c8f1afd09cc8def5d74eb2e1afc4eb9e291d",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
+            "status": 200,
+            "payload_sha256": "3ab7d050e3266d09852fa2f8e77f691eec5064719df055f7f472be73fb6e8a05",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Kaufland",
       "kvi": "Piept pui dezosat",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Kaufland România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 32.79,
-      "validity": "28.10–03.11.2026",
-      "exact_product": "Gustavi piept de pui dezosat, fără piele hrănit cu porumb",
-      "discount": "0%",
-      "mechanic": "preț card / catalog",
-      "region": "Național",
-      "catalog_page": "N/A",
-      "catalog_id": "KAUFLAND_OFFICIAL_CATALOG"
+      "source": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
+            "status": 200,
+            "payload_sha256": "d572ef2563062882024ff1df4c68c8f1afd09cc8def5d74eb2e1afc4eb9e291d",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
+            "status": 200,
+            "payload_sha256": "3ab7d050e3266d09852fa2f8e77f691eec5064719df055f7f472be73fb6e8a05",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214068+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Lidl",
-      "kvi": "Spată porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "Lidl România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 18.9,
-      "validity": "02.11–08.11.2026",
-      "exact_product": "Spată de porc fără os",
-      "discount": "-20%",
-      "mechanic": "promoție catalog (1.89 lei/100g)"
-    },
-    {
-      "retailer": "Lidl",
-      "kvi": "Pulpă porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "Lidl România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 19.9,
-      "validity": "02.11–08.11.2026",
-      "exact_product": "Pulpă de porc fără os",
-      "discount": "-20%",
-      "mechanic": "promoție catalog (1.99 lei/100g)"
-    },
-    {
-      "retailer": "Lidl",
-      "kvi": "Cotlet porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "Lidl România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 19.9,
-      "validity": "02.11–08.11.2026",
-      "exact_product": "Cotlet de porc fără os (16.90 lei cu Lidl Plus)",
-      "discount": "-15%",
-      "mechanic": "activarea cuponului Lidl Plus",
-      "price_standard_lei_kg": 19.9,
-      "price_cupon_lei_kg": 16.9
-    },
-    {
-      "retailer": "Lidl",
-      "kvi": "Ceafă porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "Lidl România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 23.9,
-      "validity": "02.11–08.11.2026",
-      "exact_product": "Ceafă de porc fără os",
-      "discount": "-20%",
-      "mechanic": "promoție catalog (2.39 lei/100g)"
-    },
-    {
-      "retailer": "Lidl",
-      "kvi": "Piept pui dezosat",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "Lidl România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 29.9,
-      "validity": "02.11–08.11.2026",
-      "exact_product": "Piept de pui dezosat fără piele (26.90 lei cu Lidl Plus)",
-      "discount": "-10%",
-      "mechanic": "activarea cuponului Lidl Plus"
-    },
-    {
-      "retailer": "PENNY",
       "kvi": "Spată porc fără os",
       "status": "N/V",
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "PENNY România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
+      "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "status": 200,
+            "payload_sha256": "59c79e4d3168a8df8e96dc7f06da25cd5d5587aaca05f7b93e59bb204a01cfcd",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.lidl.ro/c/cataloage-online/s10019911",
+            "status": 200,
+            "payload_sha256": "236025b8e5043264be632a2b0cc259d33bf856d755720091a812a93bec06c60a",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/lidl/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "bd322b30e8afa133b604e05cef50965d4421730ec6d82af6f86a2fe70defa737",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-27-12-pana-in-03-01",
+            "status": 0,
+            "error": "ERROR_TimeoutError"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
-      "retailer": "PENNY",
-      "kvi": "Pulpă porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "PENNY România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 15.99,
-      "validity": "28.10–03.11.2026",
-      "exact_product": "Hanul Boieresc Pulpă de porc fără os",
-      "discount": "-30%",
-      "mechanic": "preț cu PENNY card"
-    },
-    {
-      "retailer": "PENNY",
-      "kvi": "Cotlet porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "PENNY România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 17.99,
-      "validity": "28.10–03.11.2026",
-      "exact_product": "Hanul Boieresc Cotlet de porc fără os feliat",
-      "discount": "-22%",
-      "mechanic": "preț cu PENNY card"
-    },
-    {
-      "retailer": "PENNY",
-      "kvi": "Ceafă porc fără os",
-      "status": "N/V",
-      "confirmation_level": "INDISPONIBIL",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "PENNY România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
-    },
-    {
-      "retailer": "PENNY",
-      "kvi": "Piept pui dezosat",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "PENNY România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 26.9,
-      "validity": "28.10–10.11.2026",
-      "exact_product": "Hanul Boieresc Piept de pui dezosat XXL",
-      "discount": "promoție",
-      "mechanic": "ofertă catalog"
-    },
-    {
-      "retailer": "Carrefour",
-      "kvi": "Spată porc fără os",
-      "status": "N/V",
-      "confirmation_level": "INDISPONIBIL",
-      "source_hierarchy": "NIVEL_1_PRIMAR",
-      "fallback_used": false,
-      "source": "Carrefour România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
-    },
-    {
-      "retailer": "Carrefour",
+      "retailer": "Lidl",
       "kvi": "Pulpă porc fără os",
       "status": "N/V",
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Carrefour România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
+      "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "status": 200,
+            "payload_sha256": "59c79e4d3168a8df8e96dc7f06da25cd5d5587aaca05f7b93e59bb204a01cfcd",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.lidl.ro/c/cataloage-online/s10019911",
+            "status": 200,
+            "payload_sha256": "236025b8e5043264be632a2b0cc259d33bf856d755720091a812a93bec06c60a",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/lidl/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "bd322b30e8afa133b604e05cef50965d4421730ec6d82af6f86a2fe70defa737",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-27-12-pana-in-03-01",
+            "status": 0,
+            "error": "ERROR_TimeoutError"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
+    },
+    {
+      "retailer": "Lidl",
+      "kvi": "Cotlet porc fără os",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "status": 200,
+            "payload_sha256": "59c79e4d3168a8df8e96dc7f06da25cd5d5587aaca05f7b93e59bb204a01cfcd",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.lidl.ro/c/cataloage-online/s10019911",
+            "status": 200,
+            "payload_sha256": "236025b8e5043264be632a2b0cc259d33bf856d755720091a812a93bec06c60a",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/lidl/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "bd322b30e8afa133b604e05cef50965d4421730ec6d82af6f86a2fe70defa737",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-27-12-pana-in-03-01",
+            "status": 0,
+            "error": "ERROR_TimeoutError"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
+    },
+    {
+      "retailer": "Lidl",
+      "kvi": "Ceafă porc fără os",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "status": 200,
+            "payload_sha256": "59c79e4d3168a8df8e96dc7f06da25cd5d5587aaca05f7b93e59bb204a01cfcd",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.lidl.ro/c/cataloage-online/s10019911",
+            "status": 200,
+            "payload_sha256": "236025b8e5043264be632a2b0cc259d33bf856d755720091a812a93bec06c60a",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/lidl/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "bd322b30e8afa133b604e05cef50965d4421730ec6d82af6f86a2fe70defa737",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-27-12-pana-in-03-01",
+            "status": 0,
+            "error": "ERROR_TimeoutError"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
+    },
+    {
+      "retailer": "Lidl",
+      "kvi": "Piept pui dezosat",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
+            "status": 200,
+            "payload_sha256": "59c79e4d3168a8df8e96dc7f06da25cd5d5587aaca05f7b93e59bb204a01cfcd",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.lidl.ro/c/cataloage-online/s10019911",
+            "status": 200,
+            "payload_sha256": "236025b8e5043264be632a2b0cc259d33bf856d755720091a812a93bec06c60a",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/lidl/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "bd322b30e8afa133b604e05cef50965d4421730ec6d82af6f86a2fe70defa737",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214014+00:00"
+          },
+          {
+            "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-27-12-pana-in-03-01",
+            "status": 0,
+            "error": "ERROR_TimeoutError"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
+    },
+    {
+      "retailer": "PENNY",
+      "kvi": "Spată porc fără os",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.penny.ro/produse/carne-proaspata",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.penny.ro/produse/carne-proaspata",
+            "status": 200,
+            "payload_sha256": "5aeac987d121fb26247952f28f12bb0341c8e5fb398a5ca82034de3d4ac2f43c",
+            "checked_at": "2026-12-28T09:43:13.214127+00:00"
+          },
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+            "status": 200,
+            "payload_sha256": "04276059f505fdcd95a8e2110f93bbcfce1ba4bc08c014b34bf9f4432fb06cde",
+            "checked_at": "2026-12-28T09:43:13.214127+00:00"
+          },
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
+            "status": 200,
+            "payload_sha256": "d9b615b79ec6caa35711b3b4d0778448b9aaf26c5567ac181665da1829ed9508",
+            "checked_at": "2026-12-28T09:43:13.214127+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/penny/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "5fb4b51acda59e74dfe9f89e038948fe0842e66905928c371b49e24b486bb2bb",
+            "checked_at": "2026-12-28T09:43:13.214127+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214127+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
+    },
+    {
+      "retailer": "PENNY",
+      "kvi": "Pulpă porc fără os",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.penny.ro/produse/carne-proaspata",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.penny.ro/produse/carne-proaspata",
+            "status": 200,
+            "payload_sha256": "5aeac987d121fb26247952f28f12bb0341c8e5fb398a5ca82034de3d4ac2f43c",
+            "checked_at": "2026-12-28T09:43:13.214127+00:00"
+          },
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
+            "status": 200,
+            "payload_sha256": "04276059f505fdcd95a8e2110f93bbcfce1ba4bc08c014b34bf9f4432fb06cde",
+            "checked_at": "2026-12-28T09:43:13.214127+00:00"
+          },
+          {
+            "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
+            "status": 200,
+            "payload_sha256": "d9b615b79ec6caa35711b3b4d0778448b9aaf26c5567ac181665da1829ed9508",
+            "checked_at": "2026-12-28T09:43:13.214127+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/penny/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "5fb4b51acda59e74dfe9f89e038948fe0842e66905928c371b49e24b486bb2bb",
+            "checked_at": "2026-12-28T09:43:13.214127+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214127+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
+    },
+    {
+      "retailer": "PENNY",
+      "kvi": "Cotlet porc fără os",
+      "status": "VERIFIED",
+      "confirmation_level": "CONFIRMAT PRIMAR",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.penny.ro/products/hanul-boieresc-cotlet-porc-fara-os-feliat-rr922550",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "offer": {
+          "name": "HANUL BOIERESC COTLET PORC FARA OS FELIAT",
+          "unit": "kg",
+          "start": "2026-12-30",
+          "end": "2027-01-05",
+          "currency": "RON",
+          "offer_id": "hanul-boieresc-cotlet-porc-fara-os-feliat-rr922550",
+          "path": "/products/hanul-boieresc-cotlet-porc-fara-os-feliat-rr922550",
+          "price": 27.68,
+          "card": true,
+          "mechanic": "reducere cu PENNY card",
+          "standard_price": [
+            "35.52"
+          ],
+          "conditions": "cu PENNY card"
+        },
+        "source_url": "https://www.penny.ro/produse/carne-proaspata",
+        "payload_sha256": "5aeac987d121fb26247952f28f12bb0341c8e5fb398a5ca82034de3d4ac2f43c",
+        "checked_at": "2026-12-28T09:43:13.214127+00:00"
+      },
+      "conditions": "cu PENNY card",
+      "price_lei_kg": 27.68,
+      "validity": "30.12.2026–05.01.2027",
+      "exact_product": "HANUL BOIERESC COTLET PORC FARA OS FELIAT",
+      "discount": "—",
+      "mechanic": "reducere cu PENNY card",
+      "price_card_lei_kg": 27.68,
+      "price_standard_lei_kg": 35.52,
+      "mechanic_type": "PENNY_CARD"
+    },
+    {
+      "retailer": "PENNY",
+      "kvi": "Ceafă porc fără os",
+      "status": "VERIFIED",
+      "confirmation_level": "CONFIRMAT PRIMAR",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.penny.ro/products/hanul-boieresc-ceafa-porc-fara-os-feliata-rr922548",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "offer": {
+          "name": "HANUL BOIERESC CEAFA PORC FARA OS FELIATA",
+          "unit": "kg",
+          "start": "2026-12-30",
+          "end": "2027-01-05",
+          "currency": "RON",
+          "offer_id": "hanul-boieresc-ceafa-porc-fara-os-feliata-rr922548",
+          "path": "/products/hanul-boieresc-ceafa-porc-fara-os-feliata-rr922548",
+          "price": 27.68,
+          "card": true,
+          "mechanic": "reducere cu PENNY card",
+          "standard_price": [
+            "33.99"
+          ],
+          "conditions": "cu PENNY card"
+        },
+        "source_url": "https://www.penny.ro/produse/carne-proaspata",
+        "payload_sha256": "5aeac987d121fb26247952f28f12bb0341c8e5fb398a5ca82034de3d4ac2f43c",
+        "checked_at": "2026-12-28T09:43:13.214127+00:00"
+      },
+      "conditions": "cu PENNY card",
+      "price_lei_kg": 27.68,
+      "validity": "30.12.2026–05.01.2027",
+      "exact_product": "HANUL BOIERESC CEAFA PORC FARA OS FELIATA",
+      "discount": "—",
+      "mechanic": "reducere cu PENNY card",
+      "price_card_lei_kg": 27.68,
+      "price_standard_lei_kg": 33.99,
+      "mechanic_type": "PENNY_CARD"
+    },
+    {
+      "retailer": "PENNY",
+      "kvi": "Piept pui dezosat",
+      "status": "VERIFIED",
+      "confirmation_level": "CONFIRMAT PRIMAR",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://www.penny.ro/products/fragedo-piept-de-pui-dezosat-fara-piele-tava-kg-rr957331",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "offer": {
+          "name": "FRAGEDO PIEPT DE PUI DEZOSAT FARA PIELE TAVA KG",
+          "unit": "kg",
+          "start": "2026-12-23",
+          "end": "2026-12-29",
+          "currency": "RON",
+          "offer_id": "fragedo-piept-de-pui-dezosat-fara-piele-tava-kg-rr957331",
+          "path": "/products/fragedo-piept-de-pui-dezosat-fara-piele-tava-kg-rr957331",
+          "price": 28.69,
+          "card": true,
+          "mechanic": "reducere cu PENNY card",
+          "standard_price": [
+            "33.09"
+          ],
+          "conditions": "cu PENNY card"
+        },
+        "source_url": "https://www.penny.ro/produse/carne-proaspata",
+        "payload_sha256": "5aeac987d121fb26247952f28f12bb0341c8e5fb398a5ca82034de3d4ac2f43c",
+        "checked_at": "2026-12-28T09:43:13.214127+00:00"
+      },
+      "conditions": "cu PENNY card",
+      "price_lei_kg": 28.69,
+      "validity": "23.12.2026–29.12.2026",
+      "exact_product": "FRAGEDO PIEPT DE PUI DEZOSAT FARA PIELE TAVA KG",
+      "discount": "—",
+      "mechanic": "reducere cu PENNY card",
+      "price_card_lei_kg": 28.69,
+      "price_standard_lei_kg": 33.09,
+      "mechanic_type": "PENNY_CARD"
+    },
+    {
+      "retailer": "Carrefour",
+      "kvi": "Spată porc fără os",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://carrefour.ro/campanii/oferte-saptamanale",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://carrefour.ro/campanii/oferte-saptamanale",
+            "status": 200,
+            "payload_sha256": "c4c904ff744f79e690e0fd06d77e23b5c9e9e22b79e0ad70dd54f0023ec840d4",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "99e24b2111713fcb80f639f3053d390c5d9c01319f8baae907b5f0b33e25ca51",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
+    },
+    {
+      "retailer": "Carrefour",
+      "kvi": "Pulpă porc fără os",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
+      "source_hierarchy": "NIVEL_1_PRIMAR",
+      "fallback_used": false,
+      "source": "https://carrefour.ro/campanii/oferte-saptamanale",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://carrefour.ro/campanii/oferte-saptamanale",
+            "status": 200,
+            "payload_sha256": "c4c904ff744f79e690e0fd06d77e23b5c9e9e22b79e0ad70dd54f0023ec840d4",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "99e24b2111713fcb80f639f3053d390c5d9c01319f8baae907b5f0b33e25ca51",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Carrefour",
@@ -287,9 +720,32 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Carrefour România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
+      "source": "https://carrefour.ro/campanii/oferte-saptamanale",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://carrefour.ro/campanii/oferte-saptamanale",
+            "status": 200,
+            "payload_sha256": "c4c904ff744f79e690e0fd06d77e23b5c9e9e22b79e0ad70dd54f0023ec840d4",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "99e24b2111713fcb80f639f3053d390c5d9c01319f8baae907b5f0b33e25ca51",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Carrefour",
@@ -298,9 +754,32 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Carrefour România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
+      "source": "https://carrefour.ro/campanii/oferte-saptamanale",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://carrefour.ro/campanii/oferte-saptamanale",
+            "status": 200,
+            "payload_sha256": "c4c904ff744f79e690e0fd06d77e23b5c9e9e22b79e0ad70dd54f0023ec840d4",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "99e24b2111713fcb80f639f3053d390c5d9c01319f8baae907b5f0b33e25ca51",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Carrefour",
@@ -309,9 +788,32 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Carrefour România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
+      "source": "https://carrefour.ro/campanii/oferte-saptamanale",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://carrefour.ro/campanii/oferte-saptamanale",
+            "status": 200,
+            "payload_sha256": "c4c904ff744f79e690e0fd06d77e23b5c9e9e22b79e0ad70dd54f0023ec840d4",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "99e24b2111713fcb80f639f3053d390c5d9c01319f8baae907b5f0b33e25ca51",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214185+00:00"
+          }
+        ],
+        "rejected": []
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Auchan",
@@ -320,9 +822,104 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Auchan România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
+      "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "status": 200,
+            "payload_sha256": "b9f598bb4ba3944dd73bcaaf191e4907d55372cda225f0c9ad0a3116f3dca24d",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "status": 200,
+            "payload_sha256": "ad13a1bf0d7ba5e2fdd0e24e5586e2523b3f9e133e13241f5031c363618d82e3",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/auchan/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "0918b45d7e6aa3e6e1cc0672ba823b61eb0dc439bfbd6360901f93655bdfc197",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os, vrac, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Cotlet de porc fara os Comtim, feliat, +/- 1.2 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Comtim, feliata, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Auchan, caserola, +/- 700 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Pulpa de porc fara os Auchan, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Spata de porc fara os Auchan, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Peris, feliata, 500 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Auchan, fara piele, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat fara piele Deliciosul de Vaslui, caserola, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Fragedo, caserola, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia Puiul Vegetarian, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat feliat fara piele Fragedo, caserola, +/- 900 g",
+            "reason": "Missing or invalid source validity date"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Auchan",
@@ -331,9 +928,104 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Auchan România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
+      "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "status": 200,
+            "payload_sha256": "b9f598bb4ba3944dd73bcaaf191e4907d55372cda225f0c9ad0a3116f3dca24d",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "status": 200,
+            "payload_sha256": "ad13a1bf0d7ba5e2fdd0e24e5586e2523b3f9e133e13241f5031c363618d82e3",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/auchan/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "0918b45d7e6aa3e6e1cc0672ba823b61eb0dc439bfbd6360901f93655bdfc197",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os, vrac, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Cotlet de porc fara os Comtim, feliat, +/- 1.2 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Comtim, feliata, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Auchan, caserola, +/- 700 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Pulpa de porc fara os Auchan, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Spata de porc fara os Auchan, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Peris, feliata, 500 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Auchan, fara piele, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat fara piele Deliciosul de Vaslui, caserola, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Fragedo, caserola, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia Puiul Vegetarian, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat feliat fara piele Fragedo, caserola, +/- 900 g",
+            "reason": "Missing or invalid source validity date"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Auchan",
@@ -342,26 +1034,210 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Auchan România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
+      "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "status": 200,
+            "payload_sha256": "b9f598bb4ba3944dd73bcaaf191e4907d55372cda225f0c9ad0a3116f3dca24d",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "status": 200,
+            "payload_sha256": "ad13a1bf0d7ba5e2fdd0e24e5586e2523b3f9e133e13241f5031c363618d82e3",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/auchan/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "0918b45d7e6aa3e6e1cc0672ba823b61eb0dc439bfbd6360901f93655bdfc197",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os, vrac, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Cotlet de porc fara os Comtim, feliat, +/- 1.2 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Comtim, feliata, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Auchan, caserola, +/- 700 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Pulpa de porc fara os Auchan, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Spata de porc fara os Auchan, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Peris, feliata, 500 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Auchan, fara piele, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat fara piele Deliciosul de Vaslui, caserola, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Fragedo, caserola, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia Puiul Vegetarian, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat feliat fara piele Fragedo, caserola, +/- 900 g",
+            "reason": "Missing or invalid source validity date"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Auchan",
       "kvi": "Ceafă porc fără os",
-      "status": "VERIFIED",
-      "confirmation_level": "CONFIRMAT PRIMAR",
+      "status": "N/V",
+      "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Auchan România – magazin oficial & catalog WK53",
-      "source_date": "2026-11-22",
-      "price_lei_kg": 19.99,
-      "validity": "23.12–29.12.2026",
-      "exact_product": "Ceafă de porc fără os, vrac, +/- 1 kg",
-      "discount": "-33%",
-      "mechanic": "reducere catalog / magazin online (19.99 lei/kg redus de la 29.99 lei/kg)",
-      "price_standard_lei_kg": 29.99,
-      "mechanic_type": "standard"
+      "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "status": 200,
+            "payload_sha256": "b9f598bb4ba3944dd73bcaaf191e4907d55372cda225f0c9ad0a3116f3dca24d",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "status": 200,
+            "payload_sha256": "ad13a1bf0d7ba5e2fdd0e24e5586e2523b3f9e133e13241f5031c363618d82e3",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/auchan/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "0918b45d7e6aa3e6e1cc0672ba823b61eb0dc439bfbd6360901f93655bdfc197",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os, vrac, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Cotlet de porc fara os Comtim, feliat, +/- 1.2 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Comtim, feliata, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Auchan, caserola, +/- 700 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Pulpa de porc fara os Auchan, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Spata de porc fara os Auchan, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Peris, feliata, 500 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Auchan, fara piele, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat fara piele Deliciosul de Vaslui, caserola, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Fragedo, caserola, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia Puiul Vegetarian, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat feliat fara piele Fragedo, caserola, +/- 900 g",
+            "reason": "Missing or invalid source validity date"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     },
     {
       "retailer": "Auchan",
@@ -370,9 +1246,104 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "Auchan România – catalog oficial WK53",
-      "source_date": "2026-11-22",
-      "note": "nicio ofertă confirmată în catalog"
+      "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+      "source_date": "2026-12-28",
+      "evidence": {
+        "source_captures": [
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "status": 200,
+            "payload_sha256": "b9f598bb4ba3944dd73bcaaf191e4907d55372cda225f0c9ad0a3116f3dca24d",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "status": 200,
+            "payload_sha256": "ad13a1bf0d7ba5e2fdd0e24e5586e2523b3f9e133e13241f5031c363618d82e3",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.kimbino.ro/auchan/catalog-nou/",
+            "status": 200,
+            "payload_sha256": "0918b45d7e6aa3e6e1cc0672ba823b61eb0dc439bfbd6360901f93655bdfc197",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          },
+          {
+            "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
+            "status": 200,
+            "payload_sha256": "0eccf5da7323e6fe813d8b1036d0c38a09404e21779617e16279baa6f32163f7",
+            "checked_at": "2026-12-28T09:43:13.214215+00:00"
+          }
+        ],
+        "rejected": [
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os, vrac, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Cotlet de porc fara os Comtim, feliat, +/- 1.2 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Comtim, feliata, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Auchan, caserola, +/- 700 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Pulpa de porc fara os Auchan, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Spata de porc fara os Auchan, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
+            "product": "Ceafa de porc fara os Peris, feliata, 500 g",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Auchan, fara piele, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat fara piele Deliciosul de Vaslui, caserola, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat Fragedo, caserola, +/- 1.1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat La Provincia Puiul Vegetarian, +/- 1 kg",
+            "reason": "Missing or invalid source validity date"
+          },
+          {
+            "source": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
+            "product": "Piept de pui dezosat feliat fara piele Fragedo, caserola, +/- 900 g",
+            "reason": "Missing or invalid source validity date"
+          }
+        ]
+      },
+      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta."
     }
   ]
 }

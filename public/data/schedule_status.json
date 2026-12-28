@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0-scheduler-diagnosis",
-  "evaluated_at_bucharest": "27.12.2026 23:25:48 EET",
-  "evaluated_at_utc": "2026-12-27T21:25:48.626154+00:00",
+  "evaluated_at_bucharest": "28.12.2026 11:43:13 EET",
+  "evaluated_at_utc": "2026-12-28T09:43:13.175261+00:00",
   "timezone": "Europe/Bucharest",
   "schedule_rule": "Every Monday at 08:45 Europe/Bucharest",
   "target_release": {
-    "week": "WK52",
+    "week": "WK53",
     "year": 2026,
-    "period": "21–27 DEC 2026"
+    "period": "28 DEC – 03 IAN 2026"
   },
   "active_release": {
     "week": "WK52",
@@ -17,21 +17,31 @@
     "published_at_utc": "2026-12-25T09:01:38.031070+00:00",
     "dataset_sha256": "1fcc6b9a049af880c8c86eb23ed623d1deac7dfcbfcf665ad6ddc6cbec31be01"
   },
-  "is_overdue": false,
+  "is_overdue": true,
   "status": "UP_TO_DATE",
-  "detail": "Raportul curent (WK52) este conform cu calendarul de publicare.",
+  "recovery_check": {
+    "dataset_path": "/home/runner/work/Fresh-Meat-Retail-BI/Fresh-Meat-Retail-BI/fresh_meat_bi/PROMO_WEEKLY_CANONICAL_LOCK_WK53.json",
+    "dataset_exists": true,
+    "research_receipt_exists": true,
+    "reconciliation_receipt_exists": true,
+    "missing_prerequisites": [],
+    "can_auto_publish": true,
+    "policy": "FAIL_CLOSED"
+  },
+  "detail": "Toate premisele pentru WK53 sunt prezente. Recuperarea poate fi executată.",
   "collector_audit": {
     "coverage": "25/25",
-    "verified_count": 2,
-    "nv_count": 23,
+    "verified_count": 3,
+    "nv_count": 22,
     "nc_count": 0,
     "release_eligible": true,
-    "dataset_sha256": "9bbd85ae842f93a7a097707ede6935d0ec2043208b71e7daf14451d12d94f821"
+    "dataset_sha256": "2600cd838e495b9ac62d82c8468c17297971896e0795507cd7f35ef5ffe4a49b"
   },
-  "result_code": "ALREADY_CURRENT",
-  "recovery_action": "CHECKED_NO_COMMERCIAL_CHANGE",
+  "result_code": "RELEASE_PUBLISHED",
+  "recovery_action": "PUBLISHED_SUCCESSFULLY",
   "action_result": {
     "status": "RELEASE_PASS",
-    "retained_active_release_id": "2026/WK52_1fcc6b9a"
+    "published_week": "WK53",
+    "stdout": "ces:\n  Release ID: 2026/WK53_2600cd83\n  Săptămână Promo: WK53\n  Preturi si semnale calculate exclusiv din release-ul activ\n  Fișier actualizat atomic: /home/runner/work/Fresh-Meat-Retail-BI/Fresh-Meat-Retail-BI/public/data/retail_media_export.json\n        Strategic Category Intelligence sincronizat automat cu noul release.\n\n=======================================================\n [SUCCES] WEEKLY PIPELINE FINALIZAT: RELEASE_PASS (PUBLICAT)\n=======================================================\n\n"
   }
 }
