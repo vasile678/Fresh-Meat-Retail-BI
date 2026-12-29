@@ -1,15 +1,15 @@
 {
   "status": "PASS",
-  "dataset_sha256": "0ccefaab37bfe99fb180c054b083b4526af774ac4e7ad4b69f5dcf852359cdfe",
+  "dataset_sha256": "0c6ef9245c99c03de7f25cdc216a8bed45244100ee056857aa8897d5cb303155",
   "week": "WK53",
   "year": 2026,
-  "reconciled_at": "2026-12-28T20:48:04.328276+00:00",
+  "reconciled_at": "2026-12-29T11:42:47.623736+00:00",
   "conflict_count": 0,
   "classification_counts": {
-    "confirmat_primar": 1,
+    "confirmat_primar": 4,
     "confirmat_secundar": 4,
     "neconfirmat": 0,
-    "indisponibil": 20
+    "indisponibil": 17
   },
   "resolution": "ALL_CELLS_RECONCILED"
 }
