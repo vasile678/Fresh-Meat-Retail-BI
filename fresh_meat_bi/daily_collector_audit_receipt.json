@@ -1,13 +1,13 @@
 {
-  "execution_date": "28.12.2026",
-  "start_time_bucharest": "2026-12-28 09:59:06",
-  "end_time_bucharest": "2026-12-28 09:59:15",
-  "start_time_iso": "2026-12-28T09:59:06.619391+02:00",
-  "end_time_iso": "2026-12-28T09:59:15.162646+02:00",
-  "duration_seconds": 8.54,
+  "execution_date": "29.12.2026",
+  "start_time_bucharest": "2026-12-29 11:58:43",
+  "end_time_bucharest": "2026-12-29 11:58:52",
+  "start_time_iso": "2026-12-29T11:58:43.318985+02:00",
+  "end_time_iso": "2026-12-29T11:58:52.238774+02:00",
+  "duration_seconds": 8.92,
   "total_publications": 14,
-  "total_new_articles_accepted": 3,
-  "total_verified_articles": 39,
+  "total_new_articles_accepted": 5,
+  "total_verified_articles": 30,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -39,53 +39,39 @@
       "pub_id": "trendshrb",
       "name": "Trends HRB",
       "website": "https://www.trendshrb.ro/",
-      "status": "LIVE_FETCH_OK",
-      "candidates_scanned": 6,
+      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
+      "candidates_scanned": 0,
       "new_articles_count": 0,
       "new_accepted": [],
-      "rejected_count": 1,
-      "rejected_details": [
-        {
-          "url": "https://www.trendshrb.ro/stiri/simona-constantinescu-fihr-o-piata-sustinuta-in-principal-de-cererea-interna-are-nevoie-si-de-alte-masuri/",
-          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
-        }
-      ],
-      "final_top3_count": 5,
+      "rejected_count": 0,
+      "rejected_details": [],
+      "final_top3_count": 3,
       "latest_published_at": "23.12.2026"
     },
     {
       "pub_id": "modernbuyer",
       "name": "Modern Buyer",
       "website": "https://modernbuyer.ro/",
-      "status": "LIVE_FETCH_OK",
-      "candidates_scanned": 6,
+      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
+      "candidates_scanned": 0,
       "new_articles_count": 0,
       "new_accepted": [],
-      "rejected_count": 2,
-      "rejected_details": [
-        {
-          "url": "https://modernbuyer.ro/freshful-now-se-extinde-in-afara-capitalei/",
-          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
-        },
-        {
-          "url": "https://modernbuyer.ro/csaba-szilagyi-numit-la-conducerea-departamentului-de-vanzari-al-ursus-breweries/",
-          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
-        }
-      ],
-      "final_top3_count": 4,
+      "rejected_count": 0,
+      "rejected_details": [],
+      "final_top3_count": 1,
       "latest_published_at": "22.12.2026"
     },
     {
       "pub_id": "retailfmcg",
       "name": "Retail-FMCG",
       "website": "https://www.retail-fmcg.ro/",
-      "status": "LIVE_FETCH_OK",
-      "candidates_scanned": 6,
+      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
+      "candidates_scanned": 0,
       "new_articles_count": 0,
       "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 8,
+      "final_top3_count": 4,
       "latest_published_at": "23.12.2026"
     },
     {
@@ -198,28 +184,23 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
+      "new_articles_count": 2,
       "new_accepted": [
         {
-          "title": "Las diez tendencias que marcarán el consumo de carne en 2027 en Estados Unidos La consultora estadounidense Midan Marketing ha publicado su informe anual con las diez tendencias que marcarán el sector cárnico... Más información",
-          "published_at": "28.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73182/kw/Las+diez+tendencias+que+marcar%C3%A1n+el+consumo+de+carne+en+2027+en+Estados+Unidos"
+          "title": "La OCV anuncia los ganadores de los Premios Nacionales de Veterinaria 2026",
+          "published_at": "29.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73236/kw/La+OCV+anuncia+los+ganadores+de+los+Premios+Nacionales+de+Veterinaria+2026"
         },
         {
-          "title": "La exportación de porcino de la UE cae un 13 % en valor hasta octubre",
-          "published_at": "28.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73218/kw/La+exportaci%C3%B3n+de+porcino+de+la+UE+cae+un+13+%25+en+valor+hasta+octubre"
-        },
-        {
-          "title": "Argentina abre el mercado de Etiopía para exportar carne de vacuno y despojos",
-          "published_at": "28.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73212/kw/Argentina+abre+el+mercado+de+Etiop%C3%ADa+para+exportar+carne+de+vacuno+y+despojos"
+          "title": "Asturias levanta desde el 1 de enero las restricciones a eventos ganaderos por la dermatosis nodular",
+          "published_at": "29.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73232/kw/Asturias+levanta+desde+el+1+de+enero+las+restricciones+a+eventos+ganaderos+por+la+dermatosis+nodular"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "28.12.2026"
+      "latest_published_at": "29.12.2026"
     },
     {
       "pub_id": "frs",
@@ -227,12 +208,28 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 0,
-      "new_accepted": [],
+      "new_articles_count": 3,
+      "new_accepted": [
+        {
+          "title": "5 Mercadona, Lidl y Carrefour entran en Promarca: esta fue nuestra inocentada",
+          "published_at": "28.12.2026",
+          "url": "https://www.foodretail.es/retailers/mercadona-lidl-y-carrefour-entran-en-promarca-esta-fue-nuestra-inocentada.html"
+        },
+        {
+          "title": "1 Carrefour refuerza su enseña Express en Valencia, Baleares y Castilla y León",
+          "published_at": "28.12.2026",
+          "url": "https://www.foodretail.es/retailers/carrefour-refuerza-su-ensena-express-en-valencia-baleares-y-castilla-y-leon.html"
+        },
+        {
+          "title": "3 Carrefour da protagonismo al ClubIA en su campaña de Navidad",
+          "published_at": "28.12.2026",
+          "url": "https://www.foodretail.es/retailers/carrefour-vuelve-a-dar-protagonismo-al-clubia-en-su-campana-de-navidad.html"
+        }
+      ],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 10,
-      "latest_published_at": "26.12.2026"
+      "latest_published_at": "28.12.2026"
     }
   ]
 }
