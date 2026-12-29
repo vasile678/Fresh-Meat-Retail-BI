@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-scheduler-diagnosis",
-  "evaluated_at_bucharest": "29.12.2026 13:42:33 EET",
-  "evaluated_at_utc": "2026-12-29T11:42:33.575530+00:00",
+  "evaluated_at_bucharest": "29.12.2026 15:51:43 EET",
+  "evaluated_at_utc": "2026-12-29T13:51:43.000075+00:00",
   "timezone": "Europe/Bucharest",
   "schedule_rule": "Every Monday at 08:45 Europe/Bucharest",
   "target_release": {
@@ -12,10 +12,10 @@
   "active_release": {
     "week": "WK53",
     "year": 2026,
-    "release_id": "2026/WK53_0ccefaab",
+    "release_id": "2026/WK53_0c6ef924",
     "release_status": "RELEASE_PASS",
-    "published_at_utc": "2026-12-28T20:48:05.032847+00:00",
-    "dataset_sha256": "0ccefaab37bfe99fb180c054b083b4526af774ac4e7ad4b69f5dcf852359cdfe"
+    "published_at_utc": "2026-12-29T11:42:48.479626+00:00",
+    "dataset_sha256": "0c6ef9245c99c03de7f25cdc216a8bed45244100ee056857aa8897d5cb303155"
   },
   "is_overdue": false,
   "status": "UP_TO_DATE",
@@ -26,13 +26,12 @@
     "nv_count": 17,
     "nc_count": 0,
     "release_eligible": true,
-    "dataset_sha256": "0c6ef9245c99c03de7f25cdc216a8bed45244100ee056857aa8897d5cb303155"
+    "dataset_sha256": "d517343aee07e4519962fd65a291c801b03da8323f932983f397112ef90208b3"
   },
-  "result_code": "RELEASE_PUBLISHED",
-  "recovery_action": "PUBLISHED_SUCCESSFULLY",
+  "result_code": "ALREADY_CURRENT",
+  "recovery_action": "CHECKED_NO_COMMERCIAL_CHANGE",
   "action_result": {
     "status": "RELEASE_PASS",
-    "published_week": "WK53",
-    "stdout": "ces:\n  Release ID: 2026/WK53_0c6ef924\n  Săptămână Promo: WK53\n  Preturi si semnale calculate exclusiv din release-ul activ\n  Fișier actualizat atomic: /home/runner/work/Fresh-Meat-Retail-BI/Fresh-Meat-Retail-BI/public/data/retail_media_export.json\n        Strategic Category Intelligence sincronizat automat cu noul release.\n\n=======================================================\n [SUCCES] WEEKLY PIPELINE FINALIZAT: RELEASE_PASS (PUBLICAT)\n=======================================================\n\n"
+    "retained_active_release_id": "2026/WK53_0c6ef924"
   }
 }
