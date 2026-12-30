@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "29.12.2026 21:54:30",
+  "last_updated_at": "30.12.2026 10:38:40",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_PROMO_WEEKLY_20261229_215430_c8f0c9",
+      "execution_id": "EXEC_PROMO_WEEKLY_20261230_103840_b02556",
       "module": "promo_weekly",
       "module_title": "Promo Weekly",
-      "started_at_bucharest": "29.12.2026 21:54:23",
-      "completed_at_bucharest": "29.12.2026 21:54:30",
-      "started_at_iso": "2026-12-29T21:54:23.974409+02:00",
-      "completed_at_iso": "2026-12-29T21:54:30.492709+02:00",
-      "duration_seconds": 6.52,
+      "started_at_bucharest": "30.12.2026 10:38:32",
+      "completed_at_bucharest": "30.12.2026 10:38:40",
+      "started_at_iso": "2026-12-30T10:38:32.762815+02:00",
+      "completed_at_iso": "2026-12-30T10:38:40.506050+02:00",
+      "duration_seconds": 7.74,
       "sources_checked": [
         "Lidl Schwarz Digital Leaflets API",
         "Kaufland Embedded Meat Offers",
@@ -29,33 +29,16 @@
         "PENNY România (Oficial)"
       ],
       "secondary_sources": [
-        "Kaufland – Promo Weekly WK53 – confirmare operator (IMG_0343.png)",
         "Kaufland – https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=20",
         "Kaufland – https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=23"
       ],
       "classification_counts": {
-        "confirmat_primar": 4,
-        "confirmat_secundar": 4,
+        "confirmat_primar": 3,
+        "confirmat_secundar": 2,
         "neconfirmat": 0,
-        "indisponibil": 17
+        "indisponibil": 20
       },
       "fallback_events": [
-        {
-          "retailer": "Kaufland",
-          "kvi": "Spată porc fără os",
-          "primary_issue": "OPERATOR_CONFIRMED_REPORT",
-          "secondary_source": "Promo Weekly WK53 – confirmare operator (IMG_0343.png)",
-          "confirmation_level": "CONFIRMAT SECUNDAR",
-          "price_lei_kg": 13.9
-        },
-        {
-          "retailer": "Kaufland",
-          "kvi": "Cotlet porc fără os",
-          "primary_issue": "OPERATOR_CONFIRMED_REPORT",
-          "secondary_source": "Promo Weekly WK53 – confirmare operator (IMG_0343.png)",
-          "confirmation_level": "CONFIRMAT SECUNDAR",
-          "price_lei_kg": 16.99
-        },
         {
           "retailer": "Kaufland",
           "kvi": "Ceafă porc fără os",
@@ -74,17 +57,17 @@
         }
       ],
       "is_fallback_engaged": true,
-      "new_or_modified_items_count": 0,
-      "status": "SURSA_INDISPONIBILA",
-      "status_label": "Sursă Indisponibilă",
-      "last_check_bucharest": "29.12.2026 21:54:30",
-      "last_data_update_bucharest": "29.12.2026 13:42:48",
-      "dataset_sha256": "0c6ef9245c99c03de7f25cdc216a8bed45244100ee056857aa8897d5cb303155",
+      "new_or_modified_items_count": 5,
+      "status": "NOUTATI_CONFIRMATE",
+      "status_label": "Noutăți Confirmate",
+      "last_check_bucharest": "30.12.2026 10:38:40",
+      "last_data_update_bucharest": "30.12.2026 10:38:40",
+      "dataset_sha256": "59f01a026fd19f50cc0fca1bc961c86eeb585fee0301acff3ad2e19b6ad0d985",
       "errors": [],
       "metadata": {
         "target_week": "WK53",
         "target_year": 2026,
-        "verified_count": 8,
+        "verified_count": 5,
         "coverage": "25/25",
         "is_fallback_engaged": true
       }
