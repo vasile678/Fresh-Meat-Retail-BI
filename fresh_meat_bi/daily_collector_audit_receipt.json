@@ -1,13 +1,13 @@
 {
-  "execution_date": "29.12.2026",
-  "start_time_bucharest": "2026-12-29 11:58:43",
-  "end_time_bucharest": "2026-12-29 11:58:52",
-  "start_time_iso": "2026-12-29T11:58:43.318985+02:00",
-  "end_time_iso": "2026-12-29T11:58:52.238774+02:00",
-  "duration_seconds": 8.92,
+  "execution_date": "30.12.2026",
+  "start_time_bucharest": "2026-12-30 13:16:01",
+  "end_time_bucharest": "2026-12-30 13:16:09",
+  "start_time_iso": "2026-12-30T13:16:01.495736+02:00",
+  "end_time_iso": "2026-12-30T13:16:09.514888+02:00",
+  "duration_seconds": 8.02,
   "total_publications": 14,
-  "total_new_articles_accepted": 5,
-  "total_verified_articles": 30,
+  "total_new_articles_accepted": 6,
+  "total_verified_articles": 18,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -45,8 +45,8 @@
       "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 3,
-      "latest_published_at": "23.12.2026"
+      "final_top3_count": 0,
+      "latest_published_at": null
     },
     {
       "pub_id": "modernbuyer",
@@ -58,8 +58,8 @@
       "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 1,
-      "latest_published_at": "22.12.2026"
+      "final_top3_count": 0,
+      "latest_published_at": null
     },
     {
       "pub_id": "retailfmcg",
@@ -71,8 +71,8 @@
       "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 4,
-      "latest_published_at": "23.12.2026"
+      "final_top3_count": 0,
+      "latest_published_at": null
     },
     {
       "pub_id": "meatmilk",
@@ -184,23 +184,28 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 2,
+      "new_articles_count": 3,
       "new_accepted": [
         {
-          "title": "La OCV anuncia los ganadores de los Premios Nacionales de Veterinaria 2026",
-          "published_at": "29.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73236/kw/La+OCV+anuncia+los+ganadores+de+los+Premios+Nacionales+de+Veterinaria+2026"
+          "title": "Trabajar con la filosofía de un pato Llega el final del año y con él los consabidos resúmenes donde se destaca lo principal de cuanto aconteció en los últimos 365... Más información",
+          "published_at": "30.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73220/kw/Trabajar+con+la+filosof%C3%ADa+de+un+pato"
         },
         {
-          "title": "Asturias levanta desde el 1 de enero las restricciones a eventos ganaderos por la dermatosis nodular",
-          "published_at": "29.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73232/kw/Asturias+levanta+desde+el+1+de+enero+las+restricciones+a+eventos+ganaderos+por+la+dermatosis+nodular"
+          "title": "El Grupo Vall Companys lleva la educación nutricional a más de 1.600 niños del deporte base",
+          "published_at": "30.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73251/kw/El+Grupo+Vall+Companys+lleva+la+educaci%C3%B3n+nutricional+a+m%C3%A1s+de+1.600+ni%C3%B1os+del+deporte+base"
+        },
+        {
+          "title": "Brasil prepara medidas frente a la UE por el mantenimiento del veto a la carne de aves con apoyo de ABPA",
+          "published_at": "30.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73246/kw/Brasil%26nbsp%3Bprepara%26nbsp%3Bmedidas+frente+a+la+UE+por+el+mantenimiento+del+veto+a+la+carne+de+aves+con+apoyo+de+ABPA"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 12,
-      "latest_published_at": "29.12.2026"
+      "final_top3_count": 11,
+      "latest_published_at": "30.12.2026"
     },
     {
       "pub_id": "frs",
@@ -211,25 +216,25 @@
       "new_articles_count": 3,
       "new_accepted": [
         {
-          "title": "5 Mercadona, Lidl y Carrefour entran en Promarca: esta fue nuestra inocentada",
-          "published_at": "28.12.2026",
-          "url": "https://www.foodretail.es/retailers/mercadona-lidl-y-carrefour-entran-en-promarca-esta-fue-nuestra-inocentada.html"
+          "title": "BM Supermercados inaugura tienda en Bilbao",
+          "published_at": "30.12.2026",
+          "url": "https://www.foodretail.es/retailers/bm-supermercados-inaugura-tienda-en-bilbao.html"
         },
         {
-          "title": "1 Carrefour refuerza su enseña Express en Valencia, Baleares y Castilla y León",
-          "published_at": "28.12.2026",
-          "url": "https://www.foodretail.es/retailers/carrefour-refuerza-su-ensena-express-en-valencia-baleares-y-castilla-y-leon.html"
+          "title": "Dia cierra la refinanciación de 650 millones que le permitirá volver a repartir dividendos",
+          "published_at": "30.12.2026",
+          "url": "https://www.foodretail.es/retailers/dia-cierra-la-refinanciacion-de-650-millones-que-abre-la-puerta-a-volver-a-pagar-dividendos.html"
         },
         {
-          "title": "3 Carrefour da protagonismo al ClubIA en su campaña de Navidad",
-          "published_at": "28.12.2026",
-          "url": "https://www.foodretail.es/retailers/carrefour-vuelve-a-dar-protagonismo-al-clubia-en-su-campana-de-navidad.html"
+          "title": "2 \"¿Qué le aporta tu innovación al negocio del distribuidor?\", por Xavier Cros",
+          "published_at": "29.12.2026",
+          "url": "https://www.foodretail.es/retailers/que-le-aporta-tu-innovacion-al-negocio-del-distribuidor-por-xavier-cros.html"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 10,
-      "latest_published_at": "28.12.2026"
+      "final_top3_count": 7,
+      "latest_published_at": "30.12.2026"
     }
   ]
 }
