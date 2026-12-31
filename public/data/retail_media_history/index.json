@@ -1,5 +1,14 @@
 [
   {
+    "filename": "report_20261231_153543.json",
+    "edition_date": "31.12.2026",
+    "edition_time": "15:35:43",
+    "period_analyzed": "24.12.2026 – 31.12.2026 (Ultimele 7 zile)",
+    "update_state": "VERIFIED_FRESH_UPDATE",
+    "total_new_items": 4,
+    "dataset_sha256": "723ea70abffef729c766601602829a133c0e3f6199a264c36e0fb8cd2e14de73"
+  },
+  {
     "filename": "report_20261230_131601.json",
     "edition_date": "30.12.2026",
     "edition_time": "13:16:01",
@@ -259,14 +268,5 @@
     "update_state": "VERIFIED_FRESH_UPDATE",
     "total_new_items": 24,
     "dataset_sha256": "9c3d52f44ec0d8dc50d56e5de8030a858a2263a188117f05b1eb2367a4e56bee"
-  },
-  {
-    "filename": "report_20261116_0800.json",
-    "edition_date": "16.11.2026",
-    "edition_time": "08:00",
-    "period_analyzed": "09.11.2026 – 16.11.2026 (Ultimele 7 zile)",
-    "update_state": "VERIFIED_FRESH_UPDATE",
-    "total_new_items": 21,
-    "dataset_sha256": "4583f7a1674953c4f6dda3cbe6cbd6358e31e10f73439703dc993d916d4117ee"
   }
 ]

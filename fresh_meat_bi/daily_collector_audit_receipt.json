@@ -1,13 +1,13 @@
 {
-  "execution_date": "30.12.2026",
-  "start_time_bucharest": "2026-12-30 13:16:01",
-  "end_time_bucharest": "2026-12-30 13:16:09",
-  "start_time_iso": "2026-12-30T13:16:01.495736+02:00",
-  "end_time_iso": "2026-12-30T13:16:09.514888+02:00",
-  "duration_seconds": 8.02,
+  "execution_date": "31.12.2026",
+  "start_time_bucharest": "2026-12-31 15:35:43",
+  "end_time_bucharest": "2026-12-31 15:35:51",
+  "start_time_iso": "2026-12-31T15:35:43.236640+02:00",
+  "end_time_iso": "2026-12-31T15:35:51.339605+02:00",
+  "duration_seconds": 8.1,
   "total_publications": 14,
-  "total_new_articles_accepted": 6,
-  "total_verified_articles": 18,
+  "total_new_articles_accepted": 4,
+  "total_verified_articles": 21,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -39,12 +39,37 @@
       "pub_id": "trendshrb",
       "name": "Trends HRB",
       "website": "https://www.trendshrb.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 6,
       "new_articles_count": 0,
       "new_accepted": [],
-      "rejected_count": 0,
-      "rejected_details": [],
+      "rejected_count": 6,
+      "rejected_details": [
+        {
+          "url": "https://www.trendshrb.ro/actual/analiza-cum-raspund-furnizorii-de-produse-lactate-noilor-asteptari-ale-operatorilor-horeca/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://www.trendshrb.ro/stiri/11-producatori-din-cinci-judete-in-prima-campanie-de-craciun-lansata-de-platforma-produs-in-oltenia/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://www.trendshrb.ro/stiri/retrospectiva-2026-romania-locul-al-doilea-intre-pietele-wolt-la-cresterea-comenzilor-programate/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://www.trendshrb.ro/stiri/spartan-isi-extinde-reteaua-in-sud-estul-tarii-cu-doua-restaurante-noi-in-tulcea-si-braila/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://www.trendshrb.ro/stiri/burger-king-ajunge-la-45-de-restaurante-odata-cu-deschiderea-primului-drive-thru-din-sighisoara/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://www.trendshrb.ro/stiri/simona-constantinescu-fihr-o-piata-sustinuta-in-principal-de-cererea-interna-are-nevoie-si-de-alte-masuri/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        }
+      ],
       "final_top3_count": 0,
       "latest_published_at": null
     },
@@ -52,12 +77,37 @@
       "pub_id": "modernbuyer",
       "name": "Modern Buyer",
       "website": "https://modernbuyer.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 6,
       "new_articles_count": 0,
       "new_accepted": [],
-      "rejected_count": 0,
-      "rejected_details": [],
+      "rejected_count": 6,
+      "rejected_details": [
+        {
+          "url": "https://modernbuyer.ro/zece-este-numele-noului-brand-care-va-inlocui-carrefour-in-romania/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://modernbuyer.ro/obiectivul-penny-1-000-de-magazine-pana-in-2035/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://modernbuyer.ro/36410-2/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://modernbuyer.ro/obiceiuri-zilnice-de-consum/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://modernbuyer.ro/freshful-now-se-extinde-in-afara-capitalei/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://modernbuyer.ro/csaba-szilagyi-numit-la-conducerea-departamentului-de-vanzari-al-ursus-breweries/",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        }
+      ],
       "final_top3_count": 0,
       "latest_published_at": null
     },
@@ -65,12 +115,37 @@
       "pub_id": "retailfmcg",
       "name": "Retail-FMCG",
       "website": "https://www.retail-fmcg.ro/",
-      "status": "RETAINED_VERIFIED_FAIL_CLOSED",
-      "candidates_scanned": 0,
+      "status": "LIVE_FETCH_OK",
+      "candidates_scanned": 6,
       "new_articles_count": 0,
       "new_accepted": [],
-      "rejected_count": 0,
-      "rejected_details": [],
+      "rejected_count": 6,
+      "rejected_details": [
+        {
+          "url": "https://www.retail-fmcg.ro/fmcg/romania-din-crama-in-crama-vinul-romanesc-mai-aproape-de-consumatori.html",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://www.retail-fmcg.ro/english/zece-the-new-romanian-retail-brand-set-to-replace-carrefour.html",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://www.retail-fmcg.ro/retail/mega-image-incheie-un-parteneriat-cu-bolt-food-pentru-livrarea-de-cumparaturi-in-cinci-mari-orase-din-tara.html",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://www.retail-fmcg.ro/retail/zece-noul-brand-romanesc-de-retail-care-va-inlocui-carrefour.html",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://www.retail-fmcg.ro/e-commerce-2/wolt-comportament-consum-romani-2026-tendinte.html",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        },
+        {
+          "url": "https://www.retail-fmcg.ro/english/penny-reaches-500-stores-in-romania-and-targets-1000-by-2035.html",
+          "reason": "MISSING_AUTHENTIC_PUBLICATION_DATE"
+        }
+      ],
       "final_top3_count": 0,
       "latest_published_at": null
     },
@@ -184,28 +259,23 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
+      "new_articles_count": 2,
       "new_accepted": [
         {
-          "title": "Trabajar con la filosofía de un pato Llega el final del año y con él los consabidos resúmenes donde se destaca lo principal de cuanto aconteció en los últimos 365... Más información",
-          "published_at": "30.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73220/kw/Trabajar+con+la+filosof%C3%ADa+de+un+pato"
+          "title": "Porcat cifra en 20 euros por cerdo las pérdidas de los ganaderos de porcino catalanes durante el primer año con PPA",
+          "published_at": "31.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73262/kw/Porcat+cifra+en+20+euros+por+cerdo+las+p%C3%A9rdidas+de+los+ganaderos+de+porcino+catalanes+durante+el+primer+a%C3%B1o+con+PPA"
         },
         {
-          "title": "El Grupo Vall Companys lleva la educación nutricional a más de 1.600 niños del deporte base",
-          "published_at": "30.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73251/kw/El+Grupo+Vall+Companys+lleva+la+educaci%C3%B3n+nutricional+a+m%C3%A1s+de+1.600+ni%C3%B1os+del+deporte+base"
-        },
-        {
-          "title": "Brasil prepara medidas frente a la UE por el mantenimiento del veto a la carne de aves con apoyo de ABPA",
-          "published_at": "30.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73246/kw/Brasil%26nbsp%3Bprepara%26nbsp%3Bmedidas+frente+a+la+UE+por+el+mantenimiento+del+veto+a+la+carne+de+aves+con+apoyo+de+ABPA"
+          "title": "Colombia prioriza Estados Unidos y Venezuela para abrir mercados a su sector avícola",
+          "published_at": "31.12.2026",
+          "url": "https://eurocarne.com/noticias/codigo/73261/kw/Colombia+prioriza+Estados+Unidos+y+Venezuela+para+abrir+mercados+a+su+sector+av%C3%ADcola"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 11,
-      "latest_published_at": "30.12.2026"
+      "final_top3_count": 12,
+      "latest_published_at": "31.12.2026"
     },
     {
       "pub_id": "frs",
@@ -213,27 +283,22 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 3,
+      "new_articles_count": 2,
       "new_accepted": [
         {
-          "title": "BM Supermercados inaugura tienda en Bilbao",
+          "title": "Spar Gran Canaria inaugura un supermercado en un hotel de Maspalomas",
           "published_at": "30.12.2026",
-          "url": "https://www.foodretail.es/retailers/bm-supermercados-inaugura-tienda-en-bilbao.html"
+          "url": "https://www.foodretail.es/retailers/spar-gran-canaria-inaugura-un-supermercado-en-un-hotel-de-maspalomas.html"
         },
         {
-          "title": "Dia cierra la refinanciación de 650 millones que le permitirá volver a repartir dividendos",
+          "title": "Action termina 2026 con 40 aperturas en España y alcanza las 148 tiendas",
           "published_at": "30.12.2026",
-          "url": "https://www.foodretail.es/retailers/dia-cierra-la-refinanciacion-de-650-millones-que-abre-la-puerta-a-volver-a-pagar-dividendos.html"
-        },
-        {
-          "title": "2 \"¿Qué le aporta tu innovación al negocio del distribuidor?\", por Xavier Cros",
-          "published_at": "29.12.2026",
-          "url": "https://www.foodretail.es/retailers/que-le-aporta-tu-innovacion-al-negocio-del-distribuidor-por-xavier-cros.html"
+          "url": "https://www.foodretail.es/retailers/action-termina-2026-con-40-aperturas-en-espana-y-alcanza-las-148-tiendas.html"
         }
       ],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 7,
+      "final_top3_count": 9,
       "latest_published_at": "30.12.2026"
     }
   ]
