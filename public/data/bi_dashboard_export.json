@@ -36,18 +36,19 @@
             "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
             "status": 200,
             "payload_sha256": "50c6cb621b26570f41086c2fbfcd901eec64dd603da39b543a227e84c3f0d06a",
-            "checked_at": "2026-12-31T13:24:38.455061+00:00"
+            "checked_at": "2026-12-31T18:40:33.312884+00:00"
           },
           {
             "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
             "status": 200,
-            "payload_sha256": "121851ca3b992cb8429191cd947e03bc23ec7c3bbb1d91129e51fb343436bd77",
-            "checked_at": "2026-12-31T13:24:38.455061+00:00"
+            "payload_sha256": "d73c43e5d1dbd8a76e1f283f4280672cecdb82123c92773b423964b052dd8538",
+            "checked_at": "2026-12-31T18:40:33.312884+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312884+00:00"
           }
         ],
         "rejected": []
@@ -70,18 +71,19 @@
             "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
             "status": 200,
             "payload_sha256": "50c6cb621b26570f41086c2fbfcd901eec64dd603da39b543a227e84c3f0d06a",
-            "checked_at": "2026-12-31T13:24:38.455061+00:00"
+            "checked_at": "2026-12-31T18:40:33.312884+00:00"
           },
           {
             "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
             "status": 200,
-            "payload_sha256": "121851ca3b992cb8429191cd947e03bc23ec7c3bbb1d91129e51fb343436bd77",
-            "checked_at": "2026-12-31T13:24:38.455061+00:00"
+            "payload_sha256": "d73c43e5d1dbd8a76e1f283f4280672cecdb82123c92773b423964b052dd8538",
+            "checked_at": "2026-12-31T18:40:33.312884+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312884+00:00"
           }
         ],
         "rejected": []
@@ -104,18 +106,19 @@
             "url": "https://www.kaufland.ro/oferte/oferte-saptamanale.html",
             "status": 200,
             "payload_sha256": "50c6cb621b26570f41086c2fbfcd901eec64dd603da39b543a227e84c3f0d06a",
-            "checked_at": "2026-12-31T13:24:38.455061+00:00"
+            "checked_at": "2026-12-31T18:40:33.312884+00:00"
           },
           {
             "url": "https://www.kimbino.ro/kaufland/catalog-saptamanal/",
             "status": 200,
-            "payload_sha256": "121851ca3b992cb8429191cd947e03bc23ec7c3bbb1d91129e51fb343436bd77",
-            "checked_at": "2026-12-31T13:24:38.455061+00:00"
+            "payload_sha256": "d73c43e5d1dbd8a76e1f283f4280672cecdb82123c92773b423964b052dd8538",
+            "checked_at": "2026-12-31T18:40:33.312884+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/kaufland-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312884+00:00"
           }
         ],
         "rejected": []
@@ -211,49 +214,50 @@
           {
             "url": "https://www.lidl.ro/h/pasari-de-curte/h10095753",
             "status": 200,
-            "payload_sha256": "c2c9779fd1dc374bbdc5d623c569f0925861d7367cc5cf57740c1376457776d8",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "e58b1da3789b1d4f947ecd0e5a95b24b3dcc7b0b59529a23cae0c51928a9599f",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
             "status": 200,
-            "payload_sha256": "2e873de370180d1665f0e632a011b7499d67eac387eaeb4b722048bef365d73d",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "2f8550ab51190e7b0df1723151b595fa7951d9f7da3143cf2b045ab8b3e84149",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.lidl.ro/c/cataloage-online/s10019911",
             "status": 200,
-            "payload_sha256": "16045b3e4d0eb99501fbcae29f1abe0794356b992f7362a4008220ac09e7fd83",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "879269c85c009fb02b3e5825706198d2757d9669ef410cf7b16c399fcee59c98",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.kimbino.ro/lidl/catalog-nou/",
             "status": 200,
-            "payload_sha256": "8c1d847099a4d29a03d45aac3c53f0b88c3b5a14f0651a37658b0c86906730d3",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "b0c69794b4d08330c71128b443efcc11456651394745302d51c97012dd7c13ff",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-02-01-pana-in-03-01",
             "status": 200,
-            "payload_sha256": "d69736f2096bf61fb9e059d8854eedbe02b8347f3062b092d404e9cb1da7bb80",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "9fd3a59ddb4f2253114267dbad039271d69d800d538fd08e82e5fd3058192b90",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-04-01-pana-in-10-01",
             "status": 200,
-            "payload_sha256": "359e0ccee7496213e5643226a34efaa59cc8b14366bf5feccb39fd13c1623534",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "dc08285450bb3c57b01a9a3dc58817510d2ff7713675344e3b47f8cc98d33bae",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-27-12-pana-in-03-01",
             "status": 200,
-            "payload_sha256": "a28c6ee10cfb82696673e5593d9dafa09ae176db92aa0016ebe0d88ee452c1e1",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "c1e9a73560e6879f7476583857649e83237248021d2142e8a7f3926c083736b4",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           }
         ],
         "rejected": [
@@ -286,49 +290,50 @@
           {
             "url": "https://www.lidl.ro/h/pasari-de-curte/h10095753",
             "status": 200,
-            "payload_sha256": "c2c9779fd1dc374bbdc5d623c569f0925861d7367cc5cf57740c1376457776d8",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "e58b1da3789b1d4f947ecd0e5a95b24b3dcc7b0b59529a23cae0c51928a9599f",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
             "status": 200,
-            "payload_sha256": "2e873de370180d1665f0e632a011b7499d67eac387eaeb4b722048bef365d73d",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "2f8550ab51190e7b0df1723151b595fa7951d9f7da3143cf2b045ab8b3e84149",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.lidl.ro/c/cataloage-online/s10019911",
             "status": 200,
-            "payload_sha256": "16045b3e4d0eb99501fbcae29f1abe0794356b992f7362a4008220ac09e7fd83",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "879269c85c009fb02b3e5825706198d2757d9669ef410cf7b16c399fcee59c98",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.kimbino.ro/lidl/catalog-nou/",
             "status": 200,
-            "payload_sha256": "8c1d847099a4d29a03d45aac3c53f0b88c3b5a14f0651a37658b0c86906730d3",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "b0c69794b4d08330c71128b443efcc11456651394745302d51c97012dd7c13ff",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-02-01-pana-in-03-01",
             "status": 200,
-            "payload_sha256": "d69736f2096bf61fb9e059d8854eedbe02b8347f3062b092d404e9cb1da7bb80",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "9fd3a59ddb4f2253114267dbad039271d69d800d538fd08e82e5fd3058192b90",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-04-01-pana-in-10-01",
             "status": 200,
-            "payload_sha256": "359e0ccee7496213e5643226a34efaa59cc8b14366bf5feccb39fd13c1623534",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "dc08285450bb3c57b01a9a3dc58817510d2ff7713675344e3b47f8cc98d33bae",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-27-12-pana-in-03-01",
             "status": 200,
-            "payload_sha256": "a28c6ee10cfb82696673e5593d9dafa09ae176db92aa0016ebe0d88ee452c1e1",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "c1e9a73560e6879f7476583857649e83237248021d2142e8a7f3926c083736b4",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           }
         ],
         "rejected": [
@@ -361,49 +366,50 @@
           {
             "url": "https://www.lidl.ro/h/pasari-de-curte/h10095753",
             "status": 200,
-            "payload_sha256": "c2c9779fd1dc374bbdc5d623c569f0925861d7367cc5cf57740c1376457776d8",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "e58b1da3789b1d4f947ecd0e5a95b24b3dcc7b0b59529a23cae0c51928a9599f",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
             "status": 200,
-            "payload_sha256": "2e873de370180d1665f0e632a011b7499d67eac387eaeb4b722048bef365d73d",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "2f8550ab51190e7b0df1723151b595fa7951d9f7da3143cf2b045ab8b3e84149",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.lidl.ro/c/cataloage-online/s10019911",
             "status": 200,
-            "payload_sha256": "16045b3e4d0eb99501fbcae29f1abe0794356b992f7362a4008220ac09e7fd83",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "879269c85c009fb02b3e5825706198d2757d9669ef410cf7b16c399fcee59c98",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.kimbino.ro/lidl/catalog-nou/",
             "status": 200,
-            "payload_sha256": "8c1d847099a4d29a03d45aac3c53f0b88c3b5a14f0651a37658b0c86906730d3",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "b0c69794b4d08330c71128b443efcc11456651394745302d51c97012dd7c13ff",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-02-01-pana-in-03-01",
             "status": 200,
-            "payload_sha256": "d69736f2096bf61fb9e059d8854eedbe02b8347f3062b092d404e9cb1da7bb80",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "9fd3a59ddb4f2253114267dbad039271d69d800d538fd08e82e5fd3058192b90",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-04-01-pana-in-10-01",
             "status": 200,
-            "payload_sha256": "359e0ccee7496213e5643226a34efaa59cc8b14366bf5feccb39fd13c1623534",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "dc08285450bb3c57b01a9a3dc58817510d2ff7713675344e3b47f8cc98d33bae",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-27-12-pana-in-03-01",
             "status": 200,
-            "payload_sha256": "a28c6ee10cfb82696673e5593d9dafa09ae176db92aa0016ebe0d88ee452c1e1",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "c1e9a73560e6879f7476583857649e83237248021d2142e8a7f3926c083736b4",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           }
         ],
         "rejected": [
@@ -436,49 +442,50 @@
           {
             "url": "https://www.lidl.ro/h/pasari-de-curte/h10095753",
             "status": 200,
-            "payload_sha256": "c2c9779fd1dc374bbdc5d623c569f0925861d7367cc5cf57740c1376457776d8",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "e58b1da3789b1d4f947ecd0e5a95b24b3dcc7b0b59529a23cae0c51928a9599f",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.lidl.ro/h/carne-proaspata/h10095752",
             "status": 200,
-            "payload_sha256": "2e873de370180d1665f0e632a011b7499d67eac387eaeb4b722048bef365d73d",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "2f8550ab51190e7b0df1723151b595fa7951d9f7da3143cf2b045ab8b3e84149",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.lidl.ro/c/cataloage-online/s10019911",
             "status": 200,
-            "payload_sha256": "16045b3e4d0eb99501fbcae29f1abe0794356b992f7362a4008220ac09e7fd83",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "879269c85c009fb02b3e5825706198d2757d9669ef410cf7b16c399fcee59c98",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.kimbino.ro/lidl/catalog-nou/",
             "status": 200,
-            "payload_sha256": "8c1d847099a4d29a03d45aac3c53f0b88c3b5a14f0651a37658b0c86906730d3",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "b0c69794b4d08330c71128b443efcc11456651394745302d51c97012dd7c13ff",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/lidl-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-02-01-pana-in-03-01",
             "status": 200,
-            "payload_sha256": "d69736f2096bf61fb9e059d8854eedbe02b8347f3062b092d404e9cb1da7bb80",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "9fd3a59ddb4f2253114267dbad039271d69d800d538fd08e82e5fd3058192b90",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-04-01-pana-in-10-01",
             "status": 200,
-            "payload_sha256": "359e0ccee7496213e5643226a34efaa59cc8b14366bf5feccb39fd13c1623534",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "dc08285450bb3c57b01a9a3dc58817510d2ff7713675344e3b47f8cc98d33bae",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           },
           {
             "url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=catalogul-saptamanal-din-27-12-pana-in-03-01",
             "status": 200,
-            "payload_sha256": "a28c6ee10cfb82696673e5593d9dafa09ae176db92aa0016ebe0d88ee452c1e1",
-            "checked_at": "2026-12-31T13:24:38.455006+00:00"
+            "payload_sha256": "c1e9a73560e6879f7476583857649e83237248021d2142e8a7f3926c083736b4",
+            "checked_at": "2026-12-31T18:40:33.312820+00:00"
           }
         ],
         "rejected": [
@@ -539,35 +546,39 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "https://www.kimbino.ro/penny/catalog-nou/",
+      "source": "https://www.penny.ro/produse/carne-proaspata",
       "source_date": "2026-12-31",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.penny.ro/produse/carne-proaspata",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "255ec1e8492b794c11ccbb77a2668a6c9960f2c823f4825a0b068cf5b39a132c",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "6afbb2df5d03909aa000c61a5dd8a49c706d7e8e6a358087a308eaebe03121a6",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "55229d8d4023683fc81cbe155cbf04ed481f18d1f69b30b386c2afc5a8372e11",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.kimbino.ro/penny/catalog-nou/",
             "status": 200,
-            "payload_sha256": "ecb07d2464788fba7563db7120ddef7e313e7b644b1aac7df673f03fb85559d0",
-            "checked_at": "2026-12-31T13:24:38.455116+00:00"
+            "payload_sha256": "1d7944d93a5d3703c617c36c345971a3790e1e5ed164a19ca09c7c0c2e5bbe5e",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           }
         ],
         "rejected": []
@@ -582,35 +593,39 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "https://www.kimbino.ro/penny/catalog-nou/",
+      "source": "https://www.penny.ro/produse/carne-proaspata",
       "source_date": "2026-12-31",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.penny.ro/produse/carne-proaspata",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "255ec1e8492b794c11ccbb77a2668a6c9960f2c823f4825a0b068cf5b39a132c",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "6afbb2df5d03909aa000c61a5dd8a49c706d7e8e6a358087a308eaebe03121a6",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "55229d8d4023683fc81cbe155cbf04ed481f18d1f69b30b386c2afc5a8372e11",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.kimbino.ro/penny/catalog-nou/",
             "status": 200,
-            "payload_sha256": "ecb07d2464788fba7563db7120ddef7e313e7b644b1aac7df673f03fb85559d0",
-            "checked_at": "2026-12-31T13:24:38.455116+00:00"
+            "payload_sha256": "1d7944d93a5d3703c617c36c345971a3790e1e5ed164a19ca09c7c0c2e5bbe5e",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           }
         ],
         "rejected": []
@@ -621,87 +636,83 @@
     {
       "retailer": "PENNY",
       "kvi": "Cotlet porc fără os",
-      "status": "N/V",
-      "confirmation_level": "INDISPONIBIL",
+      "status": "VERIFIED",
+      "confirmation_level": "CONFIRMAT PRIMAR",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "https://www.kimbino.ro/penny/catalog-nou/",
+      "source": "https://www.penny.ro/products/hanul-boieresc-cotlet-porc-fara-os-feliat-rr922550",
       "source_date": "2026-12-31",
       "evidence": {
-        "source_captures": [
-          {
-            "url": "https://www.penny.ro/produse/carne-proaspata",
-            "status": 403,
-            "error": "HTTP_403"
-          },
-          {
-            "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-            "status": 403,
-            "error": "HTTP_403"
-          },
-          {
-            "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
-            "status": 403,
-            "error": "HTTP_403"
-          },
-          {
-            "url": "https://www.kimbino.ro/penny/catalog-nou/",
-            "status": 200,
-            "payload_sha256": "ecb07d2464788fba7563db7120ddef7e313e7b644b1aac7df673f03fb85559d0",
-            "checked_at": "2026-12-31T13:24:38.455116+00:00"
-          },
-          {
-            "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
-          }
-        ],
-        "rejected": []
+        "offer": {
+          "name": "HANUL BOIERESC COTLET PORC FARA OS FELIAT",
+          "unit": "kg",
+          "start": "2026-12-30",
+          "end": "2027-01-05",
+          "currency": "RON",
+          "offer_id": "hanul-boieresc-cotlet-porc-fara-os-feliat-rr922550",
+          "path": "/products/hanul-boieresc-cotlet-porc-fara-os-feliat-rr922550",
+          "price": 27.68,
+          "card": true,
+          "mechanic": "reducere cu PENNY card",
+          "standard_price": [
+            "35.52"
+          ],
+          "conditions": "cu PENNY card"
+        },
+        "source_url": "https://www.penny.ro/produse/carne-proaspata",
+        "payload_sha256": "255ec1e8492b794c11ccbb77a2668a6c9960f2c823f4825a0b068cf5b39a132c",
+        "checked_at": "2026-12-31T18:40:33.312936+00:00"
       },
-      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
-      "isBest": false
+      "conditions": "cu PENNY card",
+      "price_lei_kg": 27.68,
+      "validity": "30.12.2026–05.01.2027",
+      "exact_product": "HANUL BOIERESC COTLET PORC FARA OS FELIAT",
+      "discount": "—",
+      "mechanic": "reducere cu PENNY card",
+      "price_card_lei_kg": 27.68,
+      "price_standard_lei_kg": 35.52,
+      "mechanic_type": "PENNY_CARD",
+      "isBest": true
     },
     {
       "retailer": "PENNY",
       "kvi": "Ceafă porc fără os",
-      "status": "N/V",
-      "confirmation_level": "INDISPONIBIL",
+      "status": "VERIFIED",
+      "confirmation_level": "CONFIRMAT PRIMAR",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "https://www.kimbino.ro/penny/catalog-nou/",
+      "source": "https://www.penny.ro/products/hanul-boieresc-ceafa-porc-fara-os-feliata-rr922548",
       "source_date": "2026-12-31",
       "evidence": {
-        "source_captures": [
-          {
-            "url": "https://www.penny.ro/produse/carne-proaspata",
-            "status": 403,
-            "error": "HTTP_403"
-          },
-          {
-            "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-            "status": 403,
-            "error": "HTTP_403"
-          },
-          {
-            "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
-            "status": 403,
-            "error": "HTTP_403"
-          },
-          {
-            "url": "https://www.kimbino.ro/penny/catalog-nou/",
-            "status": 200,
-            "payload_sha256": "ecb07d2464788fba7563db7120ddef7e313e7b644b1aac7df673f03fb85559d0",
-            "checked_at": "2026-12-31T13:24:38.455116+00:00"
-          },
-          {
-            "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
-          }
-        ],
-        "rejected": []
+        "offer": {
+          "name": "HANUL BOIERESC CEAFA PORC FARA OS FELIATA",
+          "unit": "kg",
+          "start": "2026-12-30",
+          "end": "2027-01-05",
+          "currency": "RON",
+          "offer_id": "hanul-boieresc-ceafa-porc-fara-os-feliata-rr922548",
+          "path": "/products/hanul-boieresc-ceafa-porc-fara-os-feliata-rr922548",
+          "price": 27.68,
+          "card": true,
+          "mechanic": "reducere cu PENNY card",
+          "standard_price": [
+            "33.99"
+          ],
+          "conditions": "cu PENNY card"
+        },
+        "source_url": "https://www.penny.ro/produse/carne-proaspata",
+        "payload_sha256": "255ec1e8492b794c11ccbb77a2668a6c9960f2c823f4825a0b068cf5b39a132c",
+        "checked_at": "2026-12-31T18:40:33.312936+00:00"
       },
-      "note": "Nu s-a extras o oferta comparabila cu pret, unitate si valabilitate verificabile pentru saptamana ceruta.",
+      "conditions": "cu PENNY card",
+      "price_lei_kg": 27.68,
+      "validity": "30.12.2026–05.01.2027",
+      "exact_product": "HANUL BOIERESC CEAFA PORC FARA OS FELIATA",
+      "discount": "—",
+      "mechanic": "reducere cu PENNY card",
+      "price_card_lei_kg": 27.68,
+      "price_standard_lei_kg": 33.99,
+      "mechanic_type": "PENNY_CARD",
       "isBest": false
     },
     {
@@ -711,35 +722,39 @@
       "confirmation_level": "INDISPONIBIL",
       "source_hierarchy": "NIVEL_1_PRIMAR",
       "fallback_used": false,
-      "source": "https://www.kimbino.ro/penny/catalog-nou/",
+      "source": "https://www.penny.ro/produse/carne-proaspata",
       "source_date": "2026-12-31",
       "evidence": {
         "source_captures": [
           {
             "url": "https://www.penny.ro/produse/carne-proaspata",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "255ec1e8492b794c11ccbb77a2668a6c9960f2c823f4825a0b068cf5b39a132c",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-porc-si-vita-5642",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "6afbb2df5d03909aa000c61a5dd8a49c706d7e8e6a358087a308eaebe03121a6",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.penny.ro/categorie/carne-proaspata-pui-si-curcan-5641",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "55229d8d4023683fc81cbe155cbf04ed481f18d1f69b30b386c2afc5a8372e11",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.kimbino.ro/penny/catalog-nou/",
             "status": 200,
-            "payload_sha256": "ecb07d2464788fba7563db7120ddef7e313e7b644b1aac7df673f03fb85559d0",
-            "checked_at": "2026-12-31T13:24:38.455116+00:00"
+            "payload_sha256": "1d7944d93a5d3703c617c36c345971a3790e1e5ed164a19ca09c7c0c2e5bbe5e",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/penny-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312936+00:00"
           }
         ],
         "rejected": []
@@ -761,19 +776,20 @@
           {
             "url": "https://carrefour.ro/campanii/oferte-saptamanale",
             "status": 200,
-            "payload_sha256": "0213a4093aefbdccb6a08de039ad389e8e51645662168adce6dcb44ba3137c80",
-            "checked_at": "2026-12-31T13:24:38.455160+00:00"
+            "payload_sha256": "f1fef7adad0cd36b60aad3d3c62ef8b76f07283616585827b75ca01fdb4a844d",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           },
           {
             "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
             "status": 200,
-            "payload_sha256": "3a449f530963e657b2932dbbda81719e34e34c4c4ba006a7e5d8b0a843f3d2ac",
-            "checked_at": "2026-12-31T13:24:38.455160+00:00"
+            "payload_sha256": "6e739d7dd7bc879fd613957ae057df72a6ecdb620ccc58680dd55026680834f1",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           }
         ],
         "rejected": []
@@ -795,19 +811,20 @@
           {
             "url": "https://carrefour.ro/campanii/oferte-saptamanale",
             "status": 200,
-            "payload_sha256": "0213a4093aefbdccb6a08de039ad389e8e51645662168adce6dcb44ba3137c80",
-            "checked_at": "2026-12-31T13:24:38.455160+00:00"
+            "payload_sha256": "f1fef7adad0cd36b60aad3d3c62ef8b76f07283616585827b75ca01fdb4a844d",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           },
           {
             "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
             "status": 200,
-            "payload_sha256": "3a449f530963e657b2932dbbda81719e34e34c4c4ba006a7e5d8b0a843f3d2ac",
-            "checked_at": "2026-12-31T13:24:38.455160+00:00"
+            "payload_sha256": "6e739d7dd7bc879fd613957ae057df72a6ecdb620ccc58680dd55026680834f1",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           }
         ],
         "rejected": []
@@ -829,19 +846,20 @@
           {
             "url": "https://carrefour.ro/campanii/oferte-saptamanale",
             "status": 200,
-            "payload_sha256": "0213a4093aefbdccb6a08de039ad389e8e51645662168adce6dcb44ba3137c80",
-            "checked_at": "2026-12-31T13:24:38.455160+00:00"
+            "payload_sha256": "f1fef7adad0cd36b60aad3d3c62ef8b76f07283616585827b75ca01fdb4a844d",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           },
           {
             "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
             "status": 200,
-            "payload_sha256": "3a449f530963e657b2932dbbda81719e34e34c4c4ba006a7e5d8b0a843f3d2ac",
-            "checked_at": "2026-12-31T13:24:38.455160+00:00"
+            "payload_sha256": "6e739d7dd7bc879fd613957ae057df72a6ecdb620ccc58680dd55026680834f1",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           }
         ],
         "rejected": []
@@ -863,19 +881,20 @@
           {
             "url": "https://carrefour.ro/campanii/oferte-saptamanale",
             "status": 200,
-            "payload_sha256": "0213a4093aefbdccb6a08de039ad389e8e51645662168adce6dcb44ba3137c80",
-            "checked_at": "2026-12-31T13:24:38.455160+00:00"
+            "payload_sha256": "f1fef7adad0cd36b60aad3d3c62ef8b76f07283616585827b75ca01fdb4a844d",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           },
           {
             "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
             "status": 200,
-            "payload_sha256": "3a449f530963e657b2932dbbda81719e34e34c4c4ba006a7e5d8b0a843f3d2ac",
-            "checked_at": "2026-12-31T13:24:38.455160+00:00"
+            "payload_sha256": "6e739d7dd7bc879fd613957ae057df72a6ecdb620ccc58680dd55026680834f1",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           }
         ],
         "rejected": []
@@ -897,19 +916,20 @@
           {
             "url": "https://carrefour.ro/campanii/oferte-saptamanale",
             "status": 200,
-            "payload_sha256": "0213a4093aefbdccb6a08de039ad389e8e51645662168adce6dcb44ba3137c80",
-            "checked_at": "2026-12-31T13:24:38.455160+00:00"
+            "payload_sha256": "f1fef7adad0cd36b60aad3d3c62ef8b76f07283616585827b75ca01fdb4a844d",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           },
           {
             "url": "https://www.kimbino.ro/carrefour/catalog-nou/",
             "status": 200,
-            "payload_sha256": "3a449f530963e657b2932dbbda81719e34e34c4c4ba006a7e5d8b0a843f3d2ac",
-            "checked_at": "2026-12-31T13:24:38.455160+00:00"
+            "payload_sha256": "6e739d7dd7bc879fd613957ae057df72a6ecdb620ccc58680dd55026680834f1",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/carrefour-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.312998+00:00"
           }
         ],
         "rejected": []
@@ -931,25 +951,26 @@
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
             "status": 200,
-            "payload_sha256": "f0d277cdb32a6175966fd58cbe52b808afe6f69f87ae6ebd6c41efadd02c2ec6",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "e014df3e0d3aa9b5ed84392ae8f4930fdc467f56d18bb7c36488bf1a1b59792a",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "status": 200,
-            "payload_sha256": "c615965937b4a49a17908211b8110153db2d10e2ca894dd42d2ee145f292aef2",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "adc3fa71de2046583352958ed5238235358bd59ec66bc27827f0ed08d5644ead",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.kimbino.ro/auchan/catalog-nou/",
             "status": 200,
-            "payload_sha256": "ee5eeeaaf3f2b94159dad6d551bee9bc0a9bdf67aa843fda93babdd7257a5307",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "515691d236566d83921ca628cd02178dd68fdb6e27cf15e9697dfe03784a4144",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           }
         ],
         "rejected": [
@@ -1017,25 +1038,26 @@
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
             "status": 200,
-            "payload_sha256": "f0d277cdb32a6175966fd58cbe52b808afe6f69f87ae6ebd6c41efadd02c2ec6",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "e014df3e0d3aa9b5ed84392ae8f4930fdc467f56d18bb7c36488bf1a1b59792a",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "status": 200,
-            "payload_sha256": "c615965937b4a49a17908211b8110153db2d10e2ca894dd42d2ee145f292aef2",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "adc3fa71de2046583352958ed5238235358bd59ec66bc27827f0ed08d5644ead",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.kimbino.ro/auchan/catalog-nou/",
             "status": 200,
-            "payload_sha256": "ee5eeeaaf3f2b94159dad6d551bee9bc0a9bdf67aa843fda93babdd7257a5307",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "515691d236566d83921ca628cd02178dd68fdb6e27cf15e9697dfe03784a4144",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           }
         ],
         "rejected": [
@@ -1103,25 +1125,26 @@
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
             "status": 200,
-            "payload_sha256": "f0d277cdb32a6175966fd58cbe52b808afe6f69f87ae6ebd6c41efadd02c2ec6",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "e014df3e0d3aa9b5ed84392ae8f4930fdc467f56d18bb7c36488bf1a1b59792a",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "status": 200,
-            "payload_sha256": "c615965937b4a49a17908211b8110153db2d10e2ca894dd42d2ee145f292aef2",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "adc3fa71de2046583352958ed5238235358bd59ec66bc27827f0ed08d5644ead",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.kimbino.ro/auchan/catalog-nou/",
             "status": 200,
-            "payload_sha256": "ee5eeeaaf3f2b94159dad6d551bee9bc0a9bdf67aa843fda93babdd7257a5307",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "515691d236566d83921ca628cd02178dd68fdb6e27cf15e9697dfe03784a4144",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           }
         ],
         "rejected": [
@@ -1189,25 +1212,26 @@
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
             "status": 200,
-            "payload_sha256": "f0d277cdb32a6175966fd58cbe52b808afe6f69f87ae6ebd6c41efadd02c2ec6",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "e014df3e0d3aa9b5ed84392ae8f4930fdc467f56d18bb7c36488bf1a1b59792a",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "status": 200,
-            "payload_sha256": "c615965937b4a49a17908211b8110153db2d10e2ca894dd42d2ee145f292aef2",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "adc3fa71de2046583352958ed5238235358bd59ec66bc27827f0ed08d5644ead",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.kimbino.ro/auchan/catalog-nou/",
             "status": 200,
-            "payload_sha256": "ee5eeeaaf3f2b94159dad6d551bee9bc0a9bdf67aa843fda93babdd7257a5307",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "515691d236566d83921ca628cd02178dd68fdb6e27cf15e9697dfe03784a4144",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           }
         ],
         "rejected": [
@@ -1275,25 +1299,26 @@
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-porc/c",
             "status": 200,
-            "payload_sha256": "f0d277cdb32a6175966fd58cbe52b808afe6f69f87ae6ebd6c41efadd02c2ec6",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "e014df3e0d3aa9b5ed84392ae8f4930fdc467f56d18bb7c36488bf1a1b59792a",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.auchan.ro/carne-si-peste/carne-de-pasare/c",
             "status": 200,
-            "payload_sha256": "c615965937b4a49a17908211b8110153db2d10e2ca894dd42d2ee145f292aef2",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "adc3fa71de2046583352958ed5238235358bd59ec66bc27827f0ed08d5644ead",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.kimbino.ro/auchan/catalog-nou/",
             "status": 200,
-            "payload_sha256": "ee5eeeaaf3f2b94159dad6d551bee9bc0a9bdf67aa843fda93babdd7257a5307",
-            "checked_at": "2026-12-31T13:24:38.455184+00:00"
+            "payload_sha256": "515691d236566d83921ca628cd02178dd68fdb6e27cf15e9697dfe03784a4144",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           },
           {
             "url": "https://www.ofertecatalog.ro/auchan-catalog-nou.html",
-            "status": 403,
-            "error": "HTTP_403"
+            "status": 200,
+            "payload_sha256": "407bacb476c2f05252b53a9a67b2f8934df444c6c144ecc7759831d20a57abe0",
+            "checked_at": "2026-12-31T18:40:33.313058+00:00"
           }
         ],
         "rejected": [
@@ -1349,10 +1374,10 @@
     }
   ],
   "classification_counts": {
-    "confirmat_primar": 1,
+    "confirmat_primar": 3,
     "confirmat_secundar": 2,
     "neconfirmat": 0,
-    "indisponibil": 22
+    "indisponibil": 20
   },
   "is_fallback_engaged": true,
   "fallback_events": [
@@ -1386,16 +1411,17 @@
   ],
   "summary": {
     "cell_count": 25,
-    "verified_count": 3,
-    "nv_count": 22,
+    "verified_count": 5,
+    "nv_count": 20,
     "best_prices": {
+      "Cotlet porc fără os": 27.68,
       "Ceafă porc fără os": 19.9,
       "Piept pui dezosat": 28.9
     }
   },
   "hashes": {
-    "dataset_sha256": "7537ba211183e58ea95d19a6ba7abd09d0599d13cf50df96e1845142bdf04670",
-    "output_sha256": "4b35d9b7466328d7fdff1d7e8632cb447d8fe3c5a5c5e968fedfb8f59700fb94",
+    "dataset_sha256": "3811e5f52e79ed8fcc596cff004184b8ef7a03e8ff8a436c6b41e4d0abcb2609",
+    "output_sha256": "90a4dbfbc1225a9e36abd83cd8ba9b9b2d360e34fb87355723f3b0cd1fbbd151",
     "release_receipt_sha256": "dfa9378c3fd32db2514a1f46cfa2fa95e5465ce8ce83b88fd6c0df278071d3f9",
     "master_sha256": "5c272afc25f7813c5060d6204128ac75964eaadb1d8d708378db7c59e396966c",
     "renderer_sha256": "470d1795bc6d7ba3f2913c99b1974cca6e9ee67d05082fe0a0342d8ce1ad2d17"
@@ -1443,17 +1469,34 @@
       },
       {
         "kvi": "Cotlet porc fără os",
-        "has_offers": false,
-        "best_price": null,
-        "best_retailers": [],
-        "summary_title": "Cotlet porc fără os (Fără oferte confirmate)",
-        "text": "Niciun retailer monitorizat nu are oferte promoționale de catalog active pentru Cotlet porc fără os în săptămâna WK53 (toate celulele sunt auditate N/V).",
-        "offers_count": 0,
-        "offers_detail": [],
+        "has_offers": true,
+        "best_price": 27.68,
+        "best_retailers": [
+          "PENNY"
+        ],
+        "summary_title": "Cotlet porc fără os (Ofertă unică PENNY)",
+        "text": "PENNY asigură unica ofertă promoțională confirmată din piață la 27.68 lei/kg [reducere cu PENNY card]. Ceilalți retaileri (Kaufland, Lidl, Carrefour, Auchan) nu au inclus Cotlet porc fără os în cataloagele promoționale din WK53.",
+        "offers_count": 1,
+        "offers_detail": [
+          {
+            "retailer": "PENNY",
+            "price_lei_kg": 27.68,
+            "exact_product": "HANUL BOIERESC COTLET PORC FARA OS FELIAT",
+            "discount": "—",
+            "mechanic": "reducere cu PENNY card",
+            "validity": "30.12.2026–05.01.2027",
+            "is_best": true,
+            "diff_lei_kg": 0.0,
+            "diff_percent": 0.0,
+            "is_conditional": true,
+            "price_standard_lei_kg": 35.52,
+            "price_card_lei_kg": 27.68,
+            "mechanic_type": "PENNY_CARD"
+          }
+        ],
         "nv_retailers": [
           "Kaufland",
           "Lidl",
-          "PENNY",
           "Carrefour",
           "Auchan"
         ]
@@ -1465,9 +1508,9 @@
         "best_retailers": [
           "Kaufland"
         ],
-        "summary_title": "Ceafă porc fără os (Ofertă unică Kaufland)",
-        "text": "Kaufland asigură unica ofertă promoțională confirmată din piață la 19.90 lei/kg [Preț promoțional]. Ceilalți retaileri (Lidl, PENNY, Carrefour, Auchan) nu au inclus Ceafă porc fără os în cataloagele promoționale din WK53.",
-        "offers_count": 1,
+        "summary_title": "Ceafă porc fără os (Lider Kaufland la 19.90 lei/kg)",
+        "text": "Kaufland asigură cel mai mic preț la 19.90 lei/kg, în timp ce PENNY la 27.68 lei/kg cu card PENNY (+7.78 lei, +39.1%; preț standard fără card: 33.99 lei/kg).",
+        "offers_count": 2,
         "offers_detail": [
           {
             "retailer": "Kaufland",
@@ -1481,11 +1524,25 @@
             "diff_percent": 0.0,
             "is_conditional": false,
             "price_standard_lei_kg": 19.9
+          },
+          {
+            "retailer": "PENNY",
+            "price_lei_kg": 27.68,
+            "exact_product": "HANUL BOIERESC CEAFA PORC FARA OS FELIATA",
+            "discount": "—",
+            "mechanic": "reducere cu PENNY card",
+            "validity": "30.12.2026–05.01.2027",
+            "is_best": false,
+            "diff_lei_kg": 7.78,
+            "diff_percent": 39.1,
+            "is_conditional": true,
+            "price_standard_lei_kg": 33.99,
+            "price_card_lei_kg": 27.68,
+            "mechanic_type": "PENNY_CARD"
           }
         ],
         "nv_retailers": [
           "Lidl",
-          "PENNY",
           "Carrefour",
           "Auchan"
         ]
@@ -1540,17 +1597,19 @@
       "year": 2026,
       "calendar_period": "28 DEC 2026 – 03 IAN 2027",
       "best_price_counts": {
+        "PENNY": 1,
         "Kaufland": 1,
         "Lidl": 1
       },
       "verified_offer_counts": {
+        "PENNY": 2,
         "Kaufland": 2,
         "Lidl": 1
       },
       "ranked_retailers": [
         "Kaufland",
-        "Lidl",
         "PENNY",
+        "Lidl",
         "Carrefour",
         "Auchan"
       ]

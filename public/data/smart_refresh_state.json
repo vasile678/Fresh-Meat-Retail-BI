@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "31.12.2026 20:22:01",
+  "last_updated_at": "31.12.2026 20:40:40",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_PROMO_WEEKLY_20261231_152459_30760c",
+      "execution_id": "EXEC_PROMO_WEEKLY_20261231_204040_c23aac",
       "module": "promo_weekly",
       "module_title": "Promo Weekly",
-      "started_at_bucharest": "31.12.2026 15:24:38",
-      "completed_at_bucharest": "31.12.2026 15:24:59",
-      "started_at_iso": "2026-12-31T15:24:38.420773+02:00",
-      "completed_at_iso": "2026-12-31T15:24:59.558064+02:00",
-      "duration_seconds": 21.14,
+      "started_at_bucharest": "31.12.2026 20:40:33",
+      "completed_at_bucharest": "31.12.2026 20:40:40",
+      "started_at_iso": "2026-12-31T20:40:33.270442+02:00",
+      "completed_at_iso": "2026-12-31T20:40:40.497554+02:00",
+      "duration_seconds": 7.23,
       "sources_checked": [
         "Lidl Schwarz Digital Leaflets API",
         "Kaufland Embedded Meat Offers",
@@ -33,10 +33,10 @@
         "Kaufland – https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=23"
       ],
       "classification_counts": {
-        "confirmat_primar": 1,
+        "confirmat_primar": 3,
         "confirmat_secundar": 2,
         "neconfirmat": 0,
-        "indisponibil": 22
+        "indisponibil": 20
       },
       "fallback_events": [
         {
@@ -57,17 +57,17 @@
         }
       ],
       "is_fallback_engaged": true,
-      "new_or_modified_items_count": 3,
+      "new_or_modified_items_count": 5,
       "status": "NOUTATI_CONFIRMATE",
       "status_label": "Noutăți Confirmate",
-      "last_check_bucharest": "31.12.2026 15:24:59",
-      "last_data_update_bucharest": "31.12.2026 15:24:59",
-      "dataset_sha256": "7537ba211183e58ea95d19a6ba7abd09d0599d13cf50df96e1845142bdf04670",
+      "last_check_bucharest": "31.12.2026 20:40:40",
+      "last_data_update_bucharest": "31.12.2026 20:40:40",
+      "dataset_sha256": "3811e5f52e79ed8fcc596cff004184b8ef7a03e8ff8a436c6b41e4d0abcb2609",
       "errors": [],
       "metadata": {
         "target_week": "WK53",
         "target_year": 2026,
-        "verified_count": 3,
+        "verified_count": 5,
         "coverage": "25/25",
         "is_fallback_engaged": true
       }
