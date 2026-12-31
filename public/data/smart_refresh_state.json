@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "31.12.2026 15:35:53",
+  "last_updated_at": "31.12.2026 16:49:22",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
@@ -74,14 +74,14 @@
     },
     "eu_pork_market": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_EU_PORK_MARKET_20261226_165526_3583b1",
+      "execution_id": "EXEC_EU_PORK_MARKET_20261231_164922_3e74b6",
       "module": "eu_pork_market",
       "module_title": "EU Pork Market",
-      "started_at_bucharest": "26.12.2026 16:55:24",
-      "completed_at_bucharest": "26.12.2026 16:55:26",
-      "started_at_iso": "2026-12-26T16:55:24.384793+02:00",
-      "completed_at_iso": "2026-12-26T16:55:26.589110+02:00",
-      "duration_seconds": 2.2,
+      "started_at_bucharest": "31.12.2026 16:49:19",
+      "completed_at_bucharest": "31.12.2026 16:49:22",
+      "started_at_iso": "2026-12-31T16:49:19.790775+02:00",
+      "completed_at_iso": "2026-12-31T16:49:22.847371+02:00",
+      "duration_seconds": 3.06,
       "sources_checked": [
         "schweine.net",
         "3tres3"
@@ -122,15 +122,15 @@
         }
       ],
       "is_fallback_engaged": true,
-      "new_or_modified_items_count": 0,
-      "status": "FARA_NOUTATI",
-      "status_label": "Fără Modificări Confirmate",
-      "last_check_bucharest": "26.12.2026 16:55:26",
-      "last_data_update_bucharest": "24.12.2026 16:14:21",
-      "dataset_sha256": "5ee03b5def0c0a69faea849562d944365d95ff389ec979a9137e24a10a9849c3",
+      "new_or_modified_items_count": 2,
+      "status": "ACTUALIZAT",
+      "status_label": "Noutăți Confirmate",
+      "last_check_bucharest": "31.12.2026 16:49:22",
+      "last_data_update_bucharest": "31.12.2026 16:49:22",
+      "dataset_sha256": "6f4ce415571aaa88fe06985c774b4f46125faea58171493ced81d1bb8173bc88",
       "errors": [],
       "metadata": {
-        "week": "WK52",
+        "week": "WK53",
         "year": 2026,
         "benchmarks_count": 8,
         "is_fallback_engaged": true
