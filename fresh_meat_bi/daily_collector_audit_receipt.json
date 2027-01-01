@@ -1,12 +1,12 @@
 {
-  "execution_date": "31.12.2026",
-  "start_time_bucharest": "2026-12-31 15:35:43",
-  "end_time_bucharest": "2026-12-31 15:35:51",
-  "start_time_iso": "2026-12-31T15:35:43.236640+02:00",
-  "end_time_iso": "2026-12-31T15:35:51.339605+02:00",
-  "duration_seconds": 8.1,
+  "execution_date": "01.01.2027",
+  "start_time_bucharest": "2027-01-01 11:39:27",
+  "end_time_bucharest": "2027-01-01 11:39:37",
+  "start_time_iso": "2027-01-01T11:39:27.749704+02:00",
+  "end_time_iso": "2027-01-01T11:39:37.716683+02:00",
+  "duration_seconds": 9.97,
   "total_publications": 14,
-  "total_new_articles_accepted": 4,
+  "total_new_articles_accepted": 0,
   "total_verified_articles": 21,
   "publications_audit": [
     {
@@ -259,23 +259,12 @@
       "website": "https://eurocarne.com",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 2,
-      "new_accepted": [
-        {
-          "title": "Porcat cifra en 20 euros por cerdo las pérdidas de los ganaderos de porcino catalanes durante el primer año con PPA",
-          "published_at": "31.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73262/kw/Porcat+cifra+en+20+euros+por+cerdo+las+p%C3%A9rdidas+de+los+ganaderos+de+porcino+catalanes+durante+el+primer+a%C3%B1o+con+PPA"
-        },
-        {
-          "title": "Colombia prioriza Estados Unidos y Venezuela para abrir mercados a su sector avícola",
-          "published_at": "31.12.2026",
-          "url": "https://eurocarne.com/noticias/codigo/73261/kw/Colombia+prioriza+Estados+Unidos+y+Venezuela+para+abrir+mercados+a+su+sector+av%C3%ADcola"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "31.12.2026"
+      "latest_published_at": "01.01.2027"
     },
     {
       "pub_id": "frs",
@@ -283,19 +272,8 @@
       "website": "https://www.foodretail.es/",
       "status": "LIVE_FETCH_OK",
       "candidates_scanned": 3,
-      "new_articles_count": 2,
-      "new_accepted": [
-        {
-          "title": "Spar Gran Canaria inaugura un supermercado en un hotel de Maspalomas",
-          "published_at": "30.12.2026",
-          "url": "https://www.foodretail.es/retailers/spar-gran-canaria-inaugura-un-supermercado-en-un-hotel-de-maspalomas.html"
-        },
-        {
-          "title": "Action termina 2026 con 40 aperturas en España y alcanza las 148 tiendas",
-          "published_at": "30.12.2026",
-          "url": "https://www.foodretail.es/retailers/action-termina-2026-con-40-aperturas-en-espana-y-alcanza-las-148-tiendas.html"
-        }
-      ],
+      "new_articles_count": 0,
+      "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 9,
