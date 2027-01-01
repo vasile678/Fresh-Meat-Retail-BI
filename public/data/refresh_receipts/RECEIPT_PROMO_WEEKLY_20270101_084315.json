@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.0-refresh-audit-receipt",
+  "execution_id": "EXEC_PROMO_WEEKLY_20270101_084315_04638c",
+  "module": "promo_weekly",
+  "module_title": "Promo Weekly",
+  "started_at_bucharest": "01.01.2027 08:43:07",
+  "completed_at_bucharest": "01.01.2027 08:43:15",
+  "started_at_iso": "2027-01-01T08:43:07.392447+02:00",
+  "completed_at_iso": "2027-01-01T08:43:15.534454+02:00",
+  "duration_seconds": 8.14,
+  "sources_checked": [
+    "Lidl Schwarz Digital Leaflets API",
+    "Kaufland Embedded Meat Offers",
+    "PENNY Nuxt SSR & Tile Extractor",
+    "Carrefour Campaign Payload Ingestion",
+    "Auchan VTEX Schema.org Extractor"
+  ],
+  "sources_unavailable": [],
+  "primary_sources": [
+    "Auchan România (Oficial)",
+    "Carrefour România (Oficial)",
+    "Kaufland România (Oficial)",
+    "Lidl România (Oficial)",
+    "PENNY România (Oficial)"
+  ],
+  "secondary_sources": [
+    "Kaufland – https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=20",
+    "Kaufland – https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=23"
+  ],
+  "classification_counts": {
+    "confirmat_primar": 1,
+    "confirmat_secundar": 2,
+    "neconfirmat": 0,
+    "indisponibil": 22
+  },
+  "fallback_events": [
+    {
+      "retailer": "Kaufland",
+      "kvi": "Ceafă porc fără os",
+      "primary_issue": "REVIEWED_CATALOG_MIRROR",
+      "secondary_source": "https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=20",
+      "confirmation_level": "CONFIRMAT SECUNDAR",
+      "price_lei_kg": 19.9
+    },
+    {
+      "retailer": "Kaufland",
+      "kvi": "Piept pui dezosat",
+      "primary_issue": "REVIEWED_CATALOG_MIRROR",
+      "secondary_source": "https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=23",
+      "confirmation_level": "CONFIRMAT SECUNDAR",
+      "price_lei_kg": 28.99
+    }
+  ],
+  "is_fallback_engaged": true,
+  "new_or_modified_items_count": 3,
+  "status": "NOUTATI_CONFIRMATE",
+  "status_label": "Noutăți Confirmate",
+  "last_check_bucharest": "01.01.2027 08:43:15",
+  "last_data_update_bucharest": "01.01.2027 08:43:15",
+  "dataset_sha256": "3e23d81bfc6efeddc53510bc3387d911f4b0357567dba63237fdaf34dc0322aa",
+  "errors": [],
+  "metadata": {
+    "target_week": "WK53",
+    "target_year": 2026,
+    "verified_count": 3,
+    "coverage": "25/25",
+    "is_fallback_engaged": true
+  }
+}
