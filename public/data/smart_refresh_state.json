@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "02.01.2027 12:47:47",
+  "last_updated_at": "02.01.2027 14:34:13",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_PROMO_WEEKLY_20270102_121425_5080f1",
+      "execution_id": "EXEC_PROMO_WEEKLY_20270102_143413_de7b6e",
       "module": "promo_weekly",
       "module_title": "Promo Weekly",
-      "started_at_bucharest": "02.01.2027 12:14:17",
-      "completed_at_bucharest": "02.01.2027 12:14:25",
-      "started_at_iso": "2027-01-02T12:14:17.803231+02:00",
-      "completed_at_iso": "2027-01-02T12:14:25.386054+02:00",
-      "duration_seconds": 7.58,
+      "started_at_bucharest": "02.01.2027 14:34:05",
+      "completed_at_bucharest": "02.01.2027 14:34:13",
+      "started_at_iso": "2027-01-02T14:34:05.671182+02:00",
+      "completed_at_iso": "2027-01-02T14:34:13.487467+02:00",
+      "duration_seconds": 7.82,
       "sources_checked": [
         "Lidl Schwarz Digital Leaflets API",
         "Kaufland Embedded Meat Offers",
@@ -33,10 +33,10 @@
         "Kaufland – https://akcios-ujsag.hu/uploads/2026/12/Kaufland-Romania-2026.12.28-2027.01.03.pdf#page=23"
       ],
       "classification_counts": {
-        "confirmat_primar": 3,
+        "confirmat_primar": 1,
         "confirmat_secundar": 2,
         "neconfirmat": 0,
-        "indisponibil": 20
+        "indisponibil": 22
       },
       "fallback_events": [
         {
@@ -57,17 +57,17 @@
         }
       ],
       "is_fallback_engaged": true,
-      "new_or_modified_items_count": 0,
-      "status": "SURSA_INDISPONIBILA",
-      "status_label": "Sursă Indisponibilă",
-      "last_check_bucharest": "02.01.2027 12:14:25",
-      "last_data_update_bucharest": "01.01.2027 15:53:54",
-      "dataset_sha256": "64f4b0d851b78e25e2ab4145ebd31521adfcc9f35e0e997fedba8473324ce24a",
+      "new_or_modified_items_count": 3,
+      "status": "NOUTATI_CONFIRMATE",
+      "status_label": "Noutăți Confirmate",
+      "last_check_bucharest": "02.01.2027 14:34:13",
+      "last_data_update_bucharest": "02.01.2027 14:34:13",
+      "dataset_sha256": "3fd189d6ee98f4661252866798114cb8dcbda652b0f124ae781063e8ef2fd06a",
       "errors": [],
       "metadata": {
         "target_week": "WK53",
         "target_year": 2026,
-        "verified_count": 5,
+        "verified_count": 3,
         "coverage": "25/25",
         "is_fallback_engaged": true
       }
