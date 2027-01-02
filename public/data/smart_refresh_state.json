@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0-smart-refresh-state",
   "timezone": "Europe/Bucharest",
-  "last_updated_at": "02.01.2027 12:14:25",
+  "last_updated_at": "02.01.2027 12:47:47",
   "modules": {
     "promo_weekly": {
       "schema_version": "2.0-refresh-audit-receipt",
@@ -153,14 +153,14 @@
     },
     "retail_media_monitor": {
       "schema_version": "2.0-refresh-audit-receipt",
-      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20270101_113940_98436b",
+      "execution_id": "EXEC_RETAIL_MEDIA_MONITOR_20270102_124747_e7b073",
       "module": "retail_media_monitor",
       "module_title": "Retail Media Monitor",
-      "started_at_bucharest": "01.01.2027 11:39:27",
-      "completed_at_bucharest": "01.01.2027 11:39:40",
-      "started_at_iso": "2027-01-01T11:39:27.749704+02:00",
-      "completed_at_iso": "2027-01-01T11:39:40.195208+02:00",
-      "duration_seconds": 12.45,
+      "started_at_bucharest": "02.01.2027 12:47:34",
+      "completed_at_bucharest": "02.01.2027 12:47:47",
+      "started_at_iso": "2027-01-02T12:47:34.164841+02:00",
+      "completed_at_iso": "2027-01-02T12:47:47.126279+02:00",
+      "duration_seconds": 12.96,
       "sources_checked": [
         "Revista Progresiv",
         "Revista Piața",
@@ -221,7 +221,7 @@
       ],
       "classification_counts": {
         "confirmat_primar": 0,
-        "confirmat_secundar": 21,
+        "confirmat_secundar": 20,
         "neconfirmat": 0,
         "indisponibil": 40
       },
@@ -230,14 +230,14 @@
       "new_or_modified_items_count": 0,
       "status": "PARTIAL",
       "status_label": "Sursă Indisponibilă",
-      "last_check_bucharest": "01.01.2027 11:39:40",
+      "last_check_bucharest": "02.01.2027 12:47:47",
       "last_data_update_bucharest": "31.12.2026 15:35:53",
-      "dataset_sha256": "789a8e466d0d775cd475c9cb680fd8b8e5d44244332903a0b961d2f6c82f2c87",
+      "dataset_sha256": "de3feadb5bc0068da1c788f161274c20f42f7e3b8f888db1c53157f5f889ef34",
       "errors": [],
       "metadata": {
         "edition_date": "31.12.2026",
         "edition_time": "15:35",
-        "total_verified_articles": 21,
+        "total_verified_articles": 20,
         "is_fallback_engaged": false
       }
     }

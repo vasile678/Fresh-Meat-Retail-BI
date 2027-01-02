@@ -1,13 +1,13 @@
 {
-  "execution_date": "01.01.2027",
-  "start_time_bucharest": "2027-01-01 11:39:27",
-  "end_time_bucharest": "2027-01-01 11:39:37",
-  "start_time_iso": "2027-01-01T11:39:27.749704+02:00",
-  "end_time_iso": "2027-01-01T11:39:37.716683+02:00",
-  "duration_seconds": 9.97,
+  "execution_date": "02.01.2027",
+  "start_time_bucharest": "2027-01-02 12:47:34",
+  "end_time_bucharest": "2027-01-02 12:47:44",
+  "start_time_iso": "2027-01-02T12:47:34.164841+02:00",
+  "end_time_iso": "2027-01-02T12:47:44.833118+02:00",
+  "duration_seconds": 10.67,
   "total_publications": 14,
   "total_new_articles_accepted": 0,
-  "total_verified_articles": 21,
+  "total_verified_articles": 20,
   "publications_audit": [
     {
       "pub_id": "progresiv",
@@ -264,7 +264,7 @@
       "rejected_count": 0,
       "rejected_details": [],
       "final_top3_count": 12,
-      "latest_published_at": "01.01.2027"
+      "latest_published_at": "02.01.2027"
     },
     {
       "pub_id": "frs",
@@ -276,7 +276,7 @@
       "new_accepted": [],
       "rejected_count": 0,
       "rejected_details": [],
-      "final_top3_count": 9,
+      "final_top3_count": 8,
       "latest_published_at": "30.12.2026"
     }
   ]
